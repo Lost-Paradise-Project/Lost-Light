@@ -89,21 +89,23 @@ public sealed partial class GermanAccentSystem : EntitySystem
             if (!_random.Prob(0.5f))
                 continue;
 
-            msgBuilder[i] = msgBuilder[i] switch
-            {
-                'б' => 'п',
-                'Б' => 'П',
-                'в' => 'ф',
-                'В' => 'Ф',
-                'г' => 'к',
-                'Г' => 'К',
-                'д' => 'т',
-                'Д' => 'Т',
-                'з' => 'с',
-                'З' => 'С',
-                _ => msgBuilder[i]
-            };
+            msgBuilder[i] = Devoice(msgBuilder[i]);
         }
+
+        static char Devoice(char c) => c switch
+        {
+            'б' => 'п',
+            'Б' => 'П',
+            'в' => 'ф',
+            'В' => 'Ф',
+            'г' => 'к',
+            'Г' => 'К',
+            'д' => 'т',
+            'Д' => 'Т',
+            'з' => 'с',
+            'З' => 'С',
+            _ => c
+        };
         // LP edit end
 
         message.Text = msgBuilder.ToString();
