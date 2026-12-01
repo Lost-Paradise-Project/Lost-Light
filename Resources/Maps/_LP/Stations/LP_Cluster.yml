@@ -4,8 +4,8 @@ meta:
   engineVersion: 295.0.3
   forkId: ""
   forkVersion: ""
-  time: 11/26/2026 15:10:16
-  entityCount: 15948
+  time: 12/01/2026 16:39:56
+  entityCount: 15950
 maps:
 - 1
 grids:
@@ -7683,7 +7683,7 @@ entities:
       pos: 0.5,-38.5
     - type: Door
       state: Opening
-      secondsUntilStateChange: -11046.597
+      secondsUntilStateChange: -16538.438
     - type: DeviceLinkSource
       lastSignals:
         DoorStatus: True
@@ -7843,7 +7843,7 @@ entities:
       pos: 9.5,-1.5
     - type: Door
       state: Opening
-      secondsUntilStateChange: -11763.097
+      secondsUntilStateChange: -17254.938
     - type: DeviceLinkSource
       lastSignals:
         DoorStatus: True
@@ -11958,15 +11958,6 @@ entities:
     - type: Transform
       parent: 2
       pos: 32.5,2.5
-    - type: SonarDamageThreshold
-- proto: BoxShelfHoP
-  entities:
-  - uid: 13879
-    components:
-    - type: Transform
-      parent: 2
-      rot: 3.141592653589793 rad
-      pos: -5.5,16.5
     - type: SonarDamageThreshold
 - proto: BoxShelfMedbay
   entities:
@@ -42633,7 +42624,8 @@ entities:
     components:
     - type: Transform
       parent: 2
-      pos: -2.5,18.5
+      rot: 3.141592653589793 rad
+      pos: -5.5,16.5
     - type: SonarDamageThreshold
 - proto: ComputerCrewMonitoring
   entities:
@@ -42850,6 +42842,15 @@ entities:
       parent: 2
       rot: -1.5707963267948966 rad
       pos: -25.5,27.5
+    - type: SonarDamageThreshold
+- proto: ComputerStationGoals
+  entities:
+  - uid: 15949
+    components:
+    - type: Transform
+      parent: 2
+      rot: -1.5707963267948966 rad
+      pos: -1.5,27.5
     - type: SonarDamageThreshold
 - proto: ComputerStationRecords
   entities:
@@ -51393,7 +51394,7 @@ entities:
       pos: -21.5,19.5
     - type: Door
       state: Closing
-      secondsUntilStateChange: -10468.997
+      secondsUntilStateChange: -15960.837
     - type: SonarDamageThreshold
   - uid: 6901
     components:
@@ -51402,7 +51403,7 @@ entities:
       pos: -20.5,19.5
     - type: Door
       state: Closing
-      secondsUntilStateChange: -10493.197
+      secondsUntilStateChange: -15985.037
     - type: Firelock
       emergencyCloseCooldown: 1806.1315292
     - type: SonarDamageThreshold
@@ -53467,6 +53468,11 @@ entities:
     - type: Transform
       parent: 2
       pos: -4.6308985,20.7538
+  - uid: 15950
+    components:
+    - type: Transform
+      parent: 2
+      pos: -1.2897539,27.595524
 - proto: FoodTartMime
   entities:
   - uid: 7119
@@ -97269,6 +97275,14 @@ entities:
       parent: 2
       pos: -45.5,4.5
     - type: SonarDamageThreshold
+- proto: RecruitmentComputer
+  entities:
+  - uid: 13879
+    components:
+    - type: Transform
+      parent: 2
+      pos: -2.5,18.5
+    - type: SonarDamageThreshold
 - proto: Recycler
   entities:
   - uid: 12483
@@ -120023,7 +120037,7 @@ entities:
       pos: -38.5,9.5
     - type: Door
       state: Opening
-      secondsUntilStateChange: -204414.97
+      secondsUntilStateChange: -209906.81
     - type: SonarDamageThreshold
   - uid: 15893
     components:
@@ -120032,7 +120046,7 @@ entities:
       pos: -35.5,10.5
     - type: Door
       state: Opening
-      secondsUntilStateChange: -204415.47
+      secondsUntilStateChange: -209907.31
     - type: SonarDamageThreshold
 - proto: Wrench
   entities:
