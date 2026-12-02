@@ -4,7 +4,7 @@ meta:
   engineVersion: 295.0.3
   forkId: ""
   forkVersion: ""
-  time: 11/26/2026 16:34:15
+  time: 12/01/2026 17:10:34
   entityCount: 19457
 maps:
 - 1
@@ -62840,6 +62840,15 @@ entities:
       parent: 2
       pos: 26.5,32.5
     - type: SonarDamageThreshold
+- proto: ComputerStationGoals
+  entities:
+  - uid: 8208
+    components:
+    - type: Transform
+      parent: 2
+      rot: 1.5707963267948966 rad
+      pos: -42.5,-6.5
+    - type: SonarDamageThreshold
 - proto: ComputerStationRecords
   entities:
   - uid: 8206
@@ -62856,19 +62865,19 @@ entities:
       rot: 1.5707963267948966 rad
       pos: -14.5,-3.5
     - type: SonarDamageThreshold
-  - uid: 8208
-    components:
-    - type: Transform
-      parent: 2
-      rot: 1.5707963267948966 rad
-      pos: -42.5,-6.5
-    - type: SonarDamageThreshold
   - uid: 8209
     components:
     - type: Transform
       parent: 2
       rot: 1.5707963267948966 rad
       pos: -6.5,-30.5
+    - type: SonarDamageThreshold
+  - uid: 13800
+    components:
+    - type: Transform
+      parent: 2
+      rot: 1.5707963267948966 rad
+      pos: -42.5,-9.5
     - type: SonarDamageThreshold
 - proto: ComputerSurveillanceCameraMonitor
   entities:
@@ -75633,6 +75642,13 @@ entities:
     - type: Transform
       parent: 2
       pos: -8.472846,-35.55123
+- proto: FoodPoppy
+  entities:
+  - uid: 19236
+    components:
+    - type: Transform
+      parent: 2
+      pos: -42.68971,-6.390887
 - proto: FoodTartMime
   entities:
   - uid: 8099
@@ -109405,11 +109421,6 @@ entities:
     - type: Transform
       parent: 2
       pos: 17.5,-8.5
-  - uid: 13800
-    components:
-    - type: Transform
-      parent: 2
-      pos: -42.5,-9.5
   - uid: 13801
     components:
     - type: Transform
@@ -113532,13 +113543,6 @@ entities:
     - type: Transform
       parent: 2
       pos: -53.5,-9.5
-- proto: RandomEngineerCorpseSpawner
-  entities:
-  - uid: 14413
-    components:
-    - type: Transform
-      parent: 2
-      pos: -52.5,21.5
 - proto: RandomFoodBakedSingle
   entities:
   - uid: 14414
@@ -120533,6 +120537,13 @@ entities:
       rot: -1.5707963267948966 rad
       pos: -3.5,6.5
     - type: SonarDamageThreshold
+- proto: SLRandomEngineerCorpseSpawner
+  entities:
+  - uid: 14413
+    components:
+    - type: Transform
+      parent: 2
+      pos: -52.5,21.5
 - proto: SLVendingMachineEngi
   entities:
   - uid: 15355
@@ -145641,13 +145652,6 @@ entities:
     - type: Transform
       parent: 2
       pos: -42.5,-5.5
-    - type: SonarDamageThreshold
-  - uid: 19236
-    components:
-    - type: Transform
-      parent: 2
-      rot: 3.141592653589793 rad
-      pos: -42.5,-9.5
     - type: SonarDamageThreshold
   - uid: 19237
     components:
