@@ -531,4 +531,18 @@ Entries:
   id: 76
   time: '2026-12-02T23:22:30.000000+00:00'
   url: https://github.com/Lost-Paradise-Project/Lost-Light/pull/141
+- author: SanitarDurkovic
+  changes:
+  - message: Добавлена консоль выбора станционных целей на станции.
+    type: Add
+  id: 77
+  time: '2026-12-02T23:22:33.000000+00:00'
+  url: https://github.com/Lost-Paradise-Project/Lost-Light/pull/140
+- author: SanitarDurkovic
+  changes:
+  - message: Изменены карты.
+    type: Tweak
+  id: 78
+  time: '2026-12-02T23:22:33.000000+00:00'
+  url: https://github.com/Lost-Paradise-Project/Lost-Light/pull/140
 Order: -3
