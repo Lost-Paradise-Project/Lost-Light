@@ -4,8 +4,8 @@ meta:
   engineVersion: 295.0.3
   forkId: ""
   forkVersion: ""
-  time: 12/01/2026 19:23:25
-  entityCount: 15451
+  time: 12/02/2026 13:25:15
+  entityCount: 15432
 maps:
 - 1
 grids:
@@ -117,7 +117,7 @@ entities:
           version: 7
         1,0:
           ind: 1,0
-          tiles: bAAAAAAAAGwAAAAAAABsAAAAAAAAbAAAAAAAAGkAAAAAAAAKAAAAAAEACgAAAAABAAoAAAAAAAAKAAAAAAEAeQAAAAAAAHkAAAAAAABoAAAAAAAAaAAAAAAAAHkAAAAAAAB5AAAAAAAAWQAAAAAAAGwAAAAAAABsAAAAAAIAbAAAAAACAGwAAAAAAwB5AAAAAAAACgAAAAABAAoAAAAAAQAKAAAAAAAACgAAAAADAHkAAAAAAAB5AAAAAAAAaAAAAAAAAHkAAAAAAAB5AAAAAAAAeQAAAAAAAHkAAAAAAAB5AAAAAAAAeQAAAAAAAHkAAAAAAAB5AAAAAAAAeQAAAAAAAHkAAAAAAAB5AAAAAAAAaQAAAAAAAHkAAAAAAAB5AAAAAAAAaAAAAAAAAHkAAAAAAAB5AAAAAAAAeQAAAAAAAHkAAAAAAABZAAAAAAIAWQAAAAABAFkAAAAAAwBZAAAAAAEAWQAAAAACAFkAAAAAAwBZAAAAAAAAWQAAAAABAFkAAAAAAwBkAAAAAAAAWQAAAAACAFkAAAAAAwBZAAAAAAAAWQAAAAACAFkAAAAAAABpAAAAAAAAWQAAAAAAAFkAAAAAAgAtAAAAAAEALQAAAAADAFkAAAAAAQBZAAAAAAIAWQAAAAABAFkAAAAAAwBZAAAAAAMAZAAAAAACAFkAAAAAAQBZAAAAAAEAWQAAAAADAFkAAAAAAABZAAAAAAIAeQAAAAAAAFkAAAAAAABZAAAAAAIAWQAAAAABAFkAAAAAAABZAAAAAAAAWQAAAAABAFkAAAAAAgBZAAAAAAMAWQAAAAADAGQAAAAAAABZAAAAAAAAWQAAAAADAFkAAAAAAwBZAAAAAAMAWQAAAAACAB0AAAAAAABZAAAAAAIAWQAAAAAAAFkAAAAAAgBZAAAAAAMAeQAAAAAAAGgAAAAAAAB5AAAAAAAAeQAAAAAAAHkAAAAAAAB5AAAAAAAAWQAAAAAAAFkAAAAAAwBZAAAAAAEAWQAAAAABAFkAAAAAAwB5AAAAAAAAWQAAAAAAAFkAAAAAAQBZAAAAAAAAWQAAAAABAHkAAAAAAABZAAAAAAMAWQAAAAADAHkAAAAAAAAOAAAAAAMAeQAAAAAAAHkAAAAAAAB5AAAAAAAAeQAAAAAAAHkAAAAAAAB5AAAAAAAAeQAAAAAAAHkAAAAAAABoAAAAAAAAeQAAAAAAAHkAAAAAAAB5AAAAAAAAWQAAAAADAFkAAAAAAgB5AAAAAAAADgAAAAAAAA4AAAAAAgB5AAAAAAAAWQAAAAAAAFkAAAAAAQB2AAAAAAMAdgAAAAADAHkAAAAAAABoAAAAAAAAWQAAAAADAFkAAAAAAwBoAAAAAAAAWQAAAAABAFkAAAAAAABZAAAAAAIAaAAAAAAAAA4AAAAAAgAOAAAAAAMAaAAAAAAAAFkAAAAAAQBZAAAAAAMAdgAAAAABAHYAAAAAAAB5AAAAAAAAaAAAAAAAAFkAAAAAAQBZAAAAAAMAeQAAAAAAAFkAAAAAAwBZAAAAAAEAWQAAAAABAHkAAAAAAAAOAAAAAAIADgAAAAABAHkAAAAAAABZAAAAAAEAWQAAAAAAAHYAAAAAAgB2AAAAAAMAeQAAAAAAAGgAAAAAAABZAAAAAAMAWQAAAAAAAHkAAAAAAAB5AAAAAAAAeQAAAAAAAHkAAAAAAAB5AAAAAAAADgAAAAACAA4AAAAAAgB5AAAAAAAAeQAAAAAAAHkAAAAAAAB5AAAAAAAAeQAAAAAAAHkAAAAAAABoAAAAAAAAWQAAAAABAFkAAAAAAAB5AAAAAAAADgAAAAACAA4AAAAAAgAOAAAAAAAADgAAAAACAA4AAAAAAAAOAAAAAAEAaAAAAAAAAHkAAAAAAAB5AAAAAAAAeQAAAAAAAGkAAAAAAABoAAAAAAAAaAAAAAAAAFkAAAAAAABZAAAAAAEAeQAAAAAAAA4AAAAAAAAOAAAAAAEADgAAAAADAA4AAAAAAAAOAAAAAAEADgAAAAADAHkAAAAAAAB5AAAAAAAAAQAAAAAAAAEAAAAAAwB5AAAAAAAAaAAAAAAAAHkAAAAAAAB5AAAAAAAAaAAAAAAAAHkAAAAAAAAOAAAAAAMADgAAAAADAA4AAAAAAwAOAAAAAAEADgAAAAAAAHkAAAAAAAB5AAAAAAAAeQAAAAAAAHkAAAAAAAB5AAAAAAAAeQAAAAAAAGgAAAAAAAB5AAAAAAAAeQAAAAAAAA8AAAAAAwAPAAAAAAEADwAAAAACAA8AAAAAAAAQAAAAAAMADwAAAAACAA8AAAAAAQB5AAAAAAAAWQAAAAACAFkAAAAAAQBZAAAAAAIAWQAAAAABAHkAAAAAAAB5AAAAAAAAeQAAAAAAAA==
+          tiles: bAAAAAAAAGwAAAAAAABsAAAAAAAAbAAAAAAAAGkAAAAAAAAKAAAAAAEACgAAAAABAAoAAAAAAAAKAAAAAAEAeQAAAAAAAHkAAAAAAABoAAAAAAAAaAAAAAAAAHkAAAAAAAB5AAAAAAAAWQAAAAAAAGwAAAAAAABsAAAAAAIAbAAAAAACAGwAAAAAAwB5AAAAAAAACgAAAAABAAoAAAAAAQAKAAAAAAAACgAAAAADAHkAAAAAAAB5AAAAAAAAaAAAAAAAAHkAAAAAAAB5AAAAAAAAeQAAAAAAAHkAAAAAAAB5AAAAAAAAeQAAAAAAAHkAAAAAAAB5AAAAAAAAeQAAAAAAAHkAAAAAAAB5AAAAAAAAaQAAAAAAAHkAAAAAAAB5AAAAAAAAaAAAAAAAAHkAAAAAAAB5AAAAAAAAeQAAAAAAAHkAAAAAAABZAAAAAAIAWQAAAAABAFkAAAAAAwBZAAAAAAEAWQAAAAACAFkAAAAAAwBZAAAAAAAAWQAAAAABAFkAAAAAAwBkAAAAAAAAWQAAAAACAFkAAAAAAwBZAAAAAAAAWQAAAAACAFkAAAAAAABpAAAAAAAAWQAAAAAAAFkAAAAAAgAtAAAAAAEALQAAAAADAFkAAAAAAQBZAAAAAAIAWQAAAAABAFkAAAAAAwBZAAAAAAMAZAAAAAACAFkAAAAAAQBZAAAAAAEAWQAAAAADAFkAAAAAAABZAAAAAAIAeQAAAAAAAFkAAAAAAABZAAAAAAIAWQAAAAABAFkAAAAAAABZAAAAAAAAWQAAAAABAFkAAAAAAgBZAAAAAAMAWQAAAAADAGQAAAAAAABZAAAAAAAAWQAAAAADAFkAAAAAAwBZAAAAAAMAWQAAAAACAB0AAAAAAABZAAAAAAIAWQAAAAAAAFkAAAAAAgBZAAAAAAMAeQAAAAAAAGgAAAAAAAB5AAAAAAAAeQAAAAAAAHkAAAAAAAB5AAAAAAAAWQAAAAAAAFkAAAAAAwBZAAAAAAEAWQAAAAABAFkAAAAAAwB5AAAAAAAAWQAAAAAAAFkAAAAAAQBZAAAAAAAAWQAAAAABAHkAAAAAAABZAAAAAAMAWQAAAAADAHkAAAAAAAAOAAAAAAMAeQAAAAAAAHkAAAAAAAB5AAAAAAAAeQAAAAAAAHkAAAAAAAB5AAAAAAAAeQAAAAAAAHkAAAAAAABoAAAAAAAAeQAAAAAAAHkAAAAAAAB5AAAAAAAAWQAAAAADAFkAAAAAAgB5AAAAAAAADgAAAAAAAA4AAAAAAgB5AAAAAAAAWQAAAAAAAFkAAAAAAQB2AAAAAAMAdgAAAAADAHkAAAAAAABoAAAAAAAAWQAAAAADAFkAAAAAAwBoAAAAAAAAWQAAAAABAFkAAAAAAABZAAAAAAIAaAAAAAAAAA4AAAAAAgAOAAAAAAMAaAAAAAAAAFkAAAAAAQBZAAAAAAMAdgAAAAABAHYAAAAAAAB5AAAAAAAAaAAAAAAAAFkAAAAAAQBZAAAAAAMAeQAAAAAAAFkAAAAAAABZAAAAAAEAWQAAAAABAHkAAAAAAAAOAAAAAAIADgAAAAABAHkAAAAAAABZAAAAAAEAWQAAAAAAAHYAAAAAAgB2AAAAAAMAeQAAAAAAAGgAAAAAAABZAAAAAAMAWQAAAAAAAHkAAAAAAAB5AAAAAAAAeQAAAAAAAHkAAAAAAAB5AAAAAAAADgAAAAACAA4AAAAAAgB5AAAAAAAAeQAAAAAAAHkAAAAAAAB5AAAAAAAAeQAAAAAAAHkAAAAAAABoAAAAAAAAWQAAAAABAFkAAAAAAAB5AAAAAAAADgAAAAACAA4AAAAAAgAOAAAAAAAADgAAAAACAA4AAAAAAAAOAAAAAAEAaAAAAAAAAHkAAAAAAAB5AAAAAAAAeQAAAAAAAGkAAAAAAABoAAAAAAAAaAAAAAAAAFkAAAAAAABZAAAAAAEAeQAAAAAAAA4AAAAAAAAOAAAAAAEADgAAAAADAA4AAAAAAAAOAAAAAAEADgAAAAADAHkAAAAAAAB5AAAAAAAAAQAAAAAAAAEAAAAAAwB5AAAAAAAAaAAAAAAAAHkAAAAAAAB5AAAAAAAAaAAAAAAAAHkAAAAAAAAOAAAAAAMADgAAAAADAA4AAAAAAwAOAAAAAAEADgAAAAAAAHkAAAAAAAB5AAAAAAAAeQAAAAAAAHkAAAAAAAB5AAAAAAAAeQAAAAAAAGgAAAAAAAB5AAAAAAAAeQAAAAAAAA8AAAAAAwAPAAAAAAEADwAAAAACAA8AAAAAAAAQAAAAAAMADwAAAAACAA8AAAAAAQB5AAAAAAAAWQAAAAACAFkAAAAAAQBZAAAAAAIAWQAAAAABAHkAAAAAAAB5AAAAAAAAeQAAAAAAAA==
           version: 7
         0,1:
           ind: 0,1
@@ -348,6 +348,11 @@ entities:
           moles:
             Oxygen: 27.225372
             Nitrogen: 102.419266
+        - temperature: 293.14987
+          volume: 2500
+          moles:
+            Oxygen: 21.824879
+            Nitrogen: 82.10312
         - volume: 2500
           moles: {}
           immutable: True
@@ -558,7 +563,8 @@ entities:
           4,1:
             0: 30719
           4,2:
-            0: 15345
+            0: 13297
+            2: 2048
           4,3:
             0: 60091
           4,4:
@@ -621,7 +627,7 @@ entities:
             0: 61182
           0,8:
             0: 15
-            2: 3840
+            3: 3840
           1,5:
             0: 53499
           1,6:
@@ -630,24 +636,24 @@ entities:
             0: 65535
           1,8:
             0: 15
-            2: 40704
+            3: 40704
           2,5:
             0: 61695
           2,6:
             0: 1919
           2,7:
             0: 4915
-            2: 34944
+            3: 34944
           2,8:
-            2: 36
+            3: 36
           3,5:
             0: 39099
           3,6:
             0: 4881
           3,7:
-            2: 4352
+            3: 4352
           3,8:
-            2: 4369
+            3: 4369
           -8,0:
             0: 61678
           -9,0:
@@ -666,7 +672,7 @@ entities:
             0: 16315
           -8,4:
             0: 477
-            2: 49152
+            3: 49152
           -7,0:
             0: 64671
           -7,1:
@@ -714,7 +720,7 @@ entities:
           7,-3:
             0: 4080
           7,-4:
-            2: 8738
+            3: 8738
           7,-2:
             0: 57582
           8,-3:
@@ -775,37 +781,37 @@ entities:
             0: 26214
           6,-8:
             0: 17473
-            2: 43694
+            3: 43694
           6,-7:
             0: 56580
-            2: 10
+            3: 10
           6,-6:
             0: 61919
           6,-9:
-            2: 43690
+            3: 43690
             0: 17476
           7,-8:
-            2: 43695
+            3: 43695
             0: 21840
           7,-7:
             0: 5
-            2: 8746
+            3: 8746
           7,-5:
             0: 36614
           7,-9:
             0: 21845
-            2: 43690
+            3: 43690
           7,-6:
-            2: 1570
+            3: 1570
           8,-8:
-            2: 43695
+            3: 43695
             0: 21840
           8,-7:
             0: 65285
-            2: 10
+            3: 10
           8,-6:
             0: 13119
-            2: 2048
+            3: 2048
           8,-5:
             0: 3891
           -4,5:
@@ -820,53 +826,53 @@ entities:
             0: 52687
           -4,8:
             0: 14
-            2: 8192
+            3: 8192
           -3,5:
             0: 3549
           -3,6:
             0: 29900
           -3,7:
             0: 13079
-            2: 32768
+            3: 32768
           -3,8:
             0: 3
-            2: 17416
+            3: 17416
           -2,5:
             0: 52701
           -2,6:
             0: 61695
           -2,7:
             0: 52479
-            2: 4096
+            3: 4096
           -2,8:
-            2: 1
+            3: 1
             0: 57356
           -1,8:
             0: 12840
-            2: 34816
+            3: 34816
           -9,4:
             0: 15289
           -8,5:
-            2: 8879
+            3: 8879
             0: 21840
           -9,5:
-            2: 43688
+            3: 43688
             0: 21840
           -8,6:
-            2: 41519
+            3: 41519
             0: 21840
           -9,6:
-            2: 43695
+            3: 43695
             0: 21840
           -8,7:
-            2: 242
+            3: 242
           -9,7:
-            2: 240
+            3: 240
           -7,6:
-            2: 29697
+            3: 29697
             0: 14
           -7,7:
-            2: 112
+            3: 112
           -7,5:
             0: 238
           -6,5:
@@ -876,55 +882,55 @@ entities:
           -6,7:
             0: 4095
           -7,8:
-            2: 8
+            3: 8
             0: 34816
           -6,8:
-            2: 8
+            3: 8
             0: 65280
           -5,5:
             0: 26214
           -5,8:
-            2: 1
+            3: 1
             0: 65484
           -4,9:
-            2: 14
+            3: 14
           -3,9:
-            2: 50247
+            3: 50247
           -3,11:
-            2: 39408
+            3: 39408
           -3,12:
-            2: 30041
+            3: 30041
           -2,9:
-            2: 61440
+            3: 61440
             0: 14
           -2,11:
-            2: 31
+            3: 31
             0: 49152
           -2,10:
-            2: 43690
+            3: 43690
           -2,12:
             0: 61132
           -1,9:
             0: 547
-            2: 34952
+            3: 34952
           -1,11:
             0: 61474
-            2: 8
+            3: 8
           -1,10:
             0: 8738
-            2: 34952
+            3: 34952
           -1,12:
             0: 43775
           0,9:
-            2: 8751
+            3: 8751
           0,11:
-            2: 35015
+            3: 35015
             0: 4096
           4,5:
             0: 238
-            2: 16384
+            3: 16384
           4,6:
-            2: 4
+            3: 4
             0: 34816
           5,5:
             0: 30719
@@ -933,44 +939,44 @@ entities:
           5,7:
             0: 5
           6,5:
-            2: 53248
+            3: 53248
             0: 238
           6,6:
-            2: 35049
+            3: 35049
           7,5:
             0: 36063
-            2: 4096
+            3: 4096
           7,6:
-            2: 52428
+            3: 52428
           7,7:
-            2: 52428
+            3: 52428
           7,8:
-            2: 204
+            3: 204
           8,4:
             0: 52991
           8,5:
             0: 3549
           8,6:
-            2: 4381
-            3: 34816
+            3: 4381
+            4: 34816
           8,7:
-            2: 62737
-            3: 8
+            3: 62737
+            4: 8
           0,12:
             0: 13073
-            2: 8
+            3: 8
           0,10:
-            2: 8738
+            3: 8738
           1,9:
-            2: 15
+            3: 15
           1,11:
-            2: 17520
+            3: 17520
           1,12:
-            2: 30036
+            3: 30036
           2,9:
-            2: 15
+            3: 15
           3,9:
-            2: 17
+            3: 17
           9,0:
             0: 65102
           9,1:
@@ -1001,12 +1007,12 @@ entities:
             0: 61951
           11,2:
             0: 4351
-            2: 8192
-            4: 32768
+            3: 8192
+            5: 32768
           11,3:
             0: 61713
-            2: 34
-            4: 136
+            3: 34
+            5: 136
           11,-1:
             0: 30583
           11,4:
@@ -1017,9 +1023,9 @@ entities:
             0: 28791
           12,2:
             0: 119
-            4: 28672
+            5: 28672
           12,3:
-            4: 119
+            5: 119
             0: 61440
           12,-1:
             0: 29311
@@ -1030,10 +1036,10 @@ entities:
           13,1:
             0: 48058
           13,2:
-            2: 13104
+            3: 13104
             0: 34826
           13,3:
-            2: 243
+            3: 243
             0: 61440
           13,-1:
             0: 14119
@@ -1044,35 +1050,35 @@ entities:
           14,2:
             0: 15235
           14,3:
-            2: 65528
+            3: 65528
           15,0:
             0: 7441
-            2: 32904
+            3: 32904
           15,1:
             0: 12545
-            2: 51400
+            3: 51400
           15,2:
             0: 272
-            2: 2184
+            3: 2184
           15,3:
-            2: 24383
+            3: 24383
           15,4:
             0: 4
-            2: 17474
+            3: 17474
           15,-1:
-            2: 52360
+            3: 52360
             0: 273
           16,0:
-            2: 40601
+            3: 40601
             0: 256
           16,1:
-            2: 40857
+            3: 40857
           16,2:
-            2: 4089
+            3: 4089
           16,3:
-            2: 4095
+            3: 4095
           8,-4:
-            2: 8738
+            3: 8738
             0: 34952
           9,-4:
             0: 56789
@@ -1090,13 +1096,13 @@ entities:
             0: 63743
           11,-4:
             0: 13056
-            2: 128
+            3: 128
           11,-3:
             0: 43946
           11,-2:
             0: 30250
           12,-4:
-            2: 1265
+            3: 1265
           12,-3:
             0: 65535
           12,-2:
@@ -1104,7 +1110,7 @@ entities:
           -4,-8:
             0: 4016
           -4,-9:
-            2: 28672
+            3: 28672
             0: 127
           -5,-8:
             0: 7091
@@ -1138,22 +1144,22 @@ entities:
             0: 6001
           -8,-8:
             0: 3
-            2: 8
+            3: 8
           -8,-9:
             0: 12288
-            2: 35056
+            3: 35056
           -9,-8:
             0: 65407
           -8,-7:
             0: 240
           -9,-7:
             0: 13311
-            2: 32768
+            3: 32768
           -8,-6:
-            2: 240
+            3: 240
             0: 61440
           -9,-6:
-            2: 5000
+            3: 5000
             0: 49155
           -8,-5:
             0: 65535
@@ -1163,22 +1169,22 @@ entities:
             0: 61439
           -7,-6:
             0: 14472
-            2: 34
+            3: 34
           -7,-5:
             0: 46075
           -7,-7:
             0: 32992
-            2: 8192
+            3: 8192
           -7,-4:
             0: 49083
           -7,-8:
-            2: 68
+            3: 68
           -7,-9:
-            2: 17154
+            3: 17154
             0: 32904
           -6,-8:
             0: 34955
-            2: 8704
+            3: 8704
           -6,-7:
             0: 47352
           -6,-6:
@@ -1191,7 +1197,7 @@ entities:
             0: 62463
           -5,-9:
             0: 12799
-            2: 32768
+            3: 32768
           -9,-4:
             0: 35768
           -8,-3:
@@ -1249,15 +1255,15 @@ entities:
           -11,-3:
             0: 4095
           -12,-2:
-            2: 34952
+            3: 34952
           -11,-2:
-            2: 15
+            3: 15
             0: 60928
           -12,-1:
-            2: 2184
+            3: 2184
           -11,-1:
             0: 14
-            2: 3584
+            3: 3584
           -11,-4:
             0: 34952
           -11,-5:
@@ -1267,23 +1273,23 @@ entities:
           -10,-3:
             0: 53247
           -10,-2:
-            2: 1
+            3: 1
             0: 65228
           -10,-5:
             0: 65521
           12,-5:
-            2: 61440
+            3: 61440
             0: 127
           13,-3:
             0: 48059
           13,-2:
             0: 63243
           13,-4:
-            2: 2280
+            3: 2280
           13,-5:
-            2: 35304
+            3: 35304
           14,-4:
-            2: 3087
+            3: 3087
           14,-3:
             0: 47923
           14,-2:
@@ -1291,58 +1297,58 @@ entities:
           14,-1:
             0: 4095
           14,-5:
-            2: 17476
+            3: 17476
           15,-4:
-            2: 12067
+            3: 12067
           15,-3:
             0: 13056
-            2: 2050
+            3: 2050
           15,-2:
             0: 4355
-            2: 34824
+            3: 34824
           15,-5:
-            2: 13073
+            3: 13073
           16,-4:
-            2: 8960
+            3: 8960
           16,-3:
-            2: 61218
+            3: 61218
           16,-2:
-            2: 65295
+            3: 65295
           16,-1:
-            2: 40857
+            3: 40857
           8,-9:
             0: 21845
-            2: 43690
+            3: 43690
           9,-8:
-            2: 15
+            3: 15
             0: 4368
           9,-7:
             0: 65281
-            2: 14
+            3: 14
           9,-6:
             0: 15
-            2: 3840
+            3: 3840
           9,-9:
             0: 4369
           10,-7:
-            2: 7
+            3: 7
             0: 65280
           10,-6:
             0: 15
-            2: 34560
+            3: 34560
           10,-8:
-            2: 34816
+            3: 34816
           11,-7:
             0: 65534
           11,-6:
             0: 61183
           10,-5:
-            2: 8
+            3: 8
           11,-8:
-            2: 52
+            3: 52
             0: 59392
           11,-5:
-            2: 33840
+            3: 33840
             0: 8
           12,-8:
             0: 65392
@@ -1351,84 +1357,84 @@ entities:
           12,-6:
             0: 65535
           20,-3:
-            2: 36608
+            3: 36608
           19,-3:
-            2: 32512
+            3: 32512
           20,-2:
-            2: 43691
+            3: 43691
           19,-2:
-            2: 63247
+            3: 63247
           20,-1:
-            2: 61098
+            3: 61098
           19,-1:
-            2: 20428
+            3: 20428
           20,0:
-            2: 43182
+            3: 43182
           19,0:
-            2: 53188
+            3: 53188
           20,1:
-            2: 44782
+            3: 44782
           19,1:
-            2: 53060
+            3: 53060
           20,2:
-            2: 43690
+            3: 43690
           19,2:
-            2: 2044
+            3: 2044
           20,3:
-            2: 3979
+            3: 3979
           19,3:
-            2: 3967
+            3: 3967
           13,-8:
-            2: 34913
+            3: 34913
             0: 12288
           13,-7:
             0: 65395
           13,-6:
             0: 13183
-            2: 32768
+            3: 32768
           14,-7:
-            2: 26213
+            3: 26213
           14,-6:
-            2: 17766
+            3: 17766
           14,-8:
-            2: 17476
+            3: 17476
           14,-9:
-            2: 17476
+            3: 17476
           15,-8:
-            2: 4369
+            3: 4369
           15,-9:
-            2: 4369
+            3: 4369
           15,-7:
-            2: 4369
+            3: 4369
           15,-6:
-            2: 4369
+            3: 4369
           -12,4:
-            2: 28672
+            3: 28672
           -12,5:
-            2: 209
+            3: 209
             0: 32
           -13,4:
-            2: 61440
+            3: 61440
           -13,5:
-            2: 226
+            3: 226
             0: 16
           -11,5:
-            2: 35952
+            3: 35952
           -10,4:
             0: 56544
           -10,5:
-            2: 39296
+            3: 39296
             0: 17488
           -11,6:
-            2: 2184
+            3: 2184
           -10,6:
             0: 21569
-            2: 35230
+            3: 35230
           -10,7:
-            2: 192
+            3: 192
           0,-12:
             0: 6963
-            2: 8
+            3: 8
           -1,-12:
             0: 32760
           0,-11:
@@ -1442,14 +1448,14 @@ entities:
           -1,-9:
             0: 3822
           1,-12:
-            2: 7
+            3: 7
             0: 30464
           1,-11:
             0: 61298
           1,-10:
             0: 30470
           1,-13:
-            2: 53616
+            3: 53616
           2,-12:
             0: 65504
           2,-11:
@@ -1457,7 +1463,7 @@ entities:
           2,-10:
             0: 7097
           2,-13:
-            2: 7936
+            3: 7936
           3,-12:
             0: 37136
           3,-11:
@@ -1465,7 +1471,7 @@ entities:
           3,-10:
             0: 4095
           3,-13:
-            2: 58112
+            3: 58112
           4,-12:
             0: 65280
           4,-11:
@@ -1474,100 +1480,100 @@ entities:
             0: 28671
           5,-12:
             0: 4096
-            2: 33860
+            3: 33860
           5,-11:
             0: 13107
           5,-10:
             0: 819
-            2: 128
+            3: 128
           5,-9:
             0: 273
           5,-13:
-            2: 28672
+            3: 28672
           6,-12:
-            2: 12288
+            3: 12288
           6,-10:
-            2: 242
+            3: 242
           6,-11:
-            2: 8738
+            3: 8738
           7,-10:
-            2: 8944
+            3: 8944
           8,-10:
-            2: 240
+            3: 240
           8,8:
-            2: 61183
+            3: 61183
           9,5:
             0: 4095
           9,6:
-            2: 15
-            5: 8704
-            4: 34816
+            3: 15
+            6: 8704
+            5: 34816
           9,7:
-            2: 61440
-            5: 2
-            4: 8
+            3: 61440
+            6: 2
+            5: 8
           9,8:
-            2: 61441
+            3: 61441
           10,5:
             0: 4095
           10,6:
-            2: 15
-            4: 8704
-            6: 34816
+            3: 15
+            5: 8704
+            7: 34816
           10,7:
-            2: 61440
-            4: 2
-            6: 8
+            3: 61440
+            5: 2
+            7: 8
           10,8:
-            2: 13094
+            3: 13094
             0: 16384
           11,5:
             0: 4095
           11,6:
-            2: 15
-            4: 43520
+            3: 15
+            5: 43520
           11,7:
-            2: 61696
-            4: 10
+            3: 61696
+            5: 10
           12,5:
             0: 4095
           12,6:
-            2: 61167
+            3: 61167
           12,7:
-            2: 61678
+            3: 61678
           13,4:
             0: 30576
-            2: 34944
+            3: 34944
           13,5:
             0: 1911
           13,6:
-            2: 15
+            3: 15
           13,7:
-            2: 61680
+            3: 61680
           14,5:
-            2: 4368
+            3: 4368
           14,6:
-            2: 39327
+            3: 39327
           14,7:
-            2: 29945
+            3: 29945
           14,4:
-            4: 61152
+            5: 61152
           15,6:
-            2: 1141
+            3: 1141
           15,5:
-            2: 22354
+            3: 22354
             0: 4
           -4,-11:
-            2: 240
+            3: 240
           -5,-11:
-            2: 4592
+            3: 4592
           -4,-10:
             0: 6143
           -5,-10:
             0: 14472
-            2: 3
+            3: 3
           -3,-11:
-            2: 272
+            3: 272
             0: 52360
           -3,-10:
             0: 29949
@@ -1578,61 +1584,61 @@ entities:
           -2,-10:
             0: 65256
           -2,-12:
-            2: 8704
+            3: 8704
             0: 34816
           17,-3:
-            2: 3840
+            3: 3840
           17,-2:
-            2: 64515
+            3: 64515
           17,-1:
-            2: 36744
+            3: 36744
           18,-3:
-            2: 36608
+            3: 36608
           18,-2:
-            2: 63758
+            3: 63758
           18,-1:
-            2: 36744
+            3: 36744
           17,0:
-            2: 34696
+            3: 34696
             0: 2048
           18,0:
-            2: 36744
+            3: 36744
           17,1:
-            2: 36744
+            3: 36744
           17,2:
-            2: 3320
+            3: 3320
           17,3:
-            2: 3843
+            3: 3843
           18,1:
-            2: 36744
+            3: 36744
           18,2:
-            2: 2552
+            3: 2552
           18,3:
-            2: 3982
+            3: 3982
           12,-11:
-            2: 61440
+            3: 61440
           11,-11:
-            2: 61440
+            3: 61440
           12,-10:
-            2: 240
+            3: 240
           11,-10:
-            2: 240
+            3: 240
           13,-11:
-            2: 61440
+            3: 61440
           13,-10:
-            2: 240
+            3: 240
           14,-11:
-            2: 28672
+            3: 28672
           14,-10:
-            2: 17652
+            3: 17652
           15,-10:
-            2: 4368
+            3: 4368
           9,-10:
-            2: 240
+            3: 240
           10,-10:
-            2: 242
+            3: 242
           10,-11:
-            2: 57344
+            3: 57344
           -12,-7:
             0: 61696
           -12,-6:
@@ -1643,63 +1649,63 @@ entities:
             0: 15
           -11,-7:
             0: 64512
-            2: 10
+            3: 10
           -11,-6:
             0: 34959
           -11,-8:
-            2: 60078
+            3: 60078
           -11,-9:
-            2: 43680
+            3: 43680
           -10,-8:
-            2: 12835
+            3: 12835
             0: 2184
           -10,-7:
             0: 56776
           -10,-6:
             0: 4381
-            2: 49152
+            3: 49152
           -10,-9:
-            2: 8928
+            3: 8928
             0: 32768
           -9,-9:
             0: 61440
-            2: 248
+            3: 248
           -9,-10:
-            2: 63728
+            3: 63728
           -8,-10:
-            2: 61552
+            3: 61552
           -7,-10:
-            2: 12806
+            3: 12806
             0: 34816
           -7,-11:
-            2: 8960
+            3: 8960
           -6,-10:
             0: 29440
-            2: 143
+            3: 143
           -6,-11:
-            2: 9728
+            3: 9728
           8,9:
-            2: 65518
+            3: 65518
           8,10:
-            2: 12287
+            3: 12287
             0: 49152
           7,9:
-            2: 32768
+            3: 32768
           7,10:
-            2: 136
+            3: 136
           9,9:
-            2: 5631
+            3: 5631
           9,10:
-            2: 817
+            3: 817
             0: 12288
           10,9:
-            2: 563
+            3: 563
             0: 1092
           -16,-4:
-            2: 768
+            3: 768
             0: 34
           -17,-4:
-            2: 2730
+            3: 2730
             0: 68
           -16,-3:
             0: 3581
@@ -1708,84 +1714,84 @@ entities:
           -16,-5:
             0: 8738
           -16,-2:
-            2: 17568
+            3: 17568
             0: 64
           -16,-1:
-            2: 17486
+            3: 17486
           -16,0:
-            2: 4
+            3: 4
           -15,-3:
             0: 4095
           -15,-2:
-            2: 4113
+            3: 4113
             0: 256
           -15,-1:
-            2: 4371
+            3: 4371
           -15,0:
-            2: 4369
+            3: 4369
           -14,-3:
             0: 4095
           -14,-4:
             0: 8192
           -4,13:
-            2: 61440
+            3: 61440
           -5,13:
-            2: 61440
+            3: 61440
           -4,14:
-            2: 3840
+            3: 3840
           -5,14:
-            2: 7953
+            3: 7953
           -4,15:
-            2: 240
+            3: 240
           -5,15:
-            2: 241
+            3: 241
           -3,13:
-            2: 38229
+            3: 38229
           -3,14:
-            2: 4601
+            3: 4601
           -3,15:
-            2: 241
+            3: 241
           -2,14:
-            2: 7952
+            3: 7952
           -2,15:
-            2: 241
+            3: 241
           -2,13:
             0: 52462
           -1,13:
             0: 65418
           -1,14:
-            2: 3840
+            3: 3840
           -1,15:
-            2: 240
+            3: 240
           0,13:
             0: 4403
-            2: 32768
+            3: 32768
           0,14:
-            2: 18376
+            3: 18376
           0,15:
-            2: 244
+            3: 244
           1,13:
-            2: 17749
+            3: 17749
           1,14:
-            2: 17524
+            3: 17524
           1,15:
-            2: 116
+            3: 116
           0,-13:
-            2: 1264
+            3: 1264
           -1,-13:
-            2: 1264
+            3: 1264
           4,-13:
-            2: 61440
+            3: 61440
           -16,-7:
             0: 61440
           -17,-7:
             0: 59392
           -16,-6:
             0: 13
-            2: 8960
+            3: 8960
           -17,-6:
             0: 16396
-            2: 43520
+            3: 43520
           -15,-7:
             0: 61440
           -15,-6:
@@ -1795,48 +1801,48 @@ entities:
           -14,-6:
             0: 47
           -17,-5:
-            2: 43690
+            3: 43690
             0: 17476
           -16,4:
-            2: 3170
+            3: 3170
           -16,3:
-            2: 10798
+            3: 10798
           -15,4:
-            2: 61713
+            3: 61713
           -16,5:
-            2: 128
+            3: 128
           -15,5:
-            2: 241
+            3: 241
           -15,3:
-            2: 4369
+            3: 4369
           -14,4:
-            2: 61440
+            3: 61440
           -14,5:
-            2: 2800
+            3: 2800
           -16,2:
-            2: 9796
+            3: 9796
           -16,1:
-            2: 50176
+            3: 50176
           -15,1:
-            2: 4113
+            3: 4113
             0: 256
           -15,2:
             0: 1
-            2: 12562
+            3: 12562
           -6,9:
             0: 3
           -7,13:
-            2: 61440
+            3: 61440
           -7,14:
-            2: 7953
+            3: 7953
           -7,15:
-            2: 241
+            3: 241
           -6,13:
-            2: 61440
+            3: 61440
           -6,14:
-            2: 3840
+            3: 3840
           -6,15:
-            2: 240
+            3: 240
         chunkSize: 4
     - type: Gravity
       gravityShakeSound: !type:SoundPathSpecifier
@@ -5970,11 +5976,8 @@ entities:
       - 6995
       - 9055
       - 9165
-      - 9053
-      - 9164
       - 9054
       - 9163
-      - 9028
     - type: Fixtures
       fixtures: {}
     - type: SonarDamageThreshold
@@ -6568,8 +6571,6 @@ entities:
       devices:
       - 9118
       - 9223
-      - 9224
-      - 9119
       - 6894
       - 9167
       - 9057
@@ -38681,13 +38682,6 @@ entities:
       rot: 3.141592653589793 rad
       pos: -9.5,27.5
     - type: SonarDamageThreshold
-  - uid: 5179
-    components:
-    - type: Transform
-      parent: 2
-      rot: 3.141592653589793 rad
-      pos: -9.5,26.5
-    - type: SonarDamageThreshold
   - uid: 5180
     components:
     - type: Transform
@@ -40128,6 +40122,13 @@ entities:
       parent: 2
       rot: 3.141592653589793 rad
       pos: -2.5,61.5
+    - type: SonarDamageThreshold
+  - uid: 8166
+    components:
+    - type: Transform
+      parent: 2
+      rot: -1.5707963267948966 rad
+      pos: -9.5,26.5
     - type: SonarDamageThreshold
   - uid: 15343
     components:
@@ -44228,12 +44229,6 @@ entities:
     - type: Transform
       parent: 2
       pos: 22.5,22.5
-    - type: SonarDamageThreshold
-  - uid: 5941
-    components:
-    - type: Transform
-      parent: 2
-      pos: 22.5,16.5
     - type: SonarDamageThreshold
 - proto: CrateArtifactContainer
   entities:
@@ -50646,12 +50641,6 @@ entities:
     - type: SonarDamageThreshold
 - proto: filingCabinetDrawerRandom
   entities:
-  - uid: 6827
-    components:
-    - type: Transform
-      parent: 2
-      pos: 14.5,12.5
-    - type: SonarDamageThreshold
   - uid: 6828
     components:
     - type: Transform
@@ -53872,31 +53861,6 @@ entities:
     - type: AtmosPipeColor
       color: '#EF6F6CFF'
     - type: SonarDamageThreshold
-  - uid: 7197
-    components:
-    - type: Transform
-      parent: 2
-      pos: 10.5,24.5
-    - type: AtmosPipeColor
-      color: '#990000FF'
-    - type: SonarDamageThreshold
-  - uid: 7198
-    components:
-    - type: Transform
-      parent: 2
-      rot: -1.5707963267948966 rad
-      pos: 12.5,25.5
-    - type: AtmosPipeColor
-      color: '#0055CCFF'
-    - type: SonarDamageThreshold
-  - uid: 7199
-    components:
-    - type: Transform
-      parent: 2
-      pos: -4.5,25.5
-    - type: AtmosPipeColor
-      color: '#0055CCFF'
-    - type: SonarDamageThreshold
   - uid: 7200
     components:
     - type: Transform
@@ -54040,15 +54004,6 @@ entities:
       parent: 2
       rot: -1.5707963267948966 rad
       pos: -21.5,13.5
-    - type: AtmosPipeColor
-      color: '#0055CCFF'
-    - type: SonarDamageThreshold
-  - uid: 7217
-    components:
-    - type: Transform
-      parent: 2
-      rot: 3.141592653589793 rad
-      pos: -4.5,20.5
     - type: AtmosPipeColor
       color: '#0055CCFF'
     - type: SonarDamageThreshold
@@ -54266,23 +54221,6 @@ entities:
       pos: 50.5,13.5
     - type: AtmosPipeColor
       color: '#EF6F6CFF'
-    - type: SonarDamageThreshold
-  - uid: 7243
-    components:
-    - type: Transform
-      parent: 2
-      rot: 3.141592653589793 rad
-      pos: -9.5,25.5
-    - type: AtmosPipeColor
-      color: '#0055CCFF'
-    - type: SonarDamageThreshold
-  - uid: 7244
-    components:
-    - type: Transform
-      parent: 2
-      pos: -9.5,28.5
-    - type: AtmosPipeColor
-      color: '#0055CCFF'
     - type: SonarDamageThreshold
   - uid: 7245
     components:
@@ -54801,95 +54739,6 @@ entities:
     - type: AtmosPipeColor
       color: '#0055CCFF'
     - type: SonarDamageThreshold
-  - uid: 7307
-    components:
-    - type: Transform
-      parent: 2
-      rot: 1.5707963267948966 rad
-      pos: 13.5,6.5
-    - type: AtmosPipeColor
-      color: '#0055CCFF'
-    - type: SonarDamageThreshold
-  - uid: 7308
-    components:
-    - type: Transform
-      parent: 2
-      rot: -1.5707963267948966 rad
-      pos: 14.5,6.5
-    - type: AtmosPipeColor
-      color: '#0055CCFF'
-    - type: SonarDamageThreshold
-  - uid: 7309
-    components:
-    - type: Transform
-      parent: 2
-      rot: -1.5707963267948966 rad
-      pos: 16.5,9.5
-    - type: AtmosPipeColor
-      color: '#990000FF'
-    - type: SonarDamageThreshold
-  - uid: 7310
-    components:
-    - type: Transform
-      parent: 2
-      rot: 1.5707963267948966 rad
-      pos: 16.5,13.5
-    - type: AtmosPipeColor
-      color: '#990000FF'
-    - type: SonarDamageThreshold
-  - uid: 7311
-    components:
-    - type: Transform
-      parent: 2
-      rot: -1.5707963267948966 rad
-      pos: 17.5,13.5
-    - type: AtmosPipeColor
-      color: '#990000FF'
-    - type: SonarDamageThreshold
-  - uid: 7312
-    components:
-    - type: Transform
-      parent: 2
-      rot: -1.5707963267948966 rad
-      pos: 19.5,17.5
-    - type: AtmosPipeColor
-      color: '#990000FF'
-    - type: SonarDamageThreshold
-  - uid: 7313
-    components:
-    - type: Transform
-      parent: 2
-      rot: 1.5707963267948966 rad
-      pos: 17.5,17.5
-    - type: AtmosPipeColor
-      color: '#990000FF'
-    - type: SonarDamageThreshold
-  - uid: 7314
-    components:
-    - type: Transform
-      parent: 2
-      rot: 1.5707963267948966 rad
-      pos: 20.5,9.5
-    - type: AtmosPipeColor
-      color: '#0055CCFF'
-    - type: SonarDamageThreshold
-  - uid: 7316
-    components:
-    - type: Transform
-      parent: 2
-      pos: 23.5,15.5
-    - type: AtmosPipeColor
-      color: '#0055CCFF'
-    - type: SonarDamageThreshold
-  - uid: 7317
-    components:
-    - type: Transform
-      parent: 2
-      rot: 3.141592653589793 rad
-      pos: 18.5,15.5
-    - type: AtmosPipeColor
-      color: '#0055CCFF'
-    - type: SonarDamageThreshold
   - uid: 7318
     components:
     - type: Transform
@@ -55021,62 +54870,44 @@ entities:
     - type: AtmosPipeColor
       color: '#0055CCFF'
     - type: SonarDamageThreshold
-  - uid: 12119
+  - uid: 8890
     components:
     - type: Transform
       parent: 2
-      rot: 1.5707963267948966 rad
-      pos: 18.5,11.5
+      rot: -1.5707963267948966 rad
+      pos: -16.5,28.5
     - type: AtmosPipeColor
-      color: '#990000FF'
-    - type: SonarDamageThreshold
-  - uid: 12120
-    components:
-    - type: Transform
-      parent: 2
-      pos: 19.5,11.5
-    - type: AtmosPipeColor
-      color: '#990000FF'
-    - type: SonarDamageThreshold
-  - uid: 12303
-    components:
-    - type: Transform
-      parent: 2
-      rot: 3.141592653589793 rad
-      pos: 19.5,10.5
-    - type: AtmosPipeColor
-      color: '#990000FF'
-    - type: SonarDamageThreshold
-- proto: GasPipeBendAlt1
-  entities:
-  - uid: 15247
-    components:
-    - type: Transform
-      parent: 2
-      rot: 1.5707963267948966 rad
-      pos: -6.5,29.5
-    - type: AtmosPipeColor
-      color: '#990000FF'
-    - type: SonarDamageThreshold
-  - uid: 15255
-    components:
-    - type: Transform
-      parent: 2
-      pos: 0.5,29.5
-    - type: AtmosPipeColor
-      color: '#990000FF'
-    - type: SonarDamageThreshold
-  - uid: 15256
-    components:
-    - type: Transform
-      parent: 2
-      rot: 3.141592653589793 rad
-      pos: 0.5,28.5
-    - type: AtmosPipeColor
-      color: '#990000FF'
+      color: '#0055CCFF'
     - type: SonarDamageThreshold
 - proto: GasPipeBendAlt3
   entities:
+  - uid: 4039
+    components:
+    - type: Transform
+      parent: 2
+      rot: -1.5707963267948966 rad
+      pos: 4.5,29.5
+    - type: AtmosPipeColor
+      color: '#0055CCFF'
+    - type: SonarDamageThreshold
+  - uid: 7244
+    components:
+    - type: Transform
+      parent: 2
+      rot: -1.5707963267948966 rad
+      pos: 21.5,15.5
+    - type: AtmosPipeColor
+      color: '#0055CCFF'
+    - type: SonarDamageThreshold
+  - uid: 7312
+    components:
+    - type: Transform
+      parent: 2
+      rot: 3.141592653589793 rad
+      pos: 14.5,9.5
+    - type: AtmosPipeColor
+      color: '#0055CCFF'
+    - type: SonarDamageThreshold
   - uid: 7332
     components:
     - type: Transform
@@ -55129,8 +54960,97 @@ entities:
     - type: AtmosPipeColor
       color: '#0055CCFF'
     - type: SonarDamageThreshold
+  - uid: 7340
+    components:
+    - type: Transform
+      parent: 2
+      rot: -1.5707963267948966 rad
+      pos: 12.5,24.5
+    - type: AtmosPipeColor
+      color: '#0055CCFF'
+    - type: SonarDamageThreshold
+  - uid: 7380
+    components:
+    - type: Transform
+      parent: 2
+      rot: 3.141592653589793 rad
+      pos: 3.5,20.5
+    - type: AtmosPipeColor
+      color: '#0055CCFF'
+    - type: SonarDamageThreshold
+  - uid: 7741
+    components:
+    - type: Transform
+      parent: 2
+      pos: 4.5,20.5
+    - type: AtmosPipeColor
+      color: '#0055CCFF'
+    - type: SonarDamageThreshold
+  - uid: 8180
+    components:
+    - type: Transform
+      parent: 2
+      rot: -1.5707963267948966 rad
+      pos: 16.5,7.5
+    - type: AtmosPipeColor
+      color: '#0055CCFF'
+    - type: SonarDamageThreshold
+  - uid: 8181
+    components:
+    - type: Transform
+      parent: 2
+      rot: 1.5707963267948966 rad
+      pos: 13.5,7.5
+    - type: AtmosPipeColor
+      color: '#0055CCFF'
+    - type: SonarDamageThreshold
+  - uid: 8662
+    components:
+    - type: Transform
+      parent: 2
+      rot: 3.141592653589793 rad
+      pos: 20.5,8.5
+    - type: AtmosPipeColor
+      color: '#0055CCFF'
+    - type: SonarDamageThreshold
+  - uid: 8683
+    components:
+    - type: Transform
+      parent: 2
+      rot: 1.5707963267948966 rad
+      pos: 17.5,15.5
+    - type: AtmosPipeColor
+      color: '#0055CCFF'
+    - type: SonarDamageThreshold
+  - uid: 8891
+    components:
+    - type: Transform
+      parent: 2
+      rot: 3.141592653589793 rad
+      pos: 10.5,24.5
+    - type: AtmosPipeColor
+      color: '#0055CCFF'
+    - type: SonarDamageThreshold
 - proto: GasPipeBendAlt4
   entities:
+  - uid: 7272
+    components:
+    - type: Transform
+      parent: 2
+      rot: 1.5707963267948966 rad
+      pos: 15.5,5.5
+    - type: AtmosPipeColor
+      color: '#990000FF'
+    - type: SonarDamageThreshold
+  - uid: 7307
+    components:
+    - type: Transform
+      parent: 2
+      rot: -1.5707963267948966 rad
+      pos: 16.5,5.5
+    - type: AtmosPipeColor
+      color: '#990000FF'
+    - type: SonarDamageThreshold
   - uid: 7338
     components:
     - type: Transform
@@ -55145,33 +55065,6 @@ entities:
     - type: Transform
       parent: 2
       pos: 12.5,-44.5
-    - type: AtmosPipeColor
-      color: '#990000FF'
-    - type: SonarDamageThreshold
-  - uid: 7340
-    components:
-    - type: Transform
-      parent: 2
-      rot: -1.5707963267948966 rad
-      pos: 20.5,16.5
-    - type: AtmosPipeColor
-      color: '#990000FF'
-    - type: SonarDamageThreshold
-  - uid: 7341
-    components:
-    - type: Transform
-      parent: 2
-      rot: 1.5707963267948966 rad
-      pos: 20.5,17.5
-    - type: AtmosPipeColor
-      color: '#990000FF'
-    - type: SonarDamageThreshold
-  - uid: 7342
-    components:
-    - type: Transform
-      parent: 2
-      rot: -1.5707963267948966 rad
-      pos: 21.5,17.5
     - type: AtmosPipeColor
       color: '#990000FF'
     - type: SonarDamageThreshold
@@ -55199,6 +55092,102 @@ entities:
       parent: 2
       rot: 3.141592653589793 rad
       pos: 20.5,26.5
+    - type: AtmosPipeColor
+      color: '#990000FF'
+    - type: SonarDamageThreshold
+  - uid: 7734
+    components:
+    - type: Transform
+      parent: 2
+      rot: -1.5707963267948966 rad
+      pos: 4.5,7.5
+    - type: AtmosPipeColor
+      color: '#990000FF'
+    - type: SonarDamageThreshold
+  - uid: 7735
+    components:
+    - type: Transform
+      parent: 2
+      rot: 1.5707963267948966 rad
+      pos: 2.5,7.5
+    - type: AtmosPipeColor
+      color: '#990000FF'
+    - type: SonarDamageThreshold
+  - uid: 7742
+    components:
+    - type: Transform
+      parent: 2
+      pos: 4.5,20.5
+    - type: AtmosPipeColor
+      color: '#990000FF'
+    - type: SonarDamageThreshold
+  - uid: 7765
+    components:
+    - type: Transform
+      parent: 2
+      rot: 1.5707963267948966 rad
+      pos: -6.5,29.5
+    - type: AtmosPipeColor
+      color: '#990000FF'
+    - type: SonarDamageThreshold
+  - uid: 7782
+    components:
+    - type: Transform
+      parent: 2
+      pos: 10.5,25.5
+    - type: AtmosPipeColor
+      color: '#990000FF'
+    - type: SonarDamageThreshold
+  - uid: 8167
+    components:
+    - type: Transform
+      parent: 2
+      pos: 3.5,29.5
+    - type: AtmosPipeColor
+      color: '#990000FF'
+    - type: SonarDamageThreshold
+  - uid: 8199
+    components:
+    - type: Transform
+      parent: 2
+      rot: -1.5707963267948966 rad
+      pos: 21.5,15.5
+    - type: AtmosPipeColor
+      color: '#990000FF'
+    - type: SonarDamageThreshold
+  - uid: 8665
+    components:
+    - type: Transform
+      parent: 2
+      rot: 3.141592653589793 rad
+      pos: 15.5,9.5
+    - type: AtmosPipeColor
+      color: '#990000FF'
+    - type: SonarDamageThreshold
+  - uid: 8682
+    components:
+    - type: Transform
+      parent: 2
+      rot: 1.5707963267948966 rad
+      pos: 17.5,15.5
+    - type: AtmosPipeColor
+      color: '#990000FF'
+    - type: SonarDamageThreshold
+  - uid: 8685
+    components:
+    - type: Transform
+      parent: 2
+      rot: -1.5707963267948966 rad
+      pos: 26.5,9.5
+    - type: AtmosPipeColor
+      color: '#990000FF'
+    - type: SonarDamageThreshold
+  - uid: 8804
+    components:
+    - type: Transform
+      parent: 2
+      rot: 3.141592653589793 rad
+      pos: 3.5,20.5
     - type: AtmosPipeColor
       color: '#990000FF'
     - type: SonarDamageThreshold
@@ -55243,30 +55232,6 @@ entities:
       pos: 2.5,0.5
     - type: AtmosPipeColor
       color: '#990000FF'
-    - type: SonarDamageThreshold
-  - uid: 7351
-    components:
-    - type: Transform
-      parent: 2
-      pos: 2.5,24.5
-    - type: AtmosPipeColor
-      color: '#990000FF'
-    - type: SonarDamageThreshold
-  - uid: 7352
-    components:
-    - type: Transform
-      parent: 2
-      pos: 4.5,25.5
-    - type: AtmosPipeColor
-      color: '#0055CCFF'
-    - type: SonarDamageThreshold
-  - uid: 7353
-    components:
-    - type: Transform
-      parent: 2
-      pos: 4.5,20.5
-    - type: AtmosPipeColor
-      color: '#0055CCFF'
     - type: SonarDamageThreshold
   - uid: 7354
     components:
@@ -55404,8 +55369,36 @@ entities:
     - type: AtmosPipeColor
       color: '#0055CCFF'
     - type: SonarDamageThreshold
+- proto: GasPipeFourwayAlt3
+  entities:
+  - uid: 8003
+    components:
+    - type: Transform
+      parent: 2
+      pos: 3.5,25.5
+    - type: AtmosPipeColor
+      color: '#0055CCFF'
+    - type: SonarDamageThreshold
+- proto: GasPipeFourwayAlt4
+  entities:
+  - uid: 8984
+    components:
+    - type: Transform
+      parent: 2
+      pos: 3.5,24.5
+    - type: AtmosPipeColor
+      color: '#990000FF'
+    - type: SonarDamageThreshold
 - proto: GasPipeManifold
   entities:
+  - uid: 7217
+    components:
+    - type: Transform
+      parent: 2
+      pos: 15.5,4.5
+    - type: AtmosPipeColor
+      color: '#990000FF'
+    - type: SonarDamageThreshold
   - uid: 7371
     components:
     - type: Transform
@@ -55423,92 +55416,37 @@ entities:
     - type: AtmosPipeColor
       color: '#990000FF'
     - type: SonarDamageThreshold
-  - uid: 7373
+  - uid: 7725
     components:
     - type: Transform
       parent: 2
-      rot: 3.141592653589793 rad
-      pos: 20.5,20.5
+      pos: 2.5,6.5
     - type: AtmosPipeColor
-      color: '#DAB73AFF'
+      color: '#990000FF'
     - type: SonarDamageThreshold
-  - uid: 7374
+  - uid: 7753
     components:
     - type: Transform
       parent: 2
-      rot: 3.141592653589793 rad
-      pos: 22.5,20.5
-    - type: AtmosPipeColor
-      color: '#3FA43FFF'
-    - type: SonarDamageThreshold
-  - uid: 7375
-    components:
-    - type: Transform
-      parent: 2
-      pos: 21.5,16.5
+      pos: 4.5,6.5
     - type: AtmosPipeColor
       color: '#0055CCFF'
     - type: SonarDamageThreshold
-  - uid: 7376
+  - uid: 10539
     components:
     - type: Transform
       parent: 2
-      rot: -1.5707963267948966 rad
-      pos: 19.5,16.5
+      pos: 13.5,6.5
     - type: AtmosPipeColor
-      color: '#990000FF'
-    - type: SonarDamageThreshold
-  - uid: 15246
-    components:
-    - type: Transform
-      parent: 2
-      rot: 1.5707963267948966 rad
-      pos: 1.5,28.5
-    - type: AtmosPipeColor
-      color: '#990000FF'
+      color: '#0055CCFF'
     - type: SonarDamageThreshold
 - proto: GasPipeStraight
   entities:
-  - uid: 7377
-    components:
-    - type: Transform
-      parent: 2
-      rot: 3.141592653589793 rad
-      pos: 20.5,19.5
-    - type: AtmosPipeColor
-      color: '#DAB73AFF'
-    - type: SonarDamageThreshold
   - uid: 7378
     components:
     - type: Transform
       parent: 2
       pos: -37.5,-25.5
-    - type: AtmosPipeColor
-      color: '#0055CCFF'
-    - type: SonarDamageThreshold
-  - uid: 7379
-    components:
-    - type: Transform
-      parent: 2
-      rot: -1.5707963267948966 rad
-      pos: 6.5,17.5
-    - type: AtmosPipeColor
-      color: '#0055CCFF'
-    - type: SonarDamageThreshold
-  - uid: 7380
-    components:
-    - type: Transform
-      parent: 2
-      pos: 2.5,17.5
-    - type: AtmosPipeColor
-      color: '#990000FF'
-    - type: SonarDamageThreshold
-  - uid: 7381
-    components:
-    - type: Transform
-      parent: 2
-      rot: -1.5707963267948966 rad
-      pos: 7.5,17.5
     - type: AtmosPipeColor
       color: '#0055CCFF'
     - type: SonarDamageThreshold
@@ -55794,15 +55732,6 @@ entities:
     - type: AtmosPipeColor
       color: '#0055CCFF'
     - type: SonarDamageThreshold
-  - uid: 7415
-    components:
-    - type: Transform
-      parent: 2
-      rot: 1.5707963267948966 rad
-      pos: 11.5,25.5
-    - type: AtmosPipeColor
-      color: '#0055CCFF'
-    - type: SonarDamageThreshold
   - uid: 7416
     components:
     - type: Transform
@@ -55880,23 +55809,6 @@ entities:
     - type: AtmosPipeColor
       color: '#0055CCFF'
     - type: SonarDamageThreshold
-  - uid: 7425
-    components:
-    - type: Transform
-      parent: 2
-      pos: -4.5,24.5
-    - type: AtmosPipeColor
-      color: '#0055CCFF'
-    - type: SonarDamageThreshold
-  - uid: 7426
-    components:
-    - type: Transform
-      parent: 2
-      rot: 1.5707963267948966 rad
-      pos: 9.5,25.5
-    - type: AtmosPipeColor
-      color: '#0055CCFF'
-    - type: SonarDamageThreshold
   - uid: 7427
     components:
     - type: Transform
@@ -55910,15 +55822,6 @@ entities:
     - type: Transform
       parent: 2
       pos: -9.5,-18.5
-    - type: AtmosPipeColor
-      color: '#0055CCFF'
-    - type: SonarDamageThreshold
-  - uid: 7429
-    components:
-    - type: Transform
-      parent: 2
-      rot: 1.5707963267948966 rad
-      pos: 8.5,25.5
     - type: AtmosPipeColor
       color: '#0055CCFF'
     - type: SonarDamageThreshold
@@ -55997,15 +55900,6 @@ entities:
       parent: 2
       rot: 1.5707963267948966 rad
       pos: 38.5,5.5
-    - type: AtmosPipeColor
-      color: '#0055CCFF'
-    - type: SonarDamageThreshold
-  - uid: 7439
-    components:
-    - type: Transform
-      parent: 2
-      rot: 3.141592653589793 rad
-      pos: 4.5,11.5
     - type: AtmosPipeColor
       color: '#0055CCFF'
     - type: SonarDamageThreshold
@@ -56103,24 +55997,6 @@ entities:
       parent: 2
       rot: -1.5707963267948966 rad
       pos: -13.5,-29.5
-    - type: SonarDamageThreshold
-  - uid: 7451
-    components:
-    - type: Transform
-      parent: 2
-      rot: 1.5707963267948966 rad
-      pos: 25.5,9.5
-    - type: AtmosPipeColor
-      color: '#0055CCFF'
-    - type: SonarDamageThreshold
-  - uid: 7452
-    components:
-    - type: Transform
-      parent: 2
-      rot: 1.5707963267948966 rad
-      pos: 9.5,24.5
-    - type: AtmosPipeColor
-      color: '#990000FF'
     - type: SonarDamageThreshold
   - uid: 7453
     components:
@@ -56254,15 +56130,6 @@ entities:
     - type: AtmosPipeColor
       color: '#0055CCFF'
     - type: SonarDamageThreshold
-  - uid: 7468
-    components:
-    - type: Transform
-      parent: 2
-      rot: 3.141592653589793 rad
-      pos: 4.5,26.5
-    - type: AtmosPipeColor
-      color: '#0055CCFF'
-    - type: SonarDamageThreshold
   - uid: 7469
     components:
     - type: Transform
@@ -56290,30 +56157,12 @@ entities:
     - type: AtmosPipeColor
       color: '#0055CCFF'
     - type: SonarDamageThreshold
-  - uid: 7472
-    components:
-    - type: Transform
-      parent: 2
-      rot: -1.5707963267948966 rad
-      pos: 24.5,17.5
-    - type: AtmosPipeColor
-      color: '#990000FF'
-    - type: SonarDamageThreshold
   - uid: 7473
     components:
     - type: Transform
       parent: 2
       rot: -1.5707963267948966 rad
       pos: -3.5,-14.5
-    - type: AtmosPipeColor
-      color: '#0055CCFF'
-    - type: SonarDamageThreshold
-  - uid: 7474
-    components:
-    - type: Transform
-      parent: 2
-      rot: -1.5707963267948966 rad
-      pos: -6.5,25.5
     - type: AtmosPipeColor
       color: '#0055CCFF'
     - type: SonarDamageThreshold
@@ -56350,29 +56199,11 @@ entities:
     - type: AtmosPipeColor
       color: '#0055CCFF'
     - type: SonarDamageThreshold
-  - uid: 7479
-    components:
-    - type: Transform
-      parent: 2
-      rot: 1.5707963267948966 rad
-      pos: 25.5,10.5
-    - type: AtmosPipeColor
-      color: '#990000FF'
-    - type: SonarDamageThreshold
   - uid: 7480
     components:
     - type: Transform
       parent: 2
       pos: -24.5,11.5
-    - type: AtmosPipeColor
-      color: '#0055CCFF'
-    - type: SonarDamageThreshold
-  - uid: 7481
-    components:
-    - type: Transform
-      parent: 2
-      rot: -1.5707963267948966 rad
-      pos: -7.5,25.5
     - type: AtmosPipeColor
       color: '#0055CCFF'
     - type: SonarDamageThreshold
@@ -57230,22 +57061,6 @@ entities:
       pos: 24.5,5.5
     - type: AtmosPipeColor
       color: '#0055CCFF'
-    - type: SonarDamageThreshold
-  - uid: 7583
-    components:
-    - type: Transform
-      parent: 2
-      pos: 15.5,4.5
-    - type: AtmosPipeColor
-      color: '#990000FF'
-    - type: SonarDamageThreshold
-  - uid: 7584
-    components:
-    - type: Transform
-      parent: 2
-      pos: 15.5,5.5
-    - type: AtmosPipeColor
-      color: '#990000FF'
     - type: SonarDamageThreshold
   - uid: 7585
     components:
@@ -58460,15 +58275,6 @@ entities:
     - type: AtmosPipeColor
       color: '#990000FF'
     - type: SonarDamageThreshold
-  - uid: 7725
-    components:
-    - type: Transform
-      parent: 2
-      rot: -1.5707963267948966 rad
-      pos: -5.5,25.5
-    - type: AtmosPipeColor
-      color: '#0055CCFF'
-    - type: SonarDamageThreshold
   - uid: 7726
     components:
     - type: Transform
@@ -58541,293 +58347,6 @@ entities:
     - type: AtmosPipeColor
       color: '#990000FF'
     - type: SonarDamageThreshold
-  - uid: 7734
-    components:
-    - type: Transform
-      parent: 2
-      rot: 3.141592653589793 rad
-      pos: 2.5,6.5
-    - type: AtmosPipeColor
-      color: '#990000FF'
-    - type: SonarDamageThreshold
-  - uid: 7735
-    components:
-    - type: Transform
-      parent: 2
-      rot: 3.141592653589793 rad
-      pos: 2.5,7.5
-    - type: AtmosPipeColor
-      color: '#990000FF'
-    - type: SonarDamageThreshold
-  - uid: 7736
-    components:
-    - type: Transform
-      parent: 2
-      rot: 3.141592653589793 rad
-      pos: 2.5,8.5
-    - type: AtmosPipeColor
-      color: '#990000FF'
-    - type: SonarDamageThreshold
-  - uid: 7737
-    components:
-    - type: Transform
-      parent: 2
-      rot: 3.141592653589793 rad
-      pos: 2.5,9.5
-    - type: AtmosPipeColor
-      color: '#990000FF'
-    - type: SonarDamageThreshold
-  - uid: 7738
-    components:
-    - type: Transform
-      parent: 2
-      rot: 3.141592653589793 rad
-      pos: 2.5,10.5
-    - type: AtmosPipeColor
-      color: '#990000FF'
-    - type: SonarDamageThreshold
-  - uid: 7739
-    components:
-    - type: Transform
-      parent: 2
-      rot: 3.141592653589793 rad
-      pos: 2.5,11.5
-    - type: AtmosPipeColor
-      color: '#990000FF'
-    - type: SonarDamageThreshold
-  - uid: 7740
-    components:
-    - type: Transform
-      parent: 2
-      rot: 3.141592653589793 rad
-      pos: 2.5,13.5
-    - type: AtmosPipeColor
-      color: '#990000FF'
-    - type: SonarDamageThreshold
-  - uid: 7741
-    components:
-    - type: Transform
-      parent: 2
-      rot: 3.141592653589793 rad
-      pos: 2.5,15.5
-    - type: AtmosPipeColor
-      color: '#990000FF'
-    - type: SonarDamageThreshold
-  - uid: 7742
-    components:
-    - type: Transform
-      parent: 2
-      rot: 3.141592653589793 rad
-      pos: 2.5,16.5
-    - type: AtmosPipeColor
-      color: '#990000FF'
-    - type: SonarDamageThreshold
-  - uid: 7743
-    components:
-    - type: Transform
-      parent: 2
-      rot: 3.141592653589793 rad
-      pos: 2.5,19.5
-    - type: AtmosPipeColor
-      color: '#990000FF'
-    - type: SonarDamageThreshold
-  - uid: 7744
-    components:
-    - type: Transform
-      parent: 2
-      rot: 3.141592653589793 rad
-      pos: 2.5,20.5
-    - type: AtmosPipeColor
-      color: '#990000FF'
-    - type: SonarDamageThreshold
-  - uid: 7745
-    components:
-    - type: Transform
-      parent: 2
-      rot: 3.141592653589793 rad
-      pos: 2.5,21.5
-    - type: AtmosPipeColor
-      color: '#990000FF'
-    - type: SonarDamageThreshold
-  - uid: 7746
-    components:
-    - type: Transform
-      parent: 2
-      rot: 3.141592653589793 rad
-      pos: 2.5,22.5
-    - type: AtmosPipeColor
-      color: '#990000FF'
-    - type: SonarDamageThreshold
-  - uid: 7747
-    components:
-    - type: Transform
-      parent: 2
-      rot: 3.141592653589793 rad
-      pos: 2.5,25.5
-    - type: AtmosPipeColor
-      color: '#990000FF'
-    - type: SonarDamageThreshold
-  - uid: 7748
-    components:
-    - type: Transform
-      parent: 2
-      rot: 3.141592653589793 rad
-      pos: 2.5,26.5
-    - type: AtmosPipeColor
-      color: '#990000FF'
-    - type: SonarDamageThreshold
-  - uid: 7749
-    components:
-    - type: Transform
-      parent: 2
-      rot: 3.141592653589793 rad
-      pos: 2.5,27.5
-    - type: AtmosPipeColor
-      color: '#990000FF'
-    - type: SonarDamageThreshold
-  - uid: 7751
-    components:
-    - type: Transform
-      parent: 2
-      rot: 3.141592653589793 rad
-      pos: 2.5,29.5
-    - type: AtmosPipeColor
-      color: '#990000FF'
-    - type: SonarDamageThreshold
-  - uid: 7752
-    components:
-    - type: Transform
-      parent: 2
-      rot: 3.141592653589793 rad
-      pos: 4.5,28.5
-    - type: AtmosPipeColor
-      color: '#0055CCFF'
-    - type: SonarDamageThreshold
-  - uid: 7753
-    components:
-    - type: Transform
-      parent: 2
-      rot: 3.141592653589793 rad
-      pos: 4.5,27.5
-    - type: AtmosPipeColor
-      color: '#0055CCFF'
-    - type: SonarDamageThreshold
-  - uid: 7754
-    components:
-    - type: Transform
-      parent: 2
-      rot: 3.141592653589793 rad
-      pos: 4.5,24.5
-    - type: AtmosPipeColor
-      color: '#0055CCFF'
-    - type: SonarDamageThreshold
-  - uid: 7755
-    components:
-    - type: Transform
-      parent: 2
-      rot: 3.141592653589793 rad
-      pos: 4.5,23.5
-    - type: AtmosPipeColor
-      color: '#0055CCFF'
-    - type: SonarDamageThreshold
-  - uid: 7756
-    components:
-    - type: Transform
-      parent: 2
-      rot: 3.141592653589793 rad
-      pos: 4.5,22.5
-    - type: AtmosPipeColor
-      color: '#0055CCFF'
-    - type: SonarDamageThreshold
-  - uid: 7757
-    components:
-    - type: Transform
-      parent: 2
-      rot: 3.141592653589793 rad
-      pos: 4.5,21.5
-    - type: AtmosPipeColor
-      color: '#0055CCFF'
-    - type: SonarDamageThreshold
-  - uid: 7758
-    components:
-    - type: Transform
-      parent: 2
-      pos: 4.5,18.5
-    - type: AtmosPipeColor
-      color: '#0055CCFF'
-    - type: SonarDamageThreshold
-  - uid: 7759
-    components:
-    - type: Transform
-      parent: 2
-      rot: 3.141592653589793 rad
-      pos: 4.5,16.5
-    - type: AtmosPipeColor
-      color: '#0055CCFF'
-    - type: SonarDamageThreshold
-  - uid: 7760
-    components:
-    - type: Transform
-      parent: 2
-      rot: 3.141592653589793 rad
-      pos: 4.5,15.5
-    - type: AtmosPipeColor
-      color: '#0055CCFF'
-    - type: SonarDamageThreshold
-  - uid: 7761
-    components:
-    - type: Transform
-      parent: 2
-      rot: 3.141592653589793 rad
-      pos: 4.5,12.5
-    - type: AtmosPipeColor
-      color: '#0055CCFF'
-    - type: SonarDamageThreshold
-  - uid: 7762
-    components:
-    - type: Transform
-      parent: 2
-      rot: 3.141592653589793 rad
-      pos: 4.5,10.5
-    - type: AtmosPipeColor
-      color: '#0055CCFF'
-    - type: SonarDamageThreshold
-  - uid: 7763
-    components:
-    - type: Transform
-      parent: 2
-      rot: 3.141592653589793 rad
-      pos: 4.5,9.5
-    - type: AtmosPipeColor
-      color: '#0055CCFF'
-    - type: SonarDamageThreshold
-  - uid: 7764
-    components:
-    - type: Transform
-      parent: 2
-      rot: 3.141592653589793 rad
-      pos: 4.5,8.5
-    - type: AtmosPipeColor
-      color: '#0055CCFF'
-    - type: SonarDamageThreshold
-  - uid: 7765
-    components:
-    - type: Transform
-      parent: 2
-      rot: 3.141592653589793 rad
-      pos: 4.5,7.5
-    - type: AtmosPipeColor
-      color: '#0055CCFF'
-    - type: SonarDamageThreshold
-  - uid: 7766
-    components:
-    - type: Transform
-      parent: 2
-      rot: 3.141592653589793 rad
-      pos: 4.5,6.5
-    - type: AtmosPipeColor
-      color: '#0055CCFF'
-    - type: SonarDamageThreshold
   - uid: 7767
     components:
     - type: Transform
@@ -58872,239 +58391,6 @@ entities:
       pos: 1.5,3.5
     - type: AtmosPipeColor
       color: '#990000FF'
-    - type: SonarDamageThreshold
-  - uid: 7772
-    components:
-    - type: Transform
-      parent: 2
-      rot: -1.5707963267948966 rad
-      pos: 3.5,24.5
-    - type: AtmosPipeColor
-      color: '#990000FF'
-    - type: SonarDamageThreshold
-  - uid: 7773
-    components:
-    - type: Transform
-      parent: 2
-      rot: -1.5707963267948966 rad
-      pos: 4.5,24.5
-    - type: AtmosPipeColor
-      color: '#990000FF'
-    - type: SonarDamageThreshold
-  - uid: 7774
-    components:
-    - type: Transform
-      parent: 2
-      rot: -1.5707963267948966 rad
-      pos: 5.5,24.5
-    - type: AtmosPipeColor
-      color: '#990000FF'
-    - type: SonarDamageThreshold
-  - uid: 7775
-    components:
-    - type: Transform
-      parent: 2
-      rot: -1.5707963267948966 rad
-      pos: 6.5,24.5
-    - type: AtmosPipeColor
-      color: '#990000FF'
-    - type: SonarDamageThreshold
-  - uid: 7776
-    components:
-    - type: Transform
-      parent: 2
-      rot: -1.5707963267948966 rad
-      pos: 5.5,25.5
-    - type: AtmosPipeColor
-      color: '#0055CCFF'
-    - type: SonarDamageThreshold
-  - uid: 7777
-    components:
-    - type: Transform
-      parent: 2
-      rot: -1.5707963267948966 rad
-      pos: 6.5,25.5
-    - type: AtmosPipeColor
-      color: '#0055CCFF'
-    - type: SonarDamageThreshold
-  - uid: 7778
-    components:
-    - type: Transform
-      parent: 2
-      rot: -1.5707963267948966 rad
-      pos: 2.5,25.5
-    - type: AtmosPipeColor
-      color: '#0055CCFF'
-    - type: SonarDamageThreshold
-  - uid: 7779
-    components:
-    - type: Transform
-      parent: 2
-      rot: -1.5707963267948966 rad
-      pos: 1.5,25.5
-    - type: AtmosPipeColor
-      color: '#0055CCFF'
-    - type: SonarDamageThreshold
-  - uid: 7780
-    components:
-    - type: Transform
-      parent: 2
-      rot: -1.5707963267948966 rad
-      pos: 0.5,25.5
-    - type: AtmosPipeColor
-      color: '#0055CCFF'
-    - type: SonarDamageThreshold
-  - uid: 7781
-    components:
-    - type: Transform
-      parent: 2
-      rot: -1.5707963267948966 rad
-      pos: -0.5,25.5
-    - type: AtmosPipeColor
-      color: '#0055CCFF'
-    - type: SonarDamageThreshold
-  - uid: 7782
-    components:
-    - type: Transform
-      parent: 2
-      rot: -1.5707963267948966 rad
-      pos: 1.5,24.5
-    - type: AtmosPipeColor
-      color: '#990000FF'
-    - type: SonarDamageThreshold
-  - uid: 7783
-    components:
-    - type: Transform
-      parent: 2
-      rot: -1.5707963267948966 rad
-      pos: 0.5,24.5
-    - type: AtmosPipeColor
-      color: '#990000FF'
-    - type: SonarDamageThreshold
-  - uid: 7784
-    components:
-    - type: Transform
-      parent: 2
-      rot: -1.5707963267948966 rad
-      pos: -0.5,24.5
-    - type: AtmosPipeColor
-      color: '#990000FF'
-    - type: SonarDamageThreshold
-  - uid: 7785
-    components:
-    - type: Transform
-      parent: 2
-      rot: 1.5707963267948966 rad
-      pos: 8.5,24.5
-    - type: AtmosPipeColor
-      color: '#990000FF'
-    - type: SonarDamageThreshold
-  - uid: 7786
-    components:
-    - type: Transform
-      parent: 2
-      pos: 4.5,14.5
-    - type: AtmosPipeColor
-      color: '#0055CCFF'
-    - type: SonarDamageThreshold
-  - uid: 7787
-    components:
-    - type: Transform
-      parent: 2
-      rot: 1.5707963267948966 rad
-      pos: 5.5,14.5
-    - type: AtmosPipeColor
-      color: '#990000FF'
-    - type: SonarDamageThreshold
-  - uid: 7788
-    components:
-    - type: Transform
-      parent: 2
-      rot: 1.5707963267948966 rad
-      pos: 4.5,14.5
-    - type: AtmosPipeColor
-      color: '#990000FF'
-    - type: SonarDamageThreshold
-  - uid: 7789
-    components:
-    - type: Transform
-      parent: 2
-      rot: 1.5707963267948966 rad
-      pos: 5.5,20.5
-    - type: AtmosPipeColor
-      color: '#0055CCFF'
-    - type: SonarDamageThreshold
-  - uid: 7790
-    components:
-    - type: Transform
-      parent: 2
-      rot: -1.5707963267948966 rad
-      pos: 3.5,20.5
-    - type: AtmosPipeColor
-      color: '#0055CCFF'
-    - type: SonarDamageThreshold
-  - uid: 7791
-    components:
-    - type: Transform
-      parent: 2
-      rot: -1.5707963267948966 rad
-      pos: 2.5,20.5
-    - type: AtmosPipeColor
-      color: '#0055CCFF'
-    - type: SonarDamageThreshold
-  - uid: 7792
-    components:
-    - type: Transform
-      parent: 2
-      rot: -1.5707963267948966 rad
-      pos: 1.5,20.5
-    - type: AtmosPipeColor
-      color: '#0055CCFF'
-    - type: SonarDamageThreshold
-  - uid: 7793
-    components:
-    - type: Transform
-      parent: 2
-      rot: -1.5707963267948966 rad
-      pos: 0.5,20.5
-    - type: AtmosPipeColor
-      color: '#0055CCFF'
-    - type: SonarDamageThreshold
-  - uid: 7794
-    components:
-    - type: Transform
-      parent: 2
-      rot: -1.5707963267948966 rad
-      pos: -0.5,20.5
-    - type: AtmosPipeColor
-      color: '#0055CCFF'
-    - type: SonarDamageThreshold
-  - uid: 7795
-    components:
-    - type: Transform
-      parent: 2
-      rot: -1.5707963267948966 rad
-      pos: -1.5,20.5
-    - type: AtmosPipeColor
-      color: '#0055CCFF'
-    - type: SonarDamageThreshold
-  - uid: 7796
-    components:
-    - type: Transform
-      parent: 2
-      rot: -1.5707963267948966 rad
-      pos: -2.5,20.5
-    - type: AtmosPipeColor
-      color: '#0055CCFF'
-    - type: SonarDamageThreshold
-  - uid: 7797
-    components:
-    - type: Transform
-      parent: 2
-      rot: -1.5707963267948966 rad
-      pos: -3.5,20.5
-    - type: AtmosPipeColor
-      color: '#0055CCFF'
     - type: SonarDamageThreshold
   - uid: 7798
     components:
@@ -59152,42 +58438,6 @@ entities:
     - type: Transform
       parent: 2
       pos: -18.5,25.5
-    - type: AtmosPipeColor
-      color: '#0055CCFF'
-    - type: SonarDamageThreshold
-  - uid: 7804
-    components:
-    - type: Transform
-      parent: 2
-      rot: -1.5707963267948966 rad
-      pos: -8.5,25.5
-    - type: AtmosPipeColor
-      color: '#0055CCFF'
-    - type: SonarDamageThreshold
-  - uid: 7805
-    components:
-    - type: Transform
-      parent: 2
-      rot: 3.141592653589793 rad
-      pos: -4.5,23.5
-    - type: AtmosPipeColor
-      color: '#0055CCFF'
-    - type: SonarDamageThreshold
-  - uid: 7806
-    components:
-    - type: Transform
-      parent: 2
-      rot: 3.141592653589793 rad
-      pos: -4.5,22.5
-    - type: AtmosPipeColor
-      color: '#0055CCFF'
-    - type: SonarDamageThreshold
-  - uid: 7807
-    components:
-    - type: Transform
-      parent: 2
-      rot: 3.141592653589793 rad
-      pos: -4.5,21.5
     - type: AtmosPipeColor
       color: '#0055CCFF'
     - type: SonarDamageThreshold
@@ -60872,15 +60122,6 @@ entities:
     - type: AtmosPipeColor
       color: '#990000FF'
     - type: SonarDamageThreshold
-  - uid: 8003
-    components:
-    - type: Transform
-      parent: 2
-      rot: -1.5707963267948966 rad
-      pos: 25.5,17.5
-    - type: AtmosPipeColor
-      color: '#990000FF'
-    - type: SonarDamageThreshold
   - uid: 8004
     components:
     - type: Transform
@@ -62252,196 +61493,6 @@ entities:
     - type: AtmosPipeColor
       color: '#0055CCFF'
     - type: SonarDamageThreshold
-  - uid: 8160
-    components:
-    - type: Transform
-      parent: 2
-      rot: 1.5707963267948966 rad
-      pos: 3.5,29.5
-    - type: AtmosPipeColor
-      color: '#0055CCFF'
-    - type: SonarDamageThreshold
-  - uid: 8161
-    components:
-    - type: Transform
-      parent: 2
-      rot: 1.5707963267948966 rad
-      pos: 2.5,29.5
-    - type: AtmosPipeColor
-      color: '#0055CCFF'
-    - type: SonarDamageThreshold
-  - uid: 8162
-    components:
-    - type: Transform
-      parent: 2
-      rot: 1.5707963267948966 rad
-      pos: 1.5,29.5
-    - type: AtmosPipeColor
-      color: '#0055CCFF'
-    - type: SonarDamageThreshold
-  - uid: 8163
-    components:
-    - type: Transform
-      parent: 2
-      rot: 1.5707963267948966 rad
-      pos: 0.5,29.5
-    - type: AtmosPipeColor
-      color: '#0055CCFF'
-    - type: SonarDamageThreshold
-  - uid: 8164
-    components:
-    - type: Transform
-      parent: 2
-      rot: 1.5707963267948966 rad
-      pos: -0.5,29.5
-    - type: AtmosPipeColor
-      color: '#0055CCFF'
-    - type: SonarDamageThreshold
-  - uid: 8165
-    components:
-    - type: Transform
-      parent: 2
-      rot: 1.5707963267948966 rad
-      pos: -1.5,29.5
-    - type: AtmosPipeColor
-      color: '#0055CCFF'
-    - type: SonarDamageThreshold
-  - uid: 8166
-    components:
-    - type: Transform
-      parent: 2
-      pos: -2.5,30.5
-    - type: AtmosPipeColor
-      color: '#0055CCFF'
-    - type: SonarDamageThreshold
-  - uid: 8167
-    components:
-    - type: Transform
-      parent: 2
-      pos: -2.5,31.5
-    - type: AtmosPipeColor
-      color: '#0055CCFF'
-    - type: SonarDamageThreshold
-  - uid: 8168
-    components:
-    - type: Transform
-      parent: 2
-      pos: -2.5,32.5
-    - type: AtmosPipeColor
-      color: '#0055CCFF'
-    - type: SonarDamageThreshold
-  - uid: 8169
-    components:
-    - type: Transform
-      parent: 2
-      pos: -2.5,33.5
-    - type: AtmosPipeColor
-      color: '#0055CCFF'
-    - type: SonarDamageThreshold
-  - uid: 8170
-    components:
-    - type: Transform
-      parent: 2
-      pos: -2.5,34.5
-    - type: AtmosPipeColor
-      color: '#0055CCFF'
-    - type: SonarDamageThreshold
-  - uid: 8171
-    components:
-    - type: Transform
-      parent: 2
-      pos: -2.5,36.5
-    - type: AtmosPipeColor
-      color: '#0055CCFF'
-    - type: SonarDamageThreshold
-  - uid: 8172
-    components:
-    - type: Transform
-      parent: 2
-      pos: -2.5,37.5
-    - type: AtmosPipeColor
-      color: '#0055CCFF'
-    - type: SonarDamageThreshold
-  - uid: 8173
-    components:
-    - type: Transform
-      parent: 2
-      pos: -2.5,38.5
-    - type: AtmosPipeColor
-      color: '#0055CCFF'
-    - type: SonarDamageThreshold
-  - uid: 8174
-    components:
-    - type: Transform
-      parent: 2
-      pos: -2.5,39.5
-    - type: AtmosPipeColor
-      color: '#0055CCFF'
-    - type: SonarDamageThreshold
-  - uid: 8175
-    components:
-    - type: Transform
-      parent: 2
-      pos: -2.5,40.5
-    - type: AtmosPipeColor
-      color: '#0055CCFF'
-    - type: SonarDamageThreshold
-  - uid: 8176
-    components:
-    - type: Transform
-      parent: 2
-      pos: -2.5,41.5
-    - type: AtmosPipeColor
-      color: '#0055CCFF'
-    - type: SonarDamageThreshold
-  - uid: 8177
-    components:
-    - type: Transform
-      parent: 2
-      pos: -2.5,42.5
-    - type: AtmosPipeColor
-      color: '#0055CCFF'
-    - type: SonarDamageThreshold
-  - uid: 8178
-    components:
-    - type: Transform
-      parent: 2
-      pos: -2.5,43.5
-    - type: AtmosPipeColor
-      color: '#0055CCFF'
-    - type: SonarDamageThreshold
-  - uid: 8179
-    components:
-    - type: Transform
-      parent: 2
-      pos: -2.5,44.5
-    - type: AtmosPipeColor
-      color: '#0055CCFF'
-    - type: SonarDamageThreshold
-  - uid: 8180
-    components:
-    - type: Transform
-      parent: 2
-      pos: -2.5,45.5
-    - type: AtmosPipeColor
-      color: '#0055CCFF'
-    - type: SonarDamageThreshold
-  - uid: 8181
-    components:
-    - type: Transform
-      parent: 2
-      pos: -2.5,46.5
-    - type: AtmosPipeColor
-      color: '#0055CCFF'
-    - type: SonarDamageThreshold
-  - uid: 8182
-    components:
-    - type: Transform
-      parent: 2
-      pos: -2.5,47.5
-    - type: AtmosPipeColor
-      color: '#0055CCFF'
-    - type: SonarDamageThreshold
   - uid: 8183
     components:
     - type: Transform
@@ -62572,78 +61623,6 @@ entities:
       parent: 2
       rot: -1.5707963267948966 rad
       pos: -17.5,28.5
-    - type: AtmosPipeColor
-      color: '#0055CCFF'
-    - type: SonarDamageThreshold
-  - uid: 8198
-    components:
-    - type: Transform
-      parent: 2
-      rot: -1.5707963267948966 rad
-      pos: -15.5,28.5
-    - type: AtmosPipeColor
-      color: '#0055CCFF'
-    - type: SonarDamageThreshold
-  - uid: 8199
-    components:
-    - type: Transform
-      parent: 2
-      rot: -1.5707963267948966 rad
-      pos: -14.5,28.5
-    - type: AtmosPipeColor
-      color: '#0055CCFF'
-    - type: SonarDamageThreshold
-  - uid: 8200
-    components:
-    - type: Transform
-      parent: 2
-      rot: -1.5707963267948966 rad
-      pos: -13.5,28.5
-    - type: AtmosPipeColor
-      color: '#0055CCFF'
-    - type: SonarDamageThreshold
-  - uid: 8201
-    components:
-    - type: Transform
-      parent: 2
-      rot: -1.5707963267948966 rad
-      pos: -12.5,28.5
-    - type: AtmosPipeColor
-      color: '#0055CCFF'
-    - type: SonarDamageThreshold
-  - uid: 8202
-    components:
-    - type: Transform
-      parent: 2
-      rot: -1.5707963267948966 rad
-      pos: -11.5,28.5
-    - type: AtmosPipeColor
-      color: '#0055CCFF'
-    - type: SonarDamageThreshold
-  - uid: 8203
-    components:
-    - type: Transform
-      parent: 2
-      rot: -1.5707963267948966 rad
-      pos: -10.5,28.5
-    - type: AtmosPipeColor
-      color: '#0055CCFF'
-    - type: SonarDamageThreshold
-  - uid: 8204
-    components:
-    - type: Transform
-      parent: 2
-      rot: 3.141592653589793 rad
-      pos: -9.5,27.5
-    - type: AtmosPipeColor
-      color: '#0055CCFF'
-    - type: SonarDamageThreshold
-  - uid: 8205
-    components:
-    - type: Transform
-      parent: 2
-      rot: 3.141592653589793 rad
-      pos: -9.5,26.5
     - type: AtmosPipeColor
       color: '#0055CCFF'
     - type: SonarDamageThreshold
@@ -66492,303 +65471,6 @@ entities:
     - type: AtmosPipeColor
       color: '#0055CCFF'
     - type: SonarDamageThreshold
-  - uid: 8662
-    components:
-    - type: Transform
-      parent: 2
-      rot: 1.5707963267948966 rad
-      pos: 6.5,14.5
-    - type: AtmosPipeColor
-      color: '#990000FF'
-    - type: SonarDamageThreshold
-  - uid: 8663
-    components:
-    - type: Transform
-      parent: 2
-      rot: 1.5707963267948966 rad
-      pos: 8.5,14.5
-    - type: AtmosPipeColor
-      color: '#990000FF'
-    - type: SonarDamageThreshold
-  - uid: 8664
-    components:
-    - type: Transform
-      parent: 2
-      pos: 7.5,15.5
-    - type: AtmosPipeColor
-      color: '#990000FF'
-    - type: SonarDamageThreshold
-  - uid: 8665
-    components:
-    - type: Transform
-      parent: 2
-      pos: 8.5,15.5
-    - type: AtmosPipeColor
-      color: '#0055CCFF'
-    - type: SonarDamageThreshold
-  - uid: 8666
-    components:
-    - type: Transform
-      parent: 2
-      pos: 8.5,16.5
-    - type: AtmosPipeColor
-      color: '#0055CCFF'
-    - type: SonarDamageThreshold
-  - uid: 8667
-    components:
-    - type: Transform
-      parent: 2
-      rot: 3.141592653589793 rad
-      pos: 22.5,16.5
-    - type: AtmosPipeColor
-      color: '#3FA43FFF'
-    - type: SonarDamageThreshold
-  - uid: 8668
-    components:
-    - type: Transform
-      parent: 2
-      rot: 3.141592653589793 rad
-      pos: 14.5,7.5
-    - type: AtmosPipeColor
-      color: '#0055CCFF'
-    - type: SonarDamageThreshold
-  - uid: 8669
-    components:
-    - type: Transform
-      parent: 2
-      rot: 3.141592653589793 rad
-      pos: 14.5,8.5
-    - type: AtmosPipeColor
-      color: '#0055CCFF'
-    - type: SonarDamageThreshold
-  - uid: 8670
-    components:
-    - type: Transform
-      parent: 2
-      rot: 3.141592653589793 rad
-      pos: 14.5,9.5
-    - type: AtmosPipeColor
-      color: '#0055CCFF'
-    - type: SonarDamageThreshold
-  - uid: 8671
-    components:
-    - type: Transform
-      parent: 2
-      rot: 1.5707963267948966 rad
-      pos: 18.5,17.5
-    - type: AtmosPipeColor
-      color: '#990000FF'
-    - type: SonarDamageThreshold
-  - uid: 8672
-    components:
-    - type: Transform
-      parent: 2
-      pos: 17.5,15.5
-    - type: AtmosPipeColor
-      color: '#990000FF'
-    - type: SonarDamageThreshold
-  - uid: 8673
-    components:
-    - type: Transform
-      parent: 2
-      pos: 17.5,14.5
-    - type: AtmosPipeColor
-      color: '#990000FF'
-    - type: SonarDamageThreshold
-  - uid: 8674
-    components:
-    - type: Transform
-      parent: 2
-      pos: 16.5,12.5
-    - type: AtmosPipeColor
-      color: '#990000FF'
-    - type: SonarDamageThreshold
-  - uid: 8675
-    components:
-    - type: Transform
-      parent: 2
-      pos: 16.5,11.5
-    - type: AtmosPipeColor
-      color: '#990000FF'
-    - type: SonarDamageThreshold
-  - uid: 8676
-    components:
-    - type: Transform
-      parent: 2
-      rot: -1.5707963267948966 rad
-      pos: 17.5,10.5
-    - type: AtmosPipeColor
-      color: '#990000FF'
-    - type: SonarDamageThreshold
-  - uid: 8678
-    components:
-    - type: Transform
-      parent: 2
-      rot: 3.141592653589793 rad
-      pos: 15.5,6.5
-    - type: AtmosPipeColor
-      color: '#990000FF'
-    - type: SonarDamageThreshold
-  - uid: 8679
-    components:
-    - type: Transform
-      parent: 2
-      rot: 3.141592653589793 rad
-      pos: 15.5,7.5
-    - type: AtmosPipeColor
-      color: '#990000FF'
-    - type: SonarDamageThreshold
-  - uid: 8680
-    components:
-    - type: Transform
-      parent: 2
-      rot: 3.141592653589793 rad
-      pos: 15.5,8.5
-    - type: AtmosPipeColor
-      color: '#990000FF'
-    - type: SonarDamageThreshold
-  - uid: 8681
-    components:
-    - type: Transform
-      parent: 2
-      rot: 3.141592653589793 rad
-      pos: 23.5,10.5
-    - type: AtmosPipeColor
-      color: '#0055CCFF'
-    - type: SonarDamageThreshold
-  - uid: 8682
-    components:
-    - type: Transform
-      parent: 2
-      rot: 3.141592653589793 rad
-      pos: 23.5,11.5
-    - type: AtmosPipeColor
-      color: '#0055CCFF'
-    - type: SonarDamageThreshold
-  - uid: 8683
-    components:
-    - type: Transform
-      parent: 2
-      rot: 3.141592653589793 rad
-      pos: 23.5,12.5
-    - type: AtmosPipeColor
-      color: '#0055CCFF'
-    - type: SonarDamageThreshold
-  - uid: 8684
-    components:
-    - type: Transform
-      parent: 2
-      rot: 3.141592653589793 rad
-      pos: 23.5,13.5
-    - type: AtmosPipeColor
-      color: '#0055CCFF'
-    - type: SonarDamageThreshold
-  - uid: 8685
-    components:
-    - type: Transform
-      parent: 2
-      rot: 3.141592653589793 rad
-      pos: 23.5,14.5
-    - type: AtmosPipeColor
-      color: '#0055CCFF'
-    - type: SonarDamageThreshold
-  - uid: 8686
-    components:
-    - type: Transform
-      parent: 2
-      rot: 1.5707963267948966 rad
-      pos: 22.5,15.5
-    - type: AtmosPipeColor
-      color: '#0055CCFF'
-    - type: SonarDamageThreshold
-  - uid: 8687
-    components:
-    - type: Transform
-      parent: 2
-      rot: 1.5707963267948966 rad
-      pos: 20.5,15.5
-    - type: AtmosPipeColor
-      color: '#0055CCFF'
-    - type: SonarDamageThreshold
-  - uid: 8688
-    components:
-    - type: Transform
-      parent: 2
-      rot: 1.5707963267948966 rad
-      pos: 19.5,15.5
-    - type: AtmosPipeColor
-      color: '#0055CCFF'
-    - type: SonarDamageThreshold
-  - uid: 8689
-    components:
-    - type: Transform
-      parent: 2
-      pos: 18.5,16.5
-    - type: AtmosPipeColor
-      color: '#0055CCFF'
-    - type: SonarDamageThreshold
-  - uid: 8690
-    components:
-    - type: Transform
-      parent: 2
-      pos: 18.5,17.5
-    - type: AtmosPipeColor
-      color: '#0055CCFF'
-    - type: SonarDamageThreshold
-  - uid: 8691
-    components:
-    - type: Transform
-      parent: 2
-      rot: -1.5707963267948966 rad
-      pos: 22.5,9.5
-    - type: AtmosPipeColor
-      color: '#0055CCFF'
-    - type: SonarDamageThreshold
-  - uid: 8692
-    components:
-    - type: Transform
-      parent: 2
-      rot: -1.5707963267948966 rad
-      pos: 21.5,9.5
-    - type: AtmosPipeColor
-      color: '#0055CCFF'
-    - type: SonarDamageThreshold
-  - uid: 8693
-    components:
-    - type: Transform
-      parent: 2
-      rot: 3.141592653589793 rad
-      pos: 20.5,7.5
-    - type: AtmosPipeColor
-      color: '#0055CCFF'
-    - type: SonarDamageThreshold
-  - uid: 8694
-    components:
-    - type: Transform
-      parent: 2
-      rot: 3.141592653589793 rad
-      pos: 20.5,6.5
-    - type: AtmosPipeColor
-      color: '#0055CCFF'
-    - type: SonarDamageThreshold
-  - uid: 8695
-    components:
-    - type: Transform
-      parent: 2
-      rot: 1.5707963267948966 rad
-      pos: 3.5,14.5
-    - type: AtmosPipeColor
-      color: '#990000FF'
-    - type: SonarDamageThreshold
-  - uid: 8696
-    components:
-    - type: Transform
-      parent: 2
-      rot: -1.5707963267948966 rad
-      pos: 5.5,17.5
-    - type: AtmosPipeColor
-      color: '#0055CCFF'
-    - type: SonarDamageThreshold
   - uid: 8697
     components:
     - type: Transform
@@ -67038,24 +65720,6 @@ entities:
     - type: AtmosPipeColor
       color: '#990000FF'
     - type: SonarDamageThreshold
-  - uid: 8725
-    components:
-    - type: Transform
-      parent: 2
-      rot: 3.141592653589793 rad
-      pos: 22.5,19.5
-    - type: AtmosPipeColor
-      color: '#3FA43FFF'
-    - type: SonarDamageThreshold
-  - uid: 8726
-    components:
-    - type: Transform
-      parent: 2
-      rot: 3.141592653589793 rad
-      pos: 22.5,18.5
-    - type: AtmosPipeColor
-      color: '#3FA43FFF'
-    - type: SonarDamageThreshold
   - uid: 8727
     components:
     - type: Transform
@@ -67065,15 +65729,6 @@ entities:
     - type: AtmosPipeColor
       color: '#0055CCFF'
     - type: SonarDamageThreshold
-  - uid: 8728
-    components:
-    - type: Transform
-      parent: 2
-      rot: 3.141592653589793 rad
-      pos: 22.5,17.5
-    - type: AtmosPipeColor
-      color: '#3FA43FFF'
-    - type: SonarDamageThreshold
   - uid: 8729
     components:
     - type: Transform
@@ -67082,15 +65737,6 @@ entities:
       pos: 1.5,-33.5
     - type: AtmosPipeColor
       color: '#0055CCFF'
-    - type: SonarDamageThreshold
-  - uid: 8730
-    components:
-    - type: Transform
-      parent: 2
-      rot: -1.5707963267948966 rad
-      pos: 18.5,16.5
-    - type: AtmosPipeColor
-      color: '#990000FF'
     - type: SonarDamageThreshold
   - uid: 8731
     components:
@@ -67213,24 +65859,6 @@ entities:
     - type: AtmosPipeColor
       color: '#0055CCFF'
     - type: SonarDamageThreshold
-  - uid: 12118
-    components:
-    - type: Transform
-      parent: 2
-      rot: 1.5707963267948966 rad
-      pos: 24.5,9.5
-    - type: AtmosPipeColor
-      color: '#0055CCFF'
-    - type: SonarDamageThreshold
-  - uid: 12641
-    components:
-    - type: Transform
-      parent: 2
-      rot: 1.5707963267948966 rad
-      pos: 20.5,10.5
-    - type: AtmosPipeColor
-      color: '#990000FF'
-    - type: SonarDamageThreshold
   - uid: 15027
     components:
     - type: Transform
@@ -67303,62 +65931,26 @@ entities:
     - type: AtmosPipeColor
       color: '#0055CCFF'
     - type: SonarDamageThreshold
-  - uid: 15258
+- proto: GasPipeStraightAlt1
+  entities:
+  - uid: 8173
     components:
     - type: Transform
       parent: 2
       rot: 3.141592653589793 rad
-      pos: -4.5,30.5
+      pos: 22.5,18.5
     - type: AtmosPipeColor
-      color: '#0055CCFF'
+      color: '#3FA43FFF'
     - type: SonarDamageThreshold
-  - uid: 15259
+  - uid: 8675
     components:
     - type: Transform
       parent: 2
-      rot: 1.5707963267948966 rad
-      pos: -3.5,29.5
+      rot: 3.141592653589793 rad
+      pos: 22.5,17.5
     - type: AtmosPipeColor
-      color: '#0055CCFF'
+      color: '#3FA43FFF'
     - type: SonarDamageThreshold
-  - uid: 15319
-    components:
-    - type: Transform
-      parent: 2
-      rot: 1.5707963267948966 rad
-      pos: 21.5,10.5
-    - type: AtmosPipeColor
-      color: '#990000FF'
-    - type: SonarDamageThreshold
-  - uid: 15320
-    components:
-    - type: Transform
-      parent: 2
-      rot: 1.5707963267948966 rad
-      pos: 22.5,10.5
-    - type: AtmosPipeColor
-      color: '#990000FF'
-    - type: SonarDamageThreshold
-  - uid: 15321
-    components:
-    - type: Transform
-      parent: 2
-      rot: 1.5707963267948966 rad
-      pos: 23.5,10.5
-    - type: AtmosPipeColor
-      color: '#990000FF'
-    - type: SonarDamageThreshold
-  - uid: 15322
-    components:
-    - type: Transform
-      parent: 2
-      rot: 1.5707963267948966 rad
-      pos: 24.5,10.5
-    - type: AtmosPipeColor
-      color: '#990000FF'
-    - type: SonarDamageThreshold
-- proto: GasPipeStraightAlt1
-  entities:
   - uid: 8745
     components:
     - type: Transform
@@ -67422,62 +66014,53 @@ entities:
     - type: AtmosPipeColor
       color: '#3FA43FFF'
     - type: SonarDamageThreshold
-  - uid: 15249
+  - uid: 12118
     components:
     - type: Transform
       parent: 2
       rot: 3.141592653589793 rad
-      pos: -5.5,30.5
+      pos: 22.5,19.5
     - type: AtmosPipeColor
-      color: '#990000FF'
+      color: '#3FA43FFF'
     - type: SonarDamageThreshold
-  - uid: 15250
+  - uid: 12119
     components:
     - type: Transform
       parent: 2
-      rot: 1.5707963267948966 rad
-      pos: -4.5,29.5
+      rot: 3.141592653589793 rad
+      pos: 22.5,20.5
     - type: AtmosPipeColor
-      color: '#990000FF'
-    - type: SonarDamageThreshold
-  - uid: 15251
-    components:
-    - type: Transform
-      parent: 2
-      rot: 1.5707963267948966 rad
-      pos: -3.5,29.5
-    - type: AtmosPipeColor
-      color: '#990000FF'
-    - type: SonarDamageThreshold
-  - uid: 15252
-    components:
-    - type: Transform
-      parent: 2
-      rot: 1.5707963267948966 rad
-      pos: -2.5,29.5
-    - type: AtmosPipeColor
-      color: '#990000FF'
-    - type: SonarDamageThreshold
-  - uid: 15253
-    components:
-    - type: Transform
-      parent: 2
-      rot: 1.5707963267948966 rad
-      pos: -1.5,29.5
-    - type: AtmosPipeColor
-      color: '#990000FF'
-    - type: SonarDamageThreshold
-  - uid: 15254
-    components:
-    - type: Transform
-      parent: 2
-      rot: 1.5707963267948966 rad
-      pos: -0.5,29.5
-    - type: AtmosPipeColor
-      color: '#990000FF'
+      color: '#3FA43FFF'
     - type: SonarDamageThreshold
 - proto: GasPipeStraightAlt2
   entities:
+  - uid: 7373
+    components:
+    - type: Transform
+      parent: 2
+      rot: 3.141592653589793 rad
+      pos: 20.5,19.5
+    - type: AtmosPipeColor
+      color: '#DAB73AFF'
+    - type: SonarDamageThreshold
+  - uid: 8673
+    components:
+    - type: Transform
+      parent: 2
+      rot: 3.141592653589793 rad
+      pos: 20.5,18.5
+    - type: AtmosPipeColor
+      color: '#DAB73AFF'
+    - type: SonarDamageThreshold
+  - uid: 8674
+    components:
+    - type: Transform
+      parent: 2
+      rot: 3.141592653589793 rad
+      pos: 20.5,17.5
+    - type: AtmosPipeColor
+      color: '#DAB73AFF'
+    - type: SonarDamageThreshold
   - uid: 8752
     components:
     - type: Transform
@@ -67541,8 +66124,623 @@ entities:
     - type: AtmosPipeColor
       color: '#DAB73AFF'
     - type: SonarDamageThreshold
+  - uid: 8893
+    components:
+    - type: Transform
+      parent: 2
+      rot: 3.141592653589793 rad
+      pos: 20.5,20.5
+    - type: AtmosPipeColor
+      color: '#DAB73AFF'
+    - type: SonarDamageThreshold
 - proto: GasPipeStraightAlt3
   entities:
+  - uid: 5941
+    components:
+    - type: Transform
+      parent: 2
+      rot: 3.141592653589793 rad
+      pos: -2.5,45.5
+    - type: AtmosPipeColor
+      color: '#0055CCFF'
+    - type: SonarDamageThreshold
+  - uid: 6827
+    components:
+    - type: Transform
+      parent: 2
+      rot: 3.141592653589793 rad
+      pos: -2.5,44.5
+    - type: AtmosPipeColor
+      color: '#0055CCFF'
+    - type: SonarDamageThreshold
+  - uid: 7168
+    components:
+    - type: Transform
+      parent: 2
+      rot: 1.5707963267948966 rad
+      pos: -1.5,29.5
+    - type: AtmosPipeColor
+      color: '#0055CCFF'
+    - type: SonarDamageThreshold
+  - uid: 7243
+    components:
+    - type: Transform
+      parent: 2
+      rot: -1.5707963267948966 rad
+      pos: 23.5,16.5
+    - type: AtmosPipeColor
+      color: '#0055CCFF'
+    - type: SonarDamageThreshold
+  - uid: 7313
+    components:
+    - type: Transform
+      parent: 2
+      pos: 18.5,16.5
+    - type: AtmosPipeColor
+      color: '#0055CCFF'
+    - type: SonarDamageThreshold
+  - uid: 7375
+    components:
+    - type: Transform
+      parent: 2
+      rot: 1.5707963267948966 rad
+      pos: 15.5,7.5
+    - type: AtmosPipeColor
+      color: '#0055CCFF'
+    - type: SonarDamageThreshold
+  - uid: 7379
+    components:
+    - type: Transform
+      parent: 2
+      rot: -1.5707963267948966 rad
+      pos: 5.5,14.5
+    - type: AtmosPipeColor
+      color: '#0055CCFF'
+    - type: SonarDamageThreshold
+  - uid: 7381
+    components:
+    - type: Transform
+      parent: 2
+      rot: -1.5707963267948966 rad
+      pos: 6.5,14.5
+    - type: AtmosPipeColor
+      color: '#0055CCFF'
+    - type: SonarDamageThreshold
+  - uid: 7415
+    components:
+    - type: Transform
+      parent: 2
+      rot: 3.141592653589793 rad
+      pos: -2.5,43.5
+    - type: AtmosPipeColor
+      color: '#0055CCFF'
+    - type: SonarDamageThreshold
+  - uid: 7426
+    components:
+    - type: Transform
+      parent: 2
+      rot: 3.141592653589793 rad
+      pos: -2.5,41.5
+    - type: AtmosPipeColor
+      color: '#0055CCFF'
+    - type: SonarDamageThreshold
+  - uid: 7429
+    components:
+    - type: Transform
+      parent: 2
+      rot: 3.141592653589793 rad
+      pos: -2.5,40.5
+    - type: AtmosPipeColor
+      color: '#0055CCFF'
+    - type: SonarDamageThreshold
+  - uid: 7439
+    components:
+    - type: Transform
+      parent: 2
+      rot: 3.141592653589793 rad
+      pos: 17.5,11.5
+    - type: AtmosPipeColor
+      color: '#0055CCFF'
+    - type: SonarDamageThreshold
+  - uid: 7451
+    components:
+    - type: Transform
+      parent: 2
+      rot: 3.141592653589793 rad
+      pos: -2.5,46.5
+    - type: AtmosPipeColor
+      color: '#0055CCFF'
+    - type: SonarDamageThreshold
+  - uid: 7452
+    components:
+    - type: Transform
+      parent: 2
+      rot: 3.141592653589793 rad
+      pos: -2.5,36.5
+    - type: AtmosPipeColor
+      color: '#0055CCFF'
+    - type: SonarDamageThreshold
+  - uid: 7472
+    components:
+    - type: Transform
+      parent: 2
+      rot: 1.5707963267948966 rad
+      pos: 0.5,29.5
+    - type: AtmosPipeColor
+      color: '#0055CCFF'
+    - type: SonarDamageThreshold
+  - uid: 7474
+    components:
+    - type: Transform
+      parent: 2
+      rot: 3.141592653589793 rad
+      pos: 17.5,10.5
+    - type: AtmosPipeColor
+      color: '#0055CCFF'
+    - type: SonarDamageThreshold
+  - uid: 7479
+    components:
+    - type: Transform
+      parent: 2
+      rot: 1.5707963267948966 rad
+      pos: 1.5,29.5
+    - type: AtmosPipeColor
+      color: '#0055CCFF'
+    - type: SonarDamageThreshold
+  - uid: 7481
+    components:
+    - type: Transform
+      parent: 2
+      rot: -1.5707963267948966 rad
+      pos: 24.5,16.5
+    - type: AtmosPipeColor
+      color: '#0055CCFF'
+    - type: SonarDamageThreshold
+  - uid: 7584
+    components:
+    - type: Transform
+      parent: 2
+      rot: 1.5707963267948966 rad
+      pos: -0.5,29.5
+    - type: AtmosPipeColor
+      color: '#0055CCFF'
+    - type: SonarDamageThreshold
+  - uid: 7743
+    components:
+    - type: Transform
+      parent: 2
+      pos: 4.5,16.5
+    - type: AtmosPipeColor
+      color: '#0055CCFF'
+    - type: SonarDamageThreshold
+  - uid: 7744
+    components:
+    - type: Transform
+      parent: 2
+      pos: 4.5,15.5
+    - type: AtmosPipeColor
+      color: '#0055CCFF'
+    - type: SonarDamageThreshold
+  - uid: 7751
+    components:
+    - type: Transform
+      parent: 2
+      rot: 3.141592653589793 rad
+      pos: -2.5,33.5
+    - type: AtmosPipeColor
+      color: '#0055CCFF'
+    - type: SonarDamageThreshold
+  - uid: 7752
+    components:
+    - type: Transform
+      parent: 2
+      rot: 3.141592653589793 rad
+      pos: -2.5,34.5
+    - type: AtmosPipeColor
+      color: '#0055CCFF'
+    - type: SonarDamageThreshold
+  - uid: 7756
+    components:
+    - type: Transform
+      parent: 2
+      rot: 3.141592653589793 rad
+      pos: -2.5,37.5
+    - type: AtmosPipeColor
+      color: '#0055CCFF'
+    - type: SonarDamageThreshold
+  - uid: 7757
+    components:
+    - type: Transform
+      parent: 2
+      rot: 3.141592653589793 rad
+      pos: -2.5,38.5
+    - type: AtmosPipeColor
+      color: '#0055CCFF'
+    - type: SonarDamageThreshold
+  - uid: 7758
+    components:
+    - type: Transform
+      parent: 2
+      rot: 3.141592653589793 rad
+      pos: -2.5,47.5
+    - type: AtmosPipeColor
+      color: '#0055CCFF'
+    - type: SonarDamageThreshold
+  - uid: 7762
+    components:
+    - type: Transform
+      parent: 2
+      pos: 4.5,18.5
+    - type: AtmosPipeColor
+      color: '#0055CCFF'
+    - type: SonarDamageThreshold
+  - uid: 7763
+    components:
+    - type: Transform
+      parent: 2
+      pos: 4.5,17.5
+    - type: AtmosPipeColor
+      color: '#0055CCFF'
+    - type: SonarDamageThreshold
+  - uid: 7764
+    components:
+    - type: Transform
+      parent: 2
+      pos: -4.5,30.5
+    - type: AtmosPipeColor
+      color: '#0055CCFF'
+    - type: SonarDamageThreshold
+  - uid: 7775
+    components:
+    - type: Transform
+      parent: 2
+      rot: 1.5707963267948966 rad
+      pos: 2.5,29.5
+    - type: AtmosPipeColor
+      color: '#0055CCFF'
+    - type: SonarDamageThreshold
+  - uid: 7780
+    components:
+    - type: Transform
+      parent: 2
+      rot: 3.141592653589793 rad
+      pos: -2.5,31.5
+    - type: AtmosPipeColor
+      color: '#0055CCFF'
+    - type: SonarDamageThreshold
+  - uid: 7781
+    components:
+    - type: Transform
+      parent: 2
+      rot: 3.141592653589793 rad
+      pos: -2.5,30.5
+    - type: AtmosPipeColor
+      color: '#0055CCFF'
+    - type: SonarDamageThreshold
+  - uid: 7784
+    components:
+    - type: Transform
+      parent: 2
+      rot: -1.5707963267948966 rad
+      pos: 11.5,24.5
+    - type: AtmosPipeColor
+      color: '#0055CCFF'
+    - type: SonarDamageThreshold
+  - uid: 7785
+    components:
+    - type: Transform
+      parent: 2
+      rot: 3.141592653589793 rad
+      pos: 12.5,25.5
+    - type: AtmosPipeColor
+      color: '#0055CCFF'
+    - type: SonarDamageThreshold
+  - uid: 7788
+    components:
+    - type: Transform
+      parent: 2
+      rot: -1.5707963267948966 rad
+      pos: 2.5,25.5
+    - type: AtmosPipeColor
+      color: '#0055CCFF'
+    - type: SonarDamageThreshold
+  - uid: 7789
+    components:
+    - type: Transform
+      parent: 2
+      rot: -1.5707963267948966 rad
+      pos: 1.5,25.5
+    - type: AtmosPipeColor
+      color: '#0055CCFF'
+    - type: SonarDamageThreshold
+  - uid: 7791
+    components:
+    - type: Transform
+      parent: 2
+      rot: -1.5707963267948966 rad
+      pos: -0.5,25.5
+    - type: AtmosPipeColor
+      color: '#0055CCFF'
+    - type: SonarDamageThreshold
+  - uid: 7795
+    components:
+    - type: Transform
+      parent: 2
+      pos: 3.5,21.5
+    - type: AtmosPipeColor
+      color: '#0055CCFF'
+    - type: SonarDamageThreshold
+  - uid: 7796
+    components:
+    - type: Transform
+      parent: 2
+      pos: 3.5,22.5
+    - type: AtmosPipeColor
+      color: '#0055CCFF'
+    - type: SonarDamageThreshold
+  - uid: 7797
+    components:
+    - type: Transform
+      parent: 2
+      pos: 3.5,23.5
+    - type: AtmosPipeColor
+      color: '#0055CCFF'
+    - type: SonarDamageThreshold
+  - uid: 8160
+    components:
+    - type: Transform
+      parent: 2
+      pos: 3.5,26.5
+    - type: AtmosPipeColor
+      color: '#0055CCFF'
+    - type: SonarDamageThreshold
+  - uid: 8161
+    components:
+    - type: Transform
+      parent: 2
+      pos: 3.5,27.5
+    - type: AtmosPipeColor
+      color: '#0055CCFF'
+    - type: SonarDamageThreshold
+  - uid: 8162
+    components:
+    - type: Transform
+      parent: 2
+      pos: 3.5,28.5
+    - type: AtmosPipeColor
+      color: '#0055CCFF'
+    - type: SonarDamageThreshold
+  - uid: 8174
+    components:
+    - type: Transform
+      parent: 2
+      rot: -1.5707963267948966 rad
+      pos: 22.5,16.5
+    - type: AtmosPipeColor
+      color: '#0055CCFF'
+    - type: SonarDamageThreshold
+  - uid: 8176
+    components:
+    - type: Transform
+      parent: 2
+      rot: -1.5707963267948966 rad
+      pos: 19.5,15.5
+    - type: AtmosPipeColor
+      color: '#0055CCFF'
+    - type: SonarDamageThreshold
+  - uid: 8201
+    components:
+    - type: Transform
+      parent: 2
+      rot: 1.5707963267948966 rad
+      pos: 23.5,9.5
+    - type: AtmosPipeColor
+      color: '#0055CCFF'
+    - type: SonarDamageThreshold
+  - uid: 8202
+    components:
+    - type: Transform
+      parent: 2
+      rot: 1.5707963267948966 rad
+      pos: 24.5,9.5
+    - type: AtmosPipeColor
+      color: '#0055CCFF'
+    - type: SonarDamageThreshold
+  - uid: 8203
+    components:
+    - type: Transform
+      parent: 2
+      rot: 1.5707963267948966 rad
+      pos: 22.5,9.5
+    - type: AtmosPipeColor
+      color: '#0055CCFF'
+    - type: SonarDamageThreshold
+  - uid: 8204
+    components:
+    - type: Transform
+      parent: 2
+      rot: 1.5707963267948966 rad
+      pos: 19.5,9.5
+    - type: AtmosPipeColor
+      color: '#0055CCFF'
+    - type: SonarDamageThreshold
+  - uid: 8205
+    components:
+    - type: Transform
+      parent: 2
+      rot: 1.5707963267948966 rad
+      pos: 18.5,9.5
+    - type: AtmosPipeColor
+      color: '#0055CCFF'
+    - type: SonarDamageThreshold
+  - uid: 8664
+    components:
+    - type: Transform
+      parent: 2
+      rot: 1.5707963267948966 rad
+      pos: 15.5,9.5
+    - type: AtmosPipeColor
+      color: '#0055CCFF'
+    - type: SonarDamageThreshold
+  - uid: 8667
+    components:
+    - type: Transform
+      parent: 2
+      rot: 3.141592653589793 rad
+      pos: 17.5,14.5
+    - type: AtmosPipeColor
+      color: '#0055CCFF'
+    - type: SonarDamageThreshold
+  - uid: 8672
+    components:
+    - type: Transform
+      parent: 2
+      pos: 4.5,12.5
+    - type: AtmosPipeColor
+      color: '#0055CCFF'
+    - type: SonarDamageThreshold
+  - uid: 8676
+    components:
+    - type: Transform
+      parent: 2
+      rot: 1.5707963267948966 rad
+      pos: 14.5,7.5
+    - type: AtmosPipeColor
+      color: '#0055CCFF'
+    - type: SonarDamageThreshold
+  - uid: 8678
+    components:
+    - type: Transform
+      parent: 2
+      rot: 3.141592653589793 rad
+      pos: 17.5,12.5
+    - type: AtmosPipeColor
+      color: '#0055CCFF'
+    - type: SonarDamageThreshold
+  - uid: 8681
+    components:
+    - type: Transform
+      parent: 2
+      rot: -1.5707963267948966 rad
+      pos: 6.5,25.5
+    - type: AtmosPipeColor
+      color: '#0055CCFF'
+    - type: SonarDamageThreshold
+  - uid: 8684
+    components:
+    - type: Transform
+      parent: 2
+      rot: 1.5707963267948966 rad
+      pos: 25.5,9.5
+    - type: AtmosPipeColor
+      color: '#0055CCFF'
+    - type: SonarDamageThreshold
+  - uid: 8687
+    components:
+    - type: Transform
+      parent: 2
+      rot: -1.5707963267948966 rad
+      pos: 4.5,25.5
+    - type: AtmosPipeColor
+      color: '#0055CCFF'
+    - type: SonarDamageThreshold
+  - uid: 8688
+    components:
+    - type: Transform
+      parent: 2
+      rot: -1.5707963267948966 rad
+      pos: 7.5,25.5
+    - type: AtmosPipeColor
+      color: '#0055CCFF'
+    - type: SonarDamageThreshold
+  - uid: 8689
+    components:
+    - type: Transform
+      parent: 2
+      rot: -1.5707963267948966 rad
+      pos: 8.5,25.5
+    - type: AtmosPipeColor
+      color: '#0055CCFF'
+    - type: SonarDamageThreshold
+  - uid: 8690
+    components:
+    - type: Transform
+      parent: 2
+      rot: -1.5707963267948966 rad
+      pos: 9.5,25.5
+    - type: AtmosPipeColor
+      color: '#0055CCFF'
+    - type: SonarDamageThreshold
+  - uid: 8692
+    components:
+    - type: Transform
+      parent: 2
+      rot: 3.141592653589793 rad
+      pos: 17.5,13.5
+    - type: AtmosPipeColor
+      color: '#0055CCFF'
+    - type: SonarDamageThreshold
+  - uid: 8693
+    components:
+    - type: Transform
+      parent: 2
+      pos: 18.5,17.5
+    - type: AtmosPipeColor
+      color: '#0055CCFF'
+    - type: SonarDamageThreshold
+  - uid: 8694
+    components:
+    - type: Transform
+      parent: 2
+      rot: -1.5707963267948966 rad
+      pos: 5.5,25.5
+    - type: AtmosPipeColor
+      color: '#0055CCFF'
+    - type: SonarDamageThreshold
+  - uid: 8695
+    components:
+    - type: Transform
+      parent: 2
+      rot: -1.5707963267948966 rad
+      pos: -3.5,29.5
+    - type: AtmosPipeColor
+      color: '#0055CCFF'
+    - type: SonarDamageThreshold
+  - uid: 8696
+    components:
+    - type: Transform
+      parent: 2
+      rot: 1.5707963267948966 rad
+      pos: 21.5,9.5
+    - type: AtmosPipeColor
+      color: '#0055CCFF'
+    - type: SonarDamageThreshold
+  - uid: 8725
+    components:
+    - type: Transform
+      parent: 2
+      pos: 16.5,8.5
+    - type: AtmosPipeColor
+      color: '#0055CCFF'
+    - type: SonarDamageThreshold
+  - uid: 8728
+    components:
+    - type: Transform
+      parent: 2
+      rot: -1.5707963267948966 rad
+      pos: 7.5,14.5
+    - type: AtmosPipeColor
+      color: '#0055CCFF'
+    - type: SonarDamageThreshold
+  - uid: 8730
+    components:
+    - type: Transform
+      parent: 2
+      rot: 3.141592653589793 rad
+      pos: -2.5,42.5
+    - type: AtmosPipeColor
+      color: '#0055CCFF'
+    - type: SonarDamageThreshold
   - uid: 8759
     components:
     - type: Transform
@@ -67709,8 +66907,556 @@ entities:
     - type: AtmosPipeColor
       color: '#0055CCFF'
     - type: SonarDamageThreshold
+  - uid: 8797
+    components:
+    - type: Transform
+      parent: 2
+      rot: 3.141592653589793 rad
+      pos: -2.5,32.5
+    - type: AtmosPipeColor
+      color: '#0055CCFF'
+    - type: SonarDamageThreshold
+  - uid: 8798
+    components:
+    - type: Transform
+      parent: 2
+      rot: 3.141592653589793 rad
+      pos: -2.5,39.5
+    - type: AtmosPipeColor
+      color: '#0055CCFF'
+    - type: SonarDamageThreshold
+  - uid: 8845
+    components:
+    - type: Transform
+      parent: 2
+      rot: -1.5707963267948966 rad
+      pos: 0.5,25.5
+    - type: AtmosPipeColor
+      color: '#0055CCFF'
+    - type: SonarDamageThreshold
+  - uid: 8887
+    components:
+    - type: Transform
+      parent: 2
+      rot: -1.5707963267948966 rad
+      pos: 20.5,15.5
+    - type: AtmosPipeColor
+      color: '#0055CCFF'
+    - type: SonarDamageThreshold
+  - uid: 8978
+    components:
+    - type: Transform
+      parent: 2
+      pos: 4.5,7.5
+    - type: AtmosPipeColor
+      color: '#0055CCFF'
+    - type: SonarDamageThreshold
+  - uid: 8980
+    components:
+    - type: Transform
+      parent: 2
+      pos: 4.5,9.5
+    - type: AtmosPipeColor
+      color: '#0055CCFF'
+    - type: SonarDamageThreshold
+  - uid: 8981
+    components:
+    - type: Transform
+      parent: 2
+      pos: 4.5,8.5
+    - type: AtmosPipeColor
+      color: '#0055CCFF'
+    - type: SonarDamageThreshold
+  - uid: 8988
+    components:
+    - type: Transform
+      parent: 2
+      pos: 4.5,10.5
+    - type: AtmosPipeColor
+      color: '#0055CCFF'
+    - type: SonarDamageThreshold
+  - uid: 8989
+    components:
+    - type: Transform
+      parent: 2
+      pos: 4.5,11.5
+    - type: AtmosPipeColor
+      color: '#0055CCFF'
+    - type: SonarDamageThreshold
+  - uid: 10669
+    components:
+    - type: Transform
+      parent: 2
+      rot: -1.5707963267948966 rad
+      pos: 25.5,16.5
+    - type: AtmosPipeColor
+      color: '#0055CCFF'
+    - type: SonarDamageThreshold
 - proto: GasPipeStraightAlt4
   entities:
+  - uid: 7310
+    components:
+    - type: Transform
+      parent: 2
+      rot: 3.141592653589793 rad
+      pos: 17.5,13.5
+    - type: AtmosPipeColor
+      color: '#990000FF'
+    - type: SonarDamageThreshold
+  - uid: 7314
+    components:
+    - type: Transform
+      parent: 2
+      rot: 1.5707963267948966 rad
+      pos: 18.5,15.5
+    - type: AtmosPipeColor
+      color: '#990000FF'
+    - type: SonarDamageThreshold
+  - uid: 7317
+    components:
+    - type: Transform
+      parent: 2
+      rot: -1.5707963267948966 rad
+      pos: 8.5,25.5
+    - type: AtmosPipeColor
+      color: '#990000FF'
+    - type: SonarDamageThreshold
+  - uid: 7342
+    components:
+    - type: Transform
+      parent: 2
+      rot: 3.141592653589793 rad
+      pos: 16.5,8.5
+    - type: AtmosPipeColor
+      color: '#990000FF'
+    - type: SonarDamageThreshold
+  - uid: 7351
+    components:
+    - type: Transform
+      parent: 2
+      rot: 1.5707963267948966 rad
+      pos: 25.5,9.5
+    - type: AtmosPipeColor
+      color: '#990000FF'
+    - type: SonarDamageThreshold
+  - uid: 7352
+    components:
+    - type: Transform
+      parent: 2
+      rot: 1.5707963267948966 rad
+      pos: 24.5,9.5
+    - type: AtmosPipeColor
+      color: '#990000FF'
+    - type: SonarDamageThreshold
+  - uid: 7374
+    components:
+    - type: Transform
+      parent: 2
+      rot: -1.5707963267948966 rad
+      pos: 20.5,9.5
+    - type: AtmosPipeColor
+      color: '#990000FF'
+    - type: SonarDamageThreshold
+  - uid: 7376
+    components:
+    - type: Transform
+      parent: 2
+      pos: -5.5,30.5
+    - type: AtmosPipeColor
+      color: '#990000FF'
+    - type: SonarDamageThreshold
+  - uid: 7425
+    components:
+    - type: Transform
+      parent: 2
+      rot: 1.5707963267948966 rad
+      pos: -1.5,29.5
+    - type: AtmosPipeColor
+      color: '#990000FF'
+    - type: SonarDamageThreshold
+  - uid: 7468
+    components:
+    - type: Transform
+      parent: 2
+      rot: 1.5707963267948966 rad
+      pos: 21.5,9.5
+    - type: AtmosPipeColor
+      color: '#990000FF'
+    - type: SonarDamageThreshold
+  - uid: 7583
+    components:
+    - type: Transform
+      parent: 2
+      pos: 21.5,16.5
+    - type: AtmosPipeColor
+      color: '#990000FF'
+    - type: SonarDamageThreshold
+  - uid: 7736
+    components:
+    - type: Transform
+      parent: 2
+      rot: 1.5707963267948966 rad
+      pos: 3.5,7.5
+    - type: AtmosPipeColor
+      color: '#990000FF'
+    - type: SonarDamageThreshold
+  - uid: 7745
+    components:
+    - type: Transform
+      parent: 2
+      pos: 4.5,15.5
+    - type: AtmosPipeColor
+      color: '#990000FF'
+    - type: SonarDamageThreshold
+  - uid: 7746
+    components:
+    - type: Transform
+      parent: 2
+      pos: 4.5,17.5
+    - type: AtmosPipeColor
+      color: '#990000FF'
+    - type: SonarDamageThreshold
+  - uid: 7747
+    components:
+    - type: Transform
+      parent: 2
+      pos: 4.5,13.5
+    - type: AtmosPipeColor
+      color: '#990000FF'
+    - type: SonarDamageThreshold
+  - uid: 7759
+    components:
+    - type: Transform
+      parent: 2
+      rot: 3.141592653589793 rad
+      pos: 4.5,10.5
+    - type: AtmosPipeColor
+      color: '#990000FF'
+    - type: SonarDamageThreshold
+  - uid: 7760
+    components:
+    - type: Transform
+      parent: 2
+      rot: 3.141592653589793 rad
+      pos: 4.5,9.5
+    - type: AtmosPipeColor
+      color: '#990000FF'
+    - type: SonarDamageThreshold
+  - uid: 7761
+    components:
+    - type: Transform
+      parent: 2
+      pos: 4.5,19.5
+    - type: AtmosPipeColor
+      color: '#990000FF'
+    - type: SonarDamageThreshold
+  - uid: 7772
+    components:
+    - type: Transform
+      parent: 2
+      rot: 1.5707963267948966 rad
+      pos: -4.5,29.5
+    - type: AtmosPipeColor
+      color: '#990000FF'
+    - type: SonarDamageThreshold
+  - uid: 7773
+    components:
+    - type: Transform
+      parent: 2
+      rot: 1.5707963267948966 rad
+      pos: -2.5,29.5
+    - type: AtmosPipeColor
+      color: '#990000FF'
+    - type: SonarDamageThreshold
+  - uid: 7774
+    components:
+    - type: Transform
+      parent: 2
+      rot: 1.5707963267948966 rad
+      pos: -3.5,29.5
+    - type: AtmosPipeColor
+      color: '#990000FF'
+    - type: SonarDamageThreshold
+  - uid: 7776
+    components:
+    - type: Transform
+      parent: 2
+      rot: 1.5707963267948966 rad
+      pos: -0.5,29.5
+    - type: AtmosPipeColor
+      color: '#990000FF'
+    - type: SonarDamageThreshold
+  - uid: 7777
+    components:
+    - type: Transform
+      parent: 2
+      rot: 1.5707963267948966 rad
+      pos: 0.5,29.5
+    - type: AtmosPipeColor
+      color: '#990000FF'
+    - type: SonarDamageThreshold
+  - uid: 7778
+    components:
+    - type: Transform
+      parent: 2
+      rot: 1.5707963267948966 rad
+      pos: 1.5,29.5
+    - type: AtmosPipeColor
+      color: '#990000FF'
+    - type: SonarDamageThreshold
+  - uid: 7779
+    components:
+    - type: Transform
+      parent: 2
+      rot: 1.5707963267948966 rad
+      pos: 22.5,9.5
+    - type: AtmosPipeColor
+      color: '#990000FF'
+    - type: SonarDamageThreshold
+  - uid: 7783
+    components:
+    - type: Transform
+      parent: 2
+      pos: 10.5,24.5
+    - type: AtmosPipeColor
+      color: '#990000FF'
+    - type: SonarDamageThreshold
+  - uid: 7786
+    components:
+    - type: Transform
+      parent: 2
+      rot: -1.5707963267948966 rad
+      pos: 5.5,25.5
+    - type: AtmosPipeColor
+      color: '#990000FF'
+    - type: SonarDamageThreshold
+  - uid: 7787
+    components:
+    - type: Transform
+      parent: 2
+      rot: -1.5707963267948966 rad
+      pos: 4.5,25.5
+    - type: AtmosPipeColor
+      color: '#990000FF'
+    - type: SonarDamageThreshold
+  - uid: 7790
+    components:
+    - type: Transform
+      parent: 2
+      rot: -1.5707963267948966 rad
+      pos: -0.5,24.5
+    - type: AtmosPipeColor
+      color: '#990000FF'
+    - type: SonarDamageThreshold
+  - uid: 7792
+    components:
+    - type: Transform
+      parent: 2
+      rot: -1.5707963267948966 rad
+      pos: 0.5,24.5
+    - type: AtmosPipeColor
+      color: '#990000FF'
+    - type: SonarDamageThreshold
+  - uid: 7793
+    components:
+    - type: Transform
+      parent: 2
+      rot: -1.5707963267948966 rad
+      pos: 1.5,24.5
+    - type: AtmosPipeColor
+      color: '#990000FF'
+    - type: SonarDamageThreshold
+  - uid: 7794
+    components:
+    - type: Transform
+      parent: 2
+      rot: -1.5707963267948966 rad
+      pos: 2.5,24.5
+    - type: AtmosPipeColor
+      color: '#990000FF'
+    - type: SonarDamageThreshold
+  - uid: 7804
+    components:
+    - type: Transform
+      parent: 2
+      pos: 3.5,23.5
+    - type: AtmosPipeColor
+      color: '#990000FF'
+    - type: SonarDamageThreshold
+  - uid: 7805
+    components:
+    - type: Transform
+      parent: 2
+      pos: 3.5,22.5
+    - type: AtmosPipeColor
+      color: '#990000FF'
+    - type: SonarDamageThreshold
+  - uid: 7806
+    components:
+    - type: Transform
+      parent: 2
+      pos: 3.5,21.5
+    - type: AtmosPipeColor
+      color: '#990000FF'
+    - type: SonarDamageThreshold
+  - uid: 8163
+    components:
+    - type: Transform
+      parent: 2
+      pos: 3.5,26.5
+    - type: AtmosPipeColor
+      color: '#990000FF'
+    - type: SonarDamageThreshold
+  - uid: 8164
+    components:
+    - type: Transform
+      parent: 2
+      pos: 3.5,27.5
+    - type: AtmosPipeColor
+      color: '#990000FF'
+    - type: SonarDamageThreshold
+  - uid: 8165
+    components:
+    - type: Transform
+      parent: 2
+      pos: 3.5,28.5
+    - type: AtmosPipeColor
+      color: '#990000FF'
+    - type: SonarDamageThreshold
+  - uid: 8168
+    components:
+    - type: Transform
+      parent: 2
+      rot: 3.141592653589793 rad
+      pos: 4.5,11.5
+    - type: AtmosPipeColor
+      color: '#990000FF'
+    - type: SonarDamageThreshold
+  - uid: 8169
+    components:
+    - type: Transform
+      parent: 2
+      rot: -1.5707963267948966 rad
+      pos: 6.5,14.5
+    - type: AtmosPipeColor
+      color: '#990000FF'
+    - type: SonarDamageThreshold
+  - uid: 8171
+    components:
+    - type: Transform
+      parent: 2
+      rot: -1.5707963267948966 rad
+      pos: 7.5,14.5
+    - type: AtmosPipeColor
+      color: '#990000FF'
+    - type: SonarDamageThreshold
+  - uid: 8172
+    components:
+    - type: Transform
+      parent: 2
+      rot: -1.5707963267948966 rad
+      pos: 8.5,14.5
+    - type: AtmosPipeColor
+      color: '#990000FF'
+    - type: SonarDamageThreshold
+  - uid: 8178
+    components:
+    - type: Transform
+      parent: 2
+      rot: 3.141592653589793 rad
+      pos: 16.5,7.5
+    - type: AtmosPipeColor
+      color: '#990000FF'
+    - type: SonarDamageThreshold
+  - uid: 8179
+    components:
+    - type: Transform
+      parent: 2
+      rot: 3.141592653589793 rad
+      pos: 16.5,6.5
+    - type: AtmosPipeColor
+      color: '#990000FF'
+    - type: SonarDamageThreshold
+  - uid: 8182
+    components:
+    - type: Transform
+      parent: 2
+      pos: 19.5,16.5
+    - type: AtmosPipeColor
+      color: '#990000FF'
+    - type: SonarDamageThreshold
+  - uid: 8200
+    components:
+    - type: Transform
+      parent: 2
+      rot: -1.5707963267948966 rad
+      pos: 20.5,15.5
+    - type: AtmosPipeColor
+      color: '#990000FF'
+    - type: SonarDamageThreshold
+  - uid: 8663
+    components:
+    - type: Transform
+      parent: 2
+      rot: 1.5707963267948966 rad
+      pos: 18.5,9.5
+    - type: AtmosPipeColor
+      color: '#990000FF'
+    - type: SonarDamageThreshold
+  - uid: 8668
+    components:
+    - type: Transform
+      parent: 2
+      rot: 3.141592653589793 rad
+      pos: 17.5,14.5
+    - type: AtmosPipeColor
+      color: '#990000FF'
+    - type: SonarDamageThreshold
+  - uid: 8669
+    components:
+    - type: Transform
+      parent: 2
+      rot: 3.141592653589793 rad
+      pos: 17.5,11.5
+    - type: AtmosPipeColor
+      color: '#990000FF'
+    - type: SonarDamageThreshold
+  - uid: 8670
+    components:
+    - type: Transform
+      parent: 2
+      rot: 3.141592653589793 rad
+      pos: 17.5,10.5
+    - type: AtmosPipeColor
+      color: '#990000FF'
+    - type: SonarDamageThreshold
+  - uid: 8671
+    components:
+    - type: Transform
+      parent: 2
+      rot: 3.141592653589793 rad
+      pos: 4.5,8.5
+    - type: AtmosPipeColor
+      color: '#990000FF'
+    - type: SonarDamageThreshold
+  - uid: 8680
+    components:
+    - type: Transform
+      parent: 2
+      rot: -1.5707963267948966 rad
+      pos: 6.5,25.5
+    - type: AtmosPipeColor
+      color: '#990000FF'
+    - type: SonarDamageThreshold
+  - uid: 8686
+    components:
+    - type: Transform
+      parent: 2
+      rot: -1.5707963267948966 rad
+      pos: 7.5,25.5
+    - type: AtmosPipeColor
+      color: '#990000FF'
+    - type: SonarDamageThreshold
   - uid: 8778
     components:
     - type: Transform
@@ -67833,44 +67579,96 @@ entities:
     - type: AtmosPipeColor
       color: '#990000FF'
     - type: SonarDamageThreshold
-- proto: GasPipeTJunction
-  entities:
-  - uid: 4039
+  - uid: 8803
     components:
     - type: Transform
       parent: 2
-      rot: 3.141592653589793 rad
-      pos: 23.5,9.5
-    - type: AtmosPipeColor
-      color: '#0055CCFF'
-    - type: SonarDamageThreshold
-  - uid: 4040
-    components:
-    - type: Transform
-      parent: 2
-      rot: 3.141592653589793 rad
-      pos: 18.5,10.5
+      pos: 4.5,16.5
     - type: AtmosPipeColor
       color: '#990000FF'
     - type: SonarDamageThreshold
-  - uid: 7168
-    components:
-    - type: Transform
-      parent: 2
-      rot: 1.5707963267948966 rad
-      pos: -4.5,29.5
-    - type: AtmosPipeColor
-      color: '#0055CCFF'
-    - type: SonarDamageThreshold
-  - uid: 7272
+  - uid: 8854
     components:
     - type: Transform
       parent: 2
       rot: -1.5707963267948966 rad
-      pos: 2.5,28.5
+      pos: 5.5,14.5
     - type: AtmosPipeColor
       color: '#990000FF'
     - type: SonarDamageThreshold
+  - uid: 8888
+    components:
+    - type: Transform
+      parent: 2
+      pos: 19.5,17.5
+    - type: AtmosPipeColor
+      color: '#990000FF'
+    - type: SonarDamageThreshold
+  - uid: 8889
+    components:
+    - type: Transform
+      parent: 2
+      rot: 3.141592653589793 rad
+      pos: 17.5,12.5
+    - type: AtmosPipeColor
+      color: '#990000FF'
+    - type: SonarDamageThreshold
+  - uid: 8892
+    components:
+    - type: Transform
+      parent: 2
+      rot: -1.5707963267948966 rad
+      pos: 9.5,25.5
+    - type: AtmosPipeColor
+      color: '#990000FF'
+    - type: SonarDamageThreshold
+  - uid: 9053
+    components:
+    - type: Transform
+      parent: 2
+      rot: 1.5707963267948966 rad
+      pos: 23.5,9.5
+    - type: AtmosPipeColor
+      color: '#990000FF'
+    - type: SonarDamageThreshold
+  - uid: 9119
+    components:
+    - type: Transform
+      parent: 2
+      rot: 1.5707963267948966 rad
+      pos: 23.5,17.5
+    - type: AtmosPipeColor
+      color: '#990000FF'
+    - type: SonarDamageThreshold
+  - uid: 9138
+    components:
+    - type: Transform
+      parent: 2
+      rot: 1.5707963267948966 rad
+      pos: 24.5,17.5
+    - type: AtmosPipeColor
+      color: '#990000FF'
+    - type: SonarDamageThreshold
+  - uid: 9164
+    components:
+    - type: Transform
+      parent: 2
+      rot: 1.5707963267948966 rad
+      pos: 25.5,17.5
+    - type: AtmosPipeColor
+      color: '#990000FF'
+    - type: SonarDamageThreshold
+  - uid: 11344
+    components:
+    - type: Transform
+      parent: 2
+      rot: -1.5707963267948966 rad
+      pos: 22.5,17.5
+    - type: AtmosPipeColor
+      color: '#990000FF'
+    - type: SonarDamageThreshold
+- proto: GasPipeTJunction
+  entities:
   - uid: 7750
     components:
     - type: Transform
@@ -67933,24 +67731,6 @@ entities:
     - type: AtmosPipeColor
       color: '#0055CCFF'
     - type: SonarDamageThreshold
-  - uid: 8797
-    components:
-    - type: Transform
-      parent: 2
-      rot: 3.141592653589793 rad
-      pos: 21.5,15.5
-    - type: AtmosPipeColor
-      color: '#0055CCFF'
-    - type: SonarDamageThreshold
-  - uid: 8798
-    components:
-    - type: Transform
-      parent: 2
-      rot: 1.5707963267948966 rad
-      pos: 17.5,16.5
-    - type: AtmosPipeColor
-      color: '#990000FF'
-    - type: SonarDamageThreshold
   - uid: 8799
     components:
     - type: Transform
@@ -67975,32 +67755,6 @@ entities:
       parent: 2
       rot: 3.141592653589793 rad
       pos: -39.5,13.5
-    - type: AtmosPipeColor
-      color: '#0055CCFF'
-    - type: SonarDamageThreshold
-  - uid: 8802
-    components:
-    - type: Transform
-      parent: 2
-      rot: -1.5707963267948966 rad
-      pos: 4.5,13.5
-    - type: AtmosPipeColor
-      color: '#0055CCFF'
-    - type: SonarDamageThreshold
-  - uid: 8803
-    components:
-    - type: Transform
-      parent: 2
-      rot: 1.5707963267948966 rad
-      pos: 2.5,14.5
-    - type: AtmosPipeColor
-      color: '#990000FF'
-    - type: SonarDamageThreshold
-  - uid: 8804
-    components:
-    - type: Transform
-      parent: 2
-      pos: 8.5,17.5
     - type: AtmosPipeColor
       color: '#0055CCFF'
     - type: SonarDamageThreshold
@@ -68202,15 +67956,6 @@ entities:
     - type: AtmosPipeColor
       color: '#0055CCFF'
     - type: SonarDamageThreshold
-  - uid: 8828
-    components:
-    - type: Transform
-      parent: 2
-      rot: 3.141592653589793 rad
-      pos: 10.5,25.5
-    - type: AtmosPipeColor
-      color: '#0055CCFF'
-    - type: SonarDamageThreshold
   - uid: 8829
     components:
     - type: Transform
@@ -68350,15 +68095,6 @@ entities:
     - type: AtmosPipeColor
       color: '#0055CCFF'
     - type: SonarDamageThreshold
-  - uid: 8845
-    components:
-    - type: Transform
-      parent: 2
-      rot: -1.5707963267948966 rad
-      pos: 4.5,29.5
-    - type: AtmosPipeColor
-      color: '#0055CCFF'
-    - type: SonarDamageThreshold
   - uid: 8846
     components:
     - type: Transform
@@ -68428,15 +68164,6 @@ entities:
       pos: 38.5,3.5
     - type: AtmosPipeColor
       color: '#990000FF'
-    - type: SonarDamageThreshold
-  - uid: 8854
-    components:
-    - type: Transform
-      parent: 2
-      rot: 3.141592653589793 rad
-      pos: 7.5,25.5
-    - type: AtmosPipeColor
-      color: '#0055CCFF'
     - type: SonarDamageThreshold
   - uid: 8855
     components:
@@ -68714,67 +68441,6 @@ entities:
       pos: -24.5,-3.5
     - type: AtmosPipeColor
       color: '#0055CCFF'
-    - type: SonarDamageThreshold
-  - uid: 8887
-    components:
-    - type: Transform
-      parent: 2
-      rot: 1.5707963267948966 rad
-      pos: 2.5,12.5
-    - type: AtmosPipeColor
-      color: '#990000FF'
-    - type: SonarDamageThreshold
-  - uid: 8888
-    components:
-    - type: Transform
-      parent: 2
-      rot: 1.5707963267948966 rad
-      pos: 4.5,17.5
-    - type: AtmosPipeColor
-      color: '#0055CCFF'
-    - type: SonarDamageThreshold
-  - uid: 8889
-    components:
-    - type: Transform
-      parent: 2
-      rot: -1.5707963267948966 rad
-      pos: 4.5,19.5
-    - type: AtmosPipeColor
-      color: '#0055CCFF'
-    - type: SonarDamageThreshold
-  - uid: 8890
-    components:
-    - type: Transform
-      parent: 2
-      rot: 1.5707963267948966 rad
-      pos: 2.5,23.5
-    - type: AtmosPipeColor
-      color: '#990000FF'
-    - type: SonarDamageThreshold
-  - uid: 8891
-    components:
-    - type: Transform
-      parent: 2
-      rot: 1.5707963267948966 rad
-      pos: 2.5,18.5
-    - type: AtmosPipeColor
-      color: '#990000FF'
-    - type: SonarDamageThreshold
-  - uid: 8892
-    components:
-    - type: Transform
-      parent: 2
-      pos: 3.5,25.5
-    - type: AtmosPipeColor
-      color: '#0055CCFF'
-    - type: SonarDamageThreshold
-  - uid: 8893
-    components:
-    - type: Transform
-      parent: 2
-      pos: 7.5,24.5
-    - type: AtmosPipeColor
-      color: '#990000FF'
     - type: SonarDamageThreshold
   - uid: 8894
     components:
@@ -69170,15 +68836,6 @@ entities:
     - type: AtmosPipeColor
       color: '#0055CCFF'
     - type: SonarDamageThreshold
-  - uid: 8939
-    components:
-    - type: Transform
-      parent: 2
-      rot: -1.5707963267948966 rad
-      pos: -2.5,35.5
-    - type: AtmosPipeColor
-      color: '#0055CCFF'
-    - type: SonarDamageThreshold
   - uid: 8940
     components:
     - type: Transform
@@ -69513,42 +69170,6 @@ entities:
     - type: AtmosPipeColor
       color: '#990000FF'
     - type: SonarDamageThreshold
-  - uid: 8978
-    components:
-    - type: Transform
-      parent: 2
-      rot: 3.141592653589793 rad
-      pos: 7.5,14.5
-    - type: AtmosPipeColor
-      color: '#990000FF'
-    - type: SonarDamageThreshold
-  - uid: 8979
-    components:
-    - type: Transform
-      parent: 2
-      rot: 1.5707963267948966 rad
-      pos: 15.5,9.5
-    - type: AtmosPipeColor
-      color: '#990000FF'
-    - type: SonarDamageThreshold
-  - uid: 8980
-    components:
-    - type: Transform
-      parent: 2
-      rot: 1.5707963267948966 rad
-      pos: 16.5,10.5
-    - type: AtmosPipeColor
-      color: '#990000FF'
-    - type: SonarDamageThreshold
-  - uid: 8981
-    components:
-    - type: Transform
-      parent: 2
-      rot: 1.5707963267948966 rad
-      pos: 20.5,8.5
-    - type: AtmosPipeColor
-      color: '#0055CCFF'
-    - type: SonarDamageThreshold
   - uid: 8982
     components:
     - type: Transform
@@ -69567,16 +69188,9 @@ entities:
     - type: AtmosPipeColor
       color: '#0055CCFF'
     - type: SonarDamageThreshold
-  - uid: 8984
-    components:
-    - type: Transform
-      parent: 2
-      rot: 3.141592653589793 rad
-      pos: -16.5,28.5
-    - type: AtmosPipeColor
-      color: '#0055CCFF'
-    - type: SonarDamageThreshold
-  - uid: 15257
+- proto: GasPipeTJunctionAlt3
+  entities:
+  - uid: 7197
     components:
     - type: Transform
       parent: 2
@@ -69585,19 +69199,120 @@ entities:
     - type: AtmosPipeColor
       color: '#0055CCFF'
     - type: SonarDamageThreshold
-- proto: GasPipeTJunctionAlt1
-  entities:
-  - uid: 15248
+  - uid: 7199
+    components:
+    - type: Transform
+      parent: 2
+      pos: 3.5,29.5
+    - type: AtmosPipeColor
+      color: '#0055CCFF'
+    - type: SonarDamageThreshold
+  - uid: 7308
     components:
     - type: Transform
       parent: 2
       rot: 3.141592653589793 rad
-      pos: -5.5,29.5
+      pos: 17.5,9.5
     - type: AtmosPipeColor
-      color: '#990000FF'
+      color: '#0055CCFF'
     - type: SonarDamageThreshold
-- proto: GasPipeTJunctionAlt3
-  entities:
+  - uid: 7309
+    components:
+    - type: Transform
+      parent: 2
+      pos: 16.5,9.5
+    - type: AtmosPipeColor
+      color: '#0055CCFF'
+    - type: SonarDamageThreshold
+  - uid: 7311
+    components:
+    - type: Transform
+      parent: 2
+      pos: 20.5,9.5
+    - type: AtmosPipeColor
+      color: '#0055CCFF'
+    - type: SonarDamageThreshold
+  - uid: 7316
+    components:
+    - type: Transform
+      parent: 2
+      rot: 3.141592653589793 rad
+      pos: 18.5,15.5
+    - type: AtmosPipeColor
+      color: '#0055CCFF'
+    - type: SonarDamageThreshold
+  - uid: 7341
+    components:
+    - type: Transform
+      parent: 2
+      rot: 1.5707963267948966 rad
+      pos: -4.5,29.5
+    - type: AtmosPipeColor
+      color: '#0055CCFF'
+    - type: SonarDamageThreshold
+  - uid: 7738
+    components:
+    - type: Transform
+      parent: 2
+      rot: 1.5707963267948966 rad
+      pos: 4.5,14.5
+    - type: AtmosPipeColor
+      color: '#0055CCFF'
+    - type: SonarDamageThreshold
+  - uid: 7739
+    components:
+    - type: Transform
+      parent: 2
+      rot: -1.5707963267948966 rad
+      pos: 4.5,13.5
+    - type: AtmosPipeColor
+      color: '#0055CCFF'
+    - type: SonarDamageThreshold
+  - uid: 7740
+    components:
+    - type: Transform
+      parent: 2
+      rot: -1.5707963267948966 rad
+      pos: 4.5,19.5
+    - type: AtmosPipeColor
+      color: '#0055CCFF'
+    - type: SonarDamageThreshold
+  - uid: 8175
+    components:
+    - type: Transform
+      parent: 2
+      rot: 1.5707963267948966 rad
+      pos: 21.5,16.5
+    - type: AtmosPipeColor
+      color: '#0055CCFF'
+    - type: SonarDamageThreshold
+  - uid: 8691
+    components:
+    - type: Transform
+      parent: 2
+      rot: -1.5707963267948966 rad
+      pos: 10.5,25.5
+    - type: AtmosPipeColor
+      color: '#0055CCFF'
+    - type: SonarDamageThreshold
+  - uid: 8828
+    components:
+    - type: Transform
+      parent: 2
+      rot: -1.5707963267948966 rad
+      pos: -2.5,35.5
+    - type: AtmosPipeColor
+      color: '#0055CCFF'
+    - type: SonarDamageThreshold
+  - uid: 8979
+    components:
+    - type: Transform
+      parent: 2
+      rot: -1.5707963267948966 rad
+      pos: 3.5,24.5
+    - type: AtmosPipeColor
+      color: '#0055CCFF'
+    - type: SonarDamageThreshold
   - uid: 8985
     components:
     - type: Transform
@@ -69618,6 +69333,95 @@ entities:
     - type: SonarDamageThreshold
 - proto: GasPipeTJunctionAlt4
   entities:
+  - uid: 7198
+    components:
+    - type: Transform
+      parent: 2
+      rot: 3.141592653589793 rad
+      pos: 2.5,29.5
+    - type: AtmosPipeColor
+      color: '#990000FF'
+    - type: SonarDamageThreshold
+  - uid: 7737
+    components:
+    - type: Transform
+      parent: 2
+      rot: -1.5707963267948966 rad
+      pos: 4.5,12.5
+    - type: AtmosPipeColor
+      color: '#990000FF'
+    - type: SonarDamageThreshold
+  - uid: 7766
+    components:
+    - type: Transform
+      parent: 2
+      rot: 3.141592653589793 rad
+      pos: -5.5,29.5
+    - type: AtmosPipeColor
+      color: '#990000FF'
+    - type: SonarDamageThreshold
+  - uid: 7807
+    components:
+    - type: Transform
+      parent: 2
+      rot: 1.5707963267948966 rad
+      pos: 3.5,25.5
+    - type: AtmosPipeColor
+      color: '#990000FF'
+    - type: SonarDamageThreshold
+  - uid: 8177
+    components:
+    - type: Transform
+      parent: 2
+      pos: 16.5,9.5
+    - type: AtmosPipeColor
+      color: '#990000FF'
+    - type: SonarDamageThreshold
+  - uid: 8198
+    components:
+    - type: Transform
+      parent: 2
+      rot: 1.5707963267948966 rad
+      pos: 21.5,17.5
+    - type: AtmosPipeColor
+      color: '#990000FF'
+    - type: SonarDamageThreshold
+  - uid: 8666
+    components:
+    - type: Transform
+      parent: 2
+      rot: 3.141592653589793 rad
+      pos: 17.5,9.5
+    - type: AtmosPipeColor
+      color: '#990000FF'
+    - type: SonarDamageThreshold
+  - uid: 8679
+    components:
+    - type: Transform
+      parent: 2
+      rot: 3.141592653589793 rad
+      pos: 19.5,15.5
+    - type: AtmosPipeColor
+      color: '#990000FF'
+    - type: SonarDamageThreshold
+  - uid: 8726
+    components:
+    - type: Transform
+      parent: 2
+      rot: -1.5707963267948966 rad
+      pos: 4.5,18.5
+    - type: AtmosPipeColor
+      color: '#990000FF'
+    - type: SonarDamageThreshold
+  - uid: 8802
+    components:
+    - type: Transform
+      parent: 2
+      rot: 1.5707963267948966 rad
+      pos: 4.5,14.5
+    - type: AtmosPipeColor
+      color: '#990000FF'
+    - type: SonarDamageThreshold
   - uid: 8987
     components:
     - type: Transform
@@ -69627,26 +69431,17 @@ entities:
     - type: AtmosPipeColor
       color: '#990000FF'
     - type: SonarDamageThreshold
+  - uid: 9224
+    components:
+    - type: Transform
+      parent: 2
+      rot: 3.141592653589793 rad
+      pos: 19.5,9.5
+    - type: AtmosPipeColor
+      color: '#990000FF'
+    - type: SonarDamageThreshold
 - proto: GasPort
   entities:
-  - uid: 8988
-    components:
-    - type: Transform
-      parent: 2
-      rot: 3.141592653589793 rad
-      pos: 20.5,18.5
-    - type: AtmosPipeColor
-      color: '#DAB73AFF'
-    - type: SonarDamageThreshold
-  - uid: 8989
-    components:
-    - type: Transform
-      parent: 2
-      rot: 3.141592653589793 rad
-      pos: 22.5,15.5
-    - type: AtmosPipeColor
-      color: '#3FA43FFF'
-    - type: SonarDamageThreshold
   - uid: 8990
     components:
     - type: Transform
@@ -69694,6 +69489,28 @@ entities:
       parent: 2
       rot: -1.5707963267948966 rad
       pos: 35.5,18.5
+    - type: SonarDamageThreshold
+- proto: GasPortAlt1
+  entities:
+  - uid: 8939
+    components:
+    - type: Transform
+      parent: 2
+      rot: 3.141592653589793 rad
+      pos: 22.5,15.5
+    - type: AtmosPipeColor
+      color: '#3FA43FFF'
+    - type: SonarDamageThreshold
+- proto: GasPortAlt2
+  entities:
+  - uid: 7377
+    components:
+    - type: Transform
+      parent: 2
+      rot: 3.141592653589793 rad
+      pos: 20.5,15.5
+    - type: AtmosPipeColor
+      color: '#DAB73AFF'
     - type: SonarDamageThreshold
 - proto: GasPressurePump
   entities:
@@ -69775,6 +69592,14 @@ entities:
     - type: SonarDamageThreshold
 - proto: GasPressurePumpAlt1
   entities:
+  - uid: 4040
+    components:
+    - type: Transform
+      parent: 2
+      pos: 22.5,16.5
+    - type: AtmosPipeColor
+      color: '#3FA43FFF'
+    - type: SonarDamageThreshold
   - uid: 9006
     components:
     - type: Transform
@@ -69785,6 +69610,15 @@ entities:
     - type: SonarDamageThreshold
 - proto: GasPressurePumpAlt2
   entities:
+  - uid: 7353
+    components:
+    - type: Transform
+      parent: 2
+      rot: 3.141592653589793 rad
+      pos: 20.5,16.5
+    - type: AtmosPipeColor
+      color: '#DAB73AFF'
+    - type: SonarDamageThreshold
   - uid: 9007
     components:
     - type: Transform
@@ -69849,6 +69683,8 @@ entities:
     - type: Transform
       parent: 2
       pos: -4.5,31.5
+    - type: AtmosPipeLayers
+      pipeLayer: Quaternary
     - type: DeviceNetwork
       deviceLists:
       - 15260
@@ -69861,6 +69697,8 @@ entities:
       parent: 2
       rot: 3.141592653589793 rad
       pos: -4.5,28.5
+    - type: AtmosPipeLayers
+      pipeLayer: Quaternary
     - type: DeviceNetwork
       deviceLists:
       - 15260
@@ -70031,19 +69869,13 @@ entities:
     - type: AtmosPipeColor
       color: '#0055CCFF'
     - type: SonarDamageThreshold
-  - uid: 9028
-    components:
-    - type: Transform
-      parent: 2
-      pos: 7.5,26.5
-    - type: AtmosPipeColor
-      color: '#0055CCFF'
-    - type: SonarDamageThreshold
   - uid: 9029
     components:
     - type: Transform
       parent: 2
       pos: 10.5,26.5
+    - type: AtmosPipeLayers
+      pipeLayer: Quaternary
     - type: AtmosPipeColor
       color: '#0055CCFF'
     - type: SonarDamageThreshold
@@ -70083,6 +69915,8 @@ entities:
       parent: 2
       rot: -1.5707963267948966 rad
       pos: 26.5,9.5
+    - type: AtmosPipeLayers
+      pipeLayer: Quaternary
     - type: AtmosPipeColor
       color: '#0055CCFF'
     - type: SonarDamageThreshold
@@ -70099,6 +69933,8 @@ entities:
     - type: Transform
       parent: 2
       pos: 12.5,26.5
+    - type: AtmosPipeLayers
+      pipeLayer: Quaternary
     - type: AtmosPipeColor
       color: '#0055CCFF'
     - type: SonarDamageThreshold
@@ -70134,6 +69970,8 @@ entities:
       parent: 2
       rot: -1.5707963267948966 rad
       pos: 26.5,16.5
+    - type: AtmosPipeLayers
+      pipeLayer: Quaternary
     - type: AtmosPipeColor
       color: '#0055CCFF'
     - type: SonarDamageThreshold
@@ -70264,15 +70102,8 @@ entities:
       parent: 2
       rot: 1.5707963267948966 rad
       pos: 3.5,19.5
-    - type: AtmosPipeColor
-      color: '#0055CCFF'
-    - type: SonarDamageThreshold
-  - uid: 9053
-    components:
-    - type: Transform
-      parent: 2
-      rot: 3.141592653589793 rad
-      pos: 3.5,24.5
+    - type: AtmosPipeLayers
+      pipeLayer: Quaternary
     - type: AtmosPipeColor
       color: '#0055CCFF'
     - type: SonarDamageThreshold
@@ -70282,6 +70113,8 @@ entities:
       parent: 2
       rot: 1.5707963267948966 rad
       pos: -1.5,25.5
+    - type: AtmosPipeLayers
+      pipeLayer: Quaternary
     - type: AtmosPipeColor
       color: '#0055CCFF'
     - type: SonarDamageThreshold
@@ -70290,6 +70123,8 @@ entities:
     - type: Transform
       parent: 2
       pos: 4.5,30.5
+    - type: AtmosPipeLayers
+      pipeLayer: Quaternary
     - type: AtmosPipeColor
       color: '#0055CCFF'
     - type: SonarDamageThreshold
@@ -70508,6 +70343,8 @@ entities:
       parent: 2
       rot: 1.5707963267948966 rad
       pos: 3.5,13.5
+    - type: AtmosPipeLayers
+      pipeLayer: Quaternary
     - type: AtmosPipeColor
       color: '#0055CCFF'
     - type: SonarDamageThreshold
@@ -70629,6 +70466,8 @@ entities:
       parent: 2
       rot: 1.5707963267948966 rad
       pos: -3.5,35.5
+    - type: AtmosPipeLayers
+      pipeLayer: Quaternary
     - type: AtmosPipeColor
       color: '#0055CCFF'
     - type: DeviceNetwork
@@ -70640,6 +70479,8 @@ entities:
     - type: Transform
       parent: 2
       pos: -2.5,48.5
+    - type: AtmosPipeLayers
+      pipeLayer: Quaternary
     - type: AtmosPipeColor
       color: '#0055CCFF'
     - type: DeviceNetwork
@@ -70949,20 +70790,10 @@ entities:
     components:
     - type: Transform
       parent: 2
-      rot: 3.141592653589793 rad
-      pos: 8.5,14.5
-    - type: DeviceNetwork
-      deviceLists:
-      - 69
-    - type: AtmosPipeColor
-      color: '#0055CCFF'
-    - type: SonarDamageThreshold
-  - uid: 9119
-    components:
-    - type: Transform
-      parent: 2
       rot: -1.5707963267948966 rad
-      pos: 9.5,17.5
+      pos: 8.5,14.5
+    - type: AtmosPipeLayers
+      pipeLayer: Quaternary
     - type: DeviceNetwork
       deviceLists:
       - 69
@@ -70974,6 +70805,8 @@ entities:
     - type: Transform
       parent: 2
       pos: 18.5,18.5
+    - type: AtmosPipeLayers
+      pipeLayer: Quaternary
     - type: AtmosPipeColor
       color: '#0055CCFF'
     - type: SonarDamageThreshold
@@ -70982,6 +70815,8 @@ entities:
     - type: Transform
       parent: 2
       pos: 14.5,10.5
+    - type: AtmosPipeLayers
+      pipeLayer: Quaternary
     - type: AtmosPipeColor
       color: '#0055CCFF'
     - type: DeviceNetwork
@@ -70994,6 +70829,8 @@ entities:
       parent: 2
       rot: -1.5707963267948966 rad
       pos: 21.5,8.5
+    - type: AtmosPipeLayers
+      pipeLayer: Quaternary
     - type: AtmosPipeColor
       color: '#0055CCFF'
     - type: DeviceNetwork
@@ -71008,6 +70845,17 @@ entities:
     - type: DeviceNetwork
       deviceLists:
       - 74
+    - type: AtmosPipeColor
+      color: '#0055CCFF'
+    - type: SonarDamageThreshold
+- proto: GasVentPumpAlt3
+  entities:
+  - uid: 7749
+    components:
+    - type: Transform
+      parent: 2
+      rot: 1.5707963267948966 rad
+      pos: 2.5,24.5
     - type: AtmosPipeColor
       color: '#0055CCFF'
     - type: SonarDamageThreshold
@@ -71168,15 +71016,6 @@ entities:
     - type: AtmosPipeColor
       color: '#990000FF'
     - type: SonarDamageThreshold
-  - uid: 9138
-    components:
-    - type: Transform
-      parent: 2
-      rot: 3.141592653589793 rad
-      pos: 7.5,23.5
-    - type: AtmosPipeColor
-      color: '#990000FF'
-    - type: SonarDamageThreshold
   - uid: 9139
     components:
     - type: Transform
@@ -71192,6 +71031,8 @@ entities:
       parent: 2
       rot: 3.141592653589793 rad
       pos: 10.5,23.5
+    - type: AtmosPipeLayers
+      pipeLayer: Quinary
     - type: AtmosPipeColor
       color: '#990000FF'
     - type: SonarDamageThreshold
@@ -71219,8 +71060,9 @@ entities:
     components:
     - type: Transform
       parent: 2
-      rot: -1.5707963267948966 rad
       pos: 26.5,10.5
+    - type: AtmosPipeLayers
+      pipeLayer: Quinary
     - type: AtmosPipeColor
       color: '#990000FF'
     - type: SonarDamageThreshold
@@ -71247,6 +71089,8 @@ entities:
       parent: 2
       rot: -1.5707963267948966 rad
       pos: 26.5,17.5
+    - type: AtmosPipeLayers
+      pipeLayer: Quinary
     - type: AtmosPipeColor
       color: '#990000FF'
     - type: SonarDamageThreshold
@@ -71402,8 +71246,10 @@ entities:
     components:
     - type: Transform
       parent: 2
-      rot: -1.5707963267948966 rad
+      rot: 1.5707963267948966 rad
       pos: 3.5,18.5
+    - type: AtmosPipeLayers
+      pipeLayer: Quinary
     - type: AtmosPipeColor
       color: '#990000FF'
     - type: SonarDamageThreshold
@@ -71413,15 +71259,8 @@ entities:
       parent: 2
       rot: 1.5707963267948966 rad
       pos: -1.5,24.5
-    - type: AtmosPipeColor
-      color: '#990000FF'
-    - type: SonarDamageThreshold
-  - uid: 9164
-    components:
-    - type: Transform
-      parent: 2
-      rot: -1.5707963267948966 rad
-      pos: 3.5,23.5
+    - type: AtmosPipeLayers
+      pipeLayer: Quinary
     - type: AtmosPipeColor
       color: '#990000FF'
     - type: SonarDamageThreshold
@@ -71430,6 +71269,8 @@ entities:
     - type: Transform
       parent: 2
       pos: 2.5,30.5
+    - type: AtmosPipeLayers
+      pipeLayer: Quinary
     - type: AtmosPipeColor
       color: '#990000FF'
     - type: SonarDamageThreshold
@@ -71605,8 +71446,10 @@ entities:
     components:
     - type: Transform
       parent: 2
-      rot: -1.5707963267948966 rad
+      rot: 1.5707963267948966 rad
       pos: 3.5,12.5
+    - type: AtmosPipeLayers
+      pipeLayer: Quinary
     - type: AtmosPipeColor
       color: '#990000FF'
     - type: SonarDamageThreshold
@@ -72034,17 +71877,8 @@ entities:
       parent: 2
       rot: -1.5707963267948966 rad
       pos: 9.5,14.5
-    - type: DeviceNetwork
-      deviceLists:
-      - 69
-    - type: AtmosPipeColor
-      color: '#990000FF'
-    - type: SonarDamageThreshold
-  - uid: 9224
-    components:
-    - type: Transform
-      parent: 2
-      pos: 7.5,16.5
+    - type: AtmosPipeLayers
+      pipeLayer: Quinary
     - type: DeviceNetwork
       deviceLists:
       - 69
@@ -72056,6 +71890,8 @@ entities:
     - type: Transform
       parent: 2
       pos: 15.5,10.5
+    - type: AtmosPipeLayers
+      pipeLayer: Quinary
     - type: AtmosPipeColor
       color: '#990000FF'
     - type: DeviceNetwork
@@ -72066,8 +71902,9 @@ entities:
     components:
     - type: Transform
       parent: 2
-      rot: -1.5707963267948966 rad
       pos: 19.5,10.5
+    - type: AtmosPipeLayers
+      pipeLayer: Quinary
     - type: AtmosPipeColor
       color: '#990000FF'
     - type: DeviceNetwork
@@ -72079,6 +71916,8 @@ entities:
     - type: Transform
       parent: 2
       pos: 19.5,18.5
+    - type: AtmosPipeLayers
+      pipeLayer: Quinary
     - type: AtmosPipeColor
       color: '#990000FF'
     - type: DeviceNetwork
@@ -72115,6 +71954,8 @@ entities:
     - type: Transform
       parent: 2
       pos: -5.5,31.5
+    - type: AtmosPipeLayers
+      pipeLayer: Quinary
     - type: DeviceNetwork
       deviceLists:
       - 15260
@@ -72127,6 +71968,8 @@ entities:
       parent: 2
       rot: 3.141592653589793 rad
       pos: -6.5,28.5
+    - type: AtmosPipeLayers
+      pipeLayer: Quinary
     - type: DeviceNetwork
       deviceLists:
       - 15260
@@ -72161,6 +72004,15 @@ entities:
     - type: SonarDamageThreshold
 - proto: GasVentScrubberAlt4
   entities:
+  - uid: 7748
+    components:
+    - type: Transform
+      parent: 2
+      rot: -1.5707963267948966 rad
+      pos: 4.5,24.5
+    - type: AtmosPipeColor
+      color: '#990000FF'
+    - type: SonarDamageThreshold
   - uid: 9232
     components:
     - type: Transform
@@ -80728,12 +80580,12 @@ entities:
     - type: Transform
       parent: 2
       pos: 6.5934343,24.65432
-  - uid: 10539
+  - uid: 12303
     components:
     - type: Transform
       parent: 2
-      rot: -1.5707963267948966 rad
-      pos: 7.852048,16.178608
+      rot: 1.5707963267948966 rad
+      pos: 7.8066854,16.253426
 - proto: LampInterrogator
   entities:
   - uid: 18
@@ -81147,6 +80999,14 @@ entities:
     - type: AccessReader
       accessListsOriginal:
       - - Captain
+    - type: SonarDamageThreshold
+- proto: LockerCargoLargeFilled
+  entities:
+  - uid: 9028
+    components:
+    - type: Transform
+      parent: 2
+      pos: 15.5,13.5
     - type: SonarDamageThreshold
 - proto: LockerChemistryFilled
   entities:
@@ -82202,11 +82062,11 @@ entities:
     - type: SonarDamageThreshold
 - proto: MaterialDurathread
   entities:
-  - uid: 10669
+  - uid: 8170
     components:
     - type: Transform
       parent: 2
-      pos: 7.2571726,15.545927
+      pos: 7.4775352,15.507162
     - type: SonarDamageThreshold
 - proto: MaterialWoodPlank1
   entities:
@@ -82546,6 +82406,19 @@ entities:
       pos: -27.404171,16.658873
 - proto: nctterminal
   entities:
+  - uid: 7754
+    components:
+    - type: Transform
+      parent: 2
+      pos: 19.5,6.5
+    - type: SonarDamageThreshold
+  - uid: 7755
+    components:
+    - type: Transform
+      parent: 2
+      rot: 1.5707963267948966 rad
+      pos: 1.5,1.5
+    - type: SonarDamageThreshold
   - uid: 10717
     components:
     - type: Transform
@@ -87242,6 +87115,20 @@ entities:
     - type: SonarDamageThreshold
 - proto: PrinterDoc
   entities:
+  - uid: 5179
+    components:
+    - type: Transform
+      parent: 2
+      rot: 3.141592653589793 rad
+      pos: 14.5,12.5
+    - type: TechnologyDatabase
+      supportedDisciplines:
+      - Industrial
+      - Arsenal
+      - Experimental
+      - CivilianServices
+      - Biochemical
+    - type: SonarDamageThreshold
   - uid: 5834
     components:
     - type: Transform
@@ -87389,12 +87276,12 @@ entities:
       - CivilianServices
       - Biochemical
     - type: SonarDamageThreshold
-  - uid: 11344
+  - uid: 12120
     components:
     - type: Transform
       parent: 2
-      rot: -1.5707963267948966 rad
-      pos: 15.5,13.5
+      rot: 3.141592653589793 rad
+      pos: 13.5,7.5
     - type: TechnologyDatabase
       supportedDisciplines:
       - Industrial
@@ -100840,13 +100727,6 @@ entities:
         - - Middle
           - Off
         5911:
-        - - Left
-          - Reverse
-        - - Right
-          - Forward
-        - - Middle
-          - Off
-        5941:
         - - Left
           - Reverse
         - - Right
