@@ -120,8 +120,13 @@ public sealed partial class StationAiSystem
             && TryComp<ActionComponent>(actionUid, out var action))
             _shuntActions.RemoveAction(new Entity<ActionComponent?>(actionUid, action));
 
+        if (shunt.OpenChassisAction is { } openChassisUid
+            && TryComp<ActionComponent>(openChassisUid, out var openChassisAction))
+            _shuntActions.RemoveAction(new Entity<ActionComponent?>(openChassisUid, openChassisAction));
+
         shunt.Return = null;
         shunt.ReturnAction = null;
+        shunt.OpenChassisAction = null;
         Dirty(entity, shunt);
     }
 

@@ -29,6 +29,12 @@ public sealed partial class StationAIShuntableComponent : Component
     public EntProtoId<ActionComponent> UnshuntAction = "ActionAIUnShunt";
 
     /// <summary>
+    /// Action that lets the AI open the interface of the chassis it is inhabiting.
+    /// </summary>
+    [DataField]
+    public EntProtoId<ActionComponent> OpenChassisAction = "ActionAIOpenChassis";
+
+    /// <summary>
     /// What body is this AI currently inhabiting, null if the AI is in it's core.
     /// </summary>
     [ViewVariables]

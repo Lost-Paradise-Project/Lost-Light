@@ -79,6 +79,27 @@ station-ai-warp-section-crew = Crew
 station-ai-warp-section-locations = Locations
 station-ai-warp-radial-tooltip = Warp
 
+## borg control
+station-ai-borg-window-title = Borg control
+station-ai-borg-refresh = Refresh
+station-ai-borg-count = Cyborgs: { $count }
+station-ai-borg-loading = Loading cyborgs...
+station-ai-borg-empty = No cyborgs found.
+station-ai-borg-controlled = AI CONTROLLED
+station-ai-borg-charge = Charge: { $charge }%
+station-ai-borg-no-battery = No battery
+station-ai-borg-warp = Warp
+station-ai-borg-shunt = Shunt
+station-ai-borg-unshunt = Return
+station-ai-borg-rename = Rename
+station-ai-borg-rename-placeholder = New name...
+station-ai-borg-shunt-unavailable-controlled = Shunt unavailable: this cyborg is already under AI control.
+station-ai-borg-shunt-unavailable-borg = Shunt unavailable: this cyborg cannot accept a station AI.
+station-ai-borg-shunt-unavailable-borg-occupied = Shunt unavailable: this cyborg is already occupied.
+station-ai-borg-shunt-unavailable-no-brain = Shunt unavailable: no brain is installed in the cyborg.
+station-ai-borg-shunt-unavailable-brain = Shunt unavailable: install an AI interface (AiInterfaceCube) into the cyborg.
+station-ai-borg-shunt-unavailable-brain-occupied = Shunt unavailable: the installed brain is already occupied.
+
 station-ai-deathrattle-sender = AI SYSTEM ALERT
 station-ai-deathrattle-connection-lost = Connection to Station AI {$ai} was lost {$position}.
 station-ai-deathrattle-shutdown = Station AI {$ai} has shut down {$position}.

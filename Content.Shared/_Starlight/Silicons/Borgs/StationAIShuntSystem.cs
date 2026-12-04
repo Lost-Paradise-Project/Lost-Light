@@ -192,6 +192,7 @@ public sealed partial class StationAIShuntSystem : EntitySystem
         shunt.Return = uid;
         _mindSystem.TransferTo(mindId, target);
         shunt.ReturnAction = _actionSystem.AddAction(target, shuntable.UnshuntAction.Id);
+        shunt.OpenChassisAction = _actionSystem.AddAction(target, shuntable.OpenChassisAction.Id);
         shuntable.Inhabited = target;
         shuntable.LastShunt = target;
         Dirty(uid, shuntable);
@@ -261,6 +262,11 @@ public sealed partial class StationAIShuntSystem : EntitySystem
         }
 
         _actionSystem.RemoveAction(new Entity<ActionComponent?>(shuntActionUid.Value, act));
+
+        if (shunt.OpenChassisAction is { } openChassisActionUid
+            && TryComp<ActionComponent>(openChassisActionUid, out var openChassisAction))
+            _actionSystem.RemoveAction(new Entity<ActionComponent?>(openChassisActionUid, openChassisAction));
+
         _mindSystem.TransferTo(mindId, target);
         RemComp<UncryoableComponent>(target);
 
@@ -282,6 +288,7 @@ public sealed partial class StationAIShuntSystem : EntitySystem
         }
 
         shunt.ReturnAction = null;
+        shunt.OpenChassisAction = null;
         shunt.Return = null;
         Dirty(uid, shunt);
         shuntable.Inhabited = null;
