@@ -1,14 +1,14 @@
-using Content.Shared._Starlight.StationAi;
+using Content.Shared._LP.StationAi;
 using Content.Shared.Silicons.StationAi;
 using Robust.Client.Player;
 using Robust.Shared.Player;
 
-namespace Content.Client._Starlight.Silicons.StationAi;
+namespace Content.Client._LP.Silicons.StationAi;
 
 /// <summary>
 /// Opens and drives the station AI borg control window.
 /// </summary>
-public sealed class StationAiBorgControlSystem : EntitySystem
+public sealed partial class StationAiBorgControlSystem : EntitySystem
 {
     [Dependency] private IPlayerManager _player = default!;
 
@@ -18,7 +18,6 @@ public sealed class StationAiBorgControlSystem : EntitySystem
     {
         base.Initialize();
 
-        SubscribeLocalEvent<StationAiHeldComponent, StationAiOpenBorgControlActionEvent>(OnOpenAction);
         SubscribeNetworkEvent<StationAiBorgControlListEvent>(OnBorgList);
     }
 
@@ -30,6 +29,7 @@ public sealed class StationAiBorgControlSystem : EntitySystem
         _window = null;
     }
 
+    [SubscribeLocalEvent]
     private void OnOpenAction(Entity<StationAiHeldComponent> ent, ref StationAiOpenBorgControlActionEvent args)
     {
         if (_player.LocalEntity != ent.Owner)
@@ -60,7 +60,6 @@ public sealed class StationAiBorgControlSystem : EntitySystem
         _window.RefreshPressed += RequestList;
         _window.WarpPressed += borg => SendAction(borg, StationAiBorgAction.Warp, close: true);
         _window.ShuntPressed += borg => SendAction(borg, StationAiBorgAction.Shunt, close: true);
-        _window.UnshuntPressed += borg => SendAction(borg, StationAiBorgAction.Unshunt);
         _window.RenameRequested += (borg, name) => SendAction(borg, StationAiBorgAction.Rename, name);
         _window.OpenCentered();
     }

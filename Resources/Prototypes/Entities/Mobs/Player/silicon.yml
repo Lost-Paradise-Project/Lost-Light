@@ -43,7 +43,6 @@
     - ActionAIViewLaws
     - ActionAIRemoteControl # Starlight
     - ActionAIWarp # Starlight
-    - ActionAIBorgControl # Starlight
     # Starlight: Shunt actions are granted by persistent StationAIShuntable instead.
   - type: UserInterface
     interfaces:

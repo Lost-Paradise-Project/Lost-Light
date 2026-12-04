@@ -23,10 +23,12 @@ public sealed partial class StationAIShuntComponent : Component
     [DataField, AutoNetworkedField]
     public EntityUid? ReturnAction = null;
 
+    // LP edit start
     /// <summary>
     /// Holds the euid of the action that opens this chassis' interface, so it can be deleted when unshunting.
     /// </summary>
     [ViewVariables]
     [DataField, AutoNetworkedField]
     public EntityUid? OpenChassisAction = null;
+    // LP edit end
 }

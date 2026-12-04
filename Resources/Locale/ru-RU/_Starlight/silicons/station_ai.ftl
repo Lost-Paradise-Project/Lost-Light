@@ -93,11 +93,11 @@ station-ai-borg-shunt = Шунт
 station-ai-borg-unshunt = Вернуться
 station-ai-borg-rename = Переименовать
 station-ai-borg-rename-placeholder = Новое имя...
-station-ai-borg-shunt-unavailable-controlled = Шунт недоступен: борт уже под контролем ИИ.
-station-ai-borg-shunt-unavailable-borg = Шунт недоступен: этот борт не может принять ИИ станции.
-station-ai-borg-shunt-unavailable-borg-occupied = Шунт недоступен: борт уже занят.
+station-ai-borg-shunt-unavailable-controlled = Шунт недоступен: борг уже под контролем ИИ.
+station-ai-borg-shunt-unavailable-borg = Шунт недоступен: этот борг не может принять ИИ станции.
+station-ai-borg-shunt-unavailable-borg-occupied = Шунт недоступен: борг уже занят.
 station-ai-borg-shunt-unavailable-no-brain = Шунт недоступен: в борге нет мозга.
-station-ai-borg-shunt-unavailable-brain = Шунт недоступен: вставьте интерфейс ИИ (AiInterfaceCube) в борга.
+station-ai-borg-shunt-unavailable-brain = Шунт недоступен: вставьте интерфейс ИИ в борг.
 station-ai-borg-shunt-unavailable-brain-occupied = Шунт недоступен: установленный мозг уже занят.
 
 station-ai-deathrattle-sender = СИСТЕМНОЕ ОПОВЕЩЕНИЕ ИИ

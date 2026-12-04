@@ -97,7 +97,7 @@ station-ai-borg-shunt-unavailable-controlled = Shunt unavailable: this cyborg is
 station-ai-borg-shunt-unavailable-borg = Shunt unavailable: this cyborg cannot accept a station AI.
 station-ai-borg-shunt-unavailable-borg-occupied = Shunt unavailable: this cyborg is already occupied.
 station-ai-borg-shunt-unavailable-no-brain = Shunt unavailable: no brain is installed in the cyborg.
-station-ai-borg-shunt-unavailable-brain = Shunt unavailable: install an AI interface (AiInterfaceCube) into the cyborg.
+station-ai-borg-shunt-unavailable-brain = Shunt unavailable: install an AI interface into the cyborg.
 station-ai-borg-shunt-unavailable-brain-occupied = Shunt unavailable: the installed brain is already occupied.
 
 station-ai-deathrattle-sender = AI SYSTEM ALERT

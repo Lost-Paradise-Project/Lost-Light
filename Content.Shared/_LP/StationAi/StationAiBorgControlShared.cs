@@ -1,7 +1,7 @@
 using Content.Shared.Actions;
 using Robust.Shared.Serialization;
 
-namespace Content.Shared._Starlight.StationAi;
+namespace Content.Shared._LP.StationAi;
 
 /// <summary>
 /// Raised when the station AI presses the borg control action.
@@ -96,6 +96,5 @@ public enum StationAiBorgAction : byte
 {
     Warp,
     Shunt,
-    Unshunt,
     Rename,
 }

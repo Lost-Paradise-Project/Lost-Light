@@ -8,14 +8,14 @@ using Content.Server.Mind;
 using Content.Server.Pinpointer;
 using Content.Server.Power.Components;
 using Content.Server.Silicons.StationAi;
-using Content.Server._Starlight.Silicons.StationAi;
+using Content.Server._LP.Silicons.StationAi; // LP
 using Content.Server._Starlight.TextToSpeech;
 using Content.Server._Starlight.Station.Systems;
 using Content.Server.Station.Systems;
 using Content.Shared.Actions;
 using Content.Shared.Actions.Components;
 using Content.Shared._Starlight.Silicons.Borgs;
-using Content.Shared._Starlight.StationAi;
+using Content.Shared._LP.StationAi; // LP
 using Content.Shared.Chat.Prototypes;
 using Content.Shared.Containers.ItemSlots;
 using Content.Shared.Follower;
@@ -117,7 +117,7 @@ public sealed partial class MindTests
         var announcements = entMan.System<StationAiAnnouncementTestSystem>();
         EntityUid ai = default;
         EntityUid borg = default;
-        EntityUid openChassisAction = default;
+        EntityUid openChassisAction = default; // LP
 
         await pair.Server.WaitAssertion(() =>
         {
@@ -134,6 +134,7 @@ public sealed partial class MindTests
             announcements.Clear();
             borg = ShuntAiIntoBorg(entMan, ai);
 
+            // LP edit start
             var chassisShunt = entMan.GetComponent<StationAIShuntComponent>(borg);
             openChassisAction = chassisShunt.OpenChassisAction
                 ?? throw new InvalidOperationException("Open chassis action was not granted on shunt.");
@@ -143,6 +144,7 @@ public sealed partial class MindTests
                 borgActions.Count(action => instantActions.CompOrNull(action)?.Event is StationAIOpenChassisActionEvent),
                 Is.EqualTo(1),
                 "Expected exactly one open chassis action on the shunted borg.");
+            // LP edit end
         });
         await pair.RunTicksSync(5);
 
@@ -164,12 +166,14 @@ public sealed partial class MindTests
             Assert.That(entMan.GetComponent<MindComponent>(mindId).OwnedEntity, Is.EqualTo(ai));
             Assert.That(entMan.GetComponent<StationAiHolderComponent>(cores[0]).Slot.Item, Is.EqualTo(ai));
             Assert.That(entMan.GetComponent<StationAIShuntableComponent>(ai).Inhabited, Is.Null);
+            // LP edit start
             Assert.That(entMan.GetComponent<StationAIShuntComponent>(borg).OpenChassisAction, Is.Null);
             Assert.That(
                 entMan.System<SharedActionsSystem>().GetActions(borg)
                     .Any(action => action.Owner == openChassisAction),
                 Is.False,
                 "Open chassis action should be removed on unshunt.");
+            // LP edit end
             Assert.That(announcements.LastMessage, Is.Empty);
             AssertStationAiJobSlots(entMan, station, 0);
         });
@@ -232,6 +236,7 @@ public sealed partial class MindTests
         });
     }
 
+    #region LP - station AI borg control window
     [Test]
     public async Task StationAiBorgControlListsOnlyFriendlyBorgs()
     {
@@ -298,6 +303,7 @@ public sealed partial class MindTests
             }
         });
     }
+    #endregion
 
     [Test]
     public async Task StationAiShuntableActionsAreRemovedWhenComponentShutsDown()

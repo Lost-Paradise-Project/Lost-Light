@@ -1,18 +1,17 @@
 using System.Linq;
 using System.Numerics;
-using Content.Shared._Starlight.StationAi;
+using Content.Shared._LP.StationAi;
 using Robust.Client.UserInterface;
 using Robust.Client.UserInterface.Controls;
 using Robust.Client.UserInterface.CustomControls;
 
-namespace Content.Client._Starlight.Silicons.StationAi;
+namespace Content.Client._LP.Silicons.StationAi;
 
 public sealed class StationAiBorgControlWindow : DefaultWindow
 {
     public event Action? RefreshPressed;
     public event Action<StationAiBorgEntry>? WarpPressed;
     public event Action<StationAiBorgEntry>? ShuntPressed;
-    public event Action<StationAiBorgEntry>? UnshuntPressed;
     public event Action<StationAiBorgEntry, string>? RenameRequested;
 
     private readonly BoxContainer _listContainer;
@@ -201,24 +200,15 @@ public sealed class StationAiBorgControlWindow : DefaultWindow
 
         buttons.AddChild(CreateButton("station-ai-borg-warp", () => WarpPressed?.Invoke(borg)));
 
-        if (borg.Controlled)
-        {
-            buttons.AddChild(CreateButton("station-ai-borg-unshunt", () => UnshuntPressed?.Invoke(borg)));
-        }
-        else
-        {
-            var canShunt = borg.ShuntStatus == StationAiBorgShuntStatus.Available;
-            buttons.AddChild(CreateButton(
-                "station-ai-borg-shunt",
-                () => ShuntPressed?.Invoke(borg),
-                canShunt,
-                canShunt ? null : Loc.GetString(borg.ShuntStatus.GetLocId())));
-        }
+        var canShunt = borg.ShuntStatus == StationAiBorgShuntStatus.Available;
+        buttons.AddChild(CreateButton(
+            "station-ai-borg-shunt",
+            () => ShuntPressed?.Invoke(borg),
+            canShunt,
+            canShunt ? null : Loc.GetString(borg.ShuntStatus.GetLocId())));
 
         box.AddChild(buttons);
-
-        if (borg.Controlled)
-            box.AddChild(CreateRenameRow(borg));
+        box.AddChild(CreateRenameRow(borg));
 
         return panel;
     }

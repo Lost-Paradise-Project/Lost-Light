@@ -1,7 +1,7 @@
 using Content.Server.Administration.Logs;
 using Content.Server.Silicons.StationAi;
 using Content.Shared._Starlight.Silicons.Borgs;
-using Content.Shared._Starlight.StationAi;
+using Content.Shared._LP.StationAi;
 using Content.Shared.CCVar;
 using Content.Shared.Database;
 using Content.Shared.Mind;
@@ -19,7 +19,7 @@ using Robust.Shared.Network;
 using Robust.Shared.Player;
 using Robust.Shared.Prototypes;
 
-namespace Content.Server._Starlight.Silicons.StationAi;
+namespace Content.Server._LP.Silicons.StationAi;
 
 /// <summary>
 /// Handles the station AI borg control window: lists cyborgs and performs actions on them.
@@ -48,7 +48,6 @@ public sealed partial class StationAiBorgControlSystem : EntitySystem
 
         SubscribeNetworkEvent<StationAiBorgControlRequestEvent>(OnRequest);
         SubscribeNetworkEvent<StationAiBorgControlActionEvent>(OnAction);
-        SubscribeLocalEvent<BorgChassisComponent, StationAIOpenChassisActionEvent>(OnOpenChassis);
     }
 
     private void OnRequest(StationAiBorgControlRequestEvent msg, EntitySessionEventArgs args)
@@ -75,49 +74,16 @@ public sealed partial class StationAiBorgControlSystem : EntitySystem
             return;
         }
 
-        var controlled = TryComp<StationAIShuntComponent>(borg, out var shunt) && shunt.Return == ai;
-
         switch (msg.Action)
         {
             case StationAiBorgAction.Warp:
                 _stationAi.TryWarpEyeToEntity((ai, null), borg);
                 break;
             case StationAiBorgAction.Shunt:
-                var shuntStatus = GetShuntStatus(borg, chassis, ai);
-                if (shuntStatus != StationAiBorgShuntStatus.Available)
-                {
-                    Log.Debug(
-                        $"Station AI {ToPrettyString(ai)} cannot shunt into {ToPrettyString(borg)}: {shuntStatus}.");
-                    _popup.PopupEntity(
-                        Loc.GetString(shuntStatus.GetLocId()),
-                        borg,
-                        args.SenderSession,
-                        PopupType.MediumCaution);
-                    break;
-                }
-
-                var shuntEvent = new AIShuntActionEvent
-                {
-                    Target = borg,
-                    Performer = ai,
-                    IgnoreCameraView = true,
-                };
-                RaiseLocalEvent(ai, shuntEvent);
-                break;
-            case StationAiBorgAction.Unshunt:
-                if (!TryComp<StationAIShuntableComponent>(ai, out var shuntable)
-                    || shuntable.Inhabited is not { } inhabited
-                    || !TryComp<StationAIShuntComponent>(inhabited, out var bodyShunt)
-                    || bodyShunt.Return != ai)
-                    break;
-
-                RaiseLocalEvent(inhabited, new AIUnShuntActionEvent { Performer = inhabited });
+                TryShunt(ai, borg, chassis, args.SenderSession);
                 break;
             case StationAiBorgAction.Rename:
-                if (!controlled || msg.Name is not { } name)
-                    break;
-
-                RenameBorg(borg, chassis, name, ai);
+                TryRename(ai, borg, chassis, msg.Name);
                 break;
         }
 
@@ -126,6 +92,37 @@ public sealed partial class StationAiBorgControlSystem : EntitySystem
             SendBorgList(ai, args.SenderSession.Channel);
     }
 
+    private void TryShunt(EntityUid ai, EntityUid borg, BorgChassisComponent chassis, ICommonSession session)
+    {
+        var shuntStatus = GetShuntStatus(borg, chassis, ai);
+        if (shuntStatus != StationAiBorgShuntStatus.Available)
+        {
+            Log.Debug($"Station AI {ToPrettyString(ai)} cannot shunt into {ToPrettyString(borg)}: {shuntStatus}.");
+            _popup.PopupEntity(
+                Loc.GetString(shuntStatus.GetLocId()),
+                borg,
+                session,
+                PopupType.MediumCaution);
+            return;
+        }
+
+        RaiseLocalEvent(ai, new AIShuntActionEvent
+        {
+            Target = borg,
+            Performer = ai,
+            IgnoreCameraView = true,
+        });
+    }
+
+    private void TryRename(EntityUid ai, EntityUid borg, BorgChassisComponent chassis, string? rawName)
+    {
+        if (rawName is not { } name)
+            return;
+
+        RenameBorg(borg, chassis, name, ai);
+    }
+
+    [SubscribeLocalEvent]
     private void OnOpenChassis(Entity<BorgChassisComponent> ent, ref StationAIOpenChassisActionEvent args)
     {
         if (args.Handled || args.Performer != ent.Owner)

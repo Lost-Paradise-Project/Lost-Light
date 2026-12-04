@@ -1,0 +1,7 @@
+# Станционный ИИ: действие открытия окна управления боргами.
+- type: !PartialOnly entity
+  id: AiHeld
+  components:
+  - type: ActionGrant
+    actions:
+    - LPActionAIBorgControl
