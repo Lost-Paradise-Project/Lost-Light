@@ -303,6 +303,57 @@ public sealed partial class MindTests
             }
         });
     }
+
+    [Test]
+    public async Task StationAiOpenChassisActionGrantedWhenAiInterfaceInserted()
+    {
+        var (pair, station, cores) = await SetupAiStation(1);
+        var entMan = pair.Server.ResolveDependency<IServerEntityManager>();
+        var (mindId, _) = GetMind(pair);
+
+        await pair.Server.WaitAssertion(() =>
+        {
+            var userId = entMan.GetComponent<MindComponent>(mindId).UserId!.Value;
+            Assert.That(entMan.System<StationJobsSystem>().TryAssignJob(station, "StationAi", userId), Is.True);
+
+            var containers = entMan.System<SharedContainerSystem>();
+            var ai = entMan.Spawn("StationAiBrainConstructed", MapCoordinates.Nullspace);
+            if (!containers.TryGetContainer(cores[0], StationAiCoreComponent.Container, out var coreContainer))
+                throw new InvalidOperationException("Station AI core container was not initialized.");
+            Assert.That(containers.Insert(ai, coreContainer), Is.True);
+            entMan.System<MindSystem>().TransferTo(mindId, ai);
+
+            var maps = entMan.System<SharedMapSystem>();
+            maps.CreateMap(out var mapId);
+            var chassis = entMan.SpawnEntity("BorgChassisGeneric", new MapCoordinates(0, 0, mapId));
+            var brain = entMan.SpawnEntity("AiInterfaceCube", MapCoordinates.Nullspace);
+
+            // Shunt the AI into the standalone interface cube first.
+            var shunt = new AIShuntActionEvent
+            {
+                Target = brain,
+                Performer = ai,
+                IgnoreCameraView = true,
+            };
+            entMan.EventBus.RaiseLocalEvent(ai, shunt);
+            Assert.That(entMan.GetComponent<MindComponent>(mindId).OwnedEntity, Is.EqualTo(brain));
+
+            // Inserting the occupied cube into the chassis transfers control to the chassis.
+            var chassisComp = entMan.GetComponent<BorgChassisComponent>(chassis);
+            Assert.That(containers.Insert(brain, chassisComp.BrainContainer), Is.True);
+
+            var chassisShunt = entMan.GetComponent<StationAIShuntComponent>(chassis);
+            Assert.That(chassisShunt.OpenChassisAction, Is.Not.Null,
+                "Open chassis action should be granted when an occupied AI interface is inserted.");
+
+            var instantActions = entMan.GetEntityQuery<InstantActionComponent>();
+            var borgActions = entMan.System<SharedActionsSystem>().GetActions(chassis).ToArray();
+            Assert.That(
+                borgActions.Count(action => instantActions.CompOrNull(action)?.Event is StationAIOpenChassisActionEvent),
+                Is.EqualTo(1),
+                "Expected exactly one open chassis action on the chassis.");
+        });
+    }
     #endregion
 
     [Test]

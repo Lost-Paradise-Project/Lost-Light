@@ -79,27 +79,6 @@ station-ai-warp-section-crew = Экипаж
 station-ai-warp-section-locations = Места
 station-ai-warp-radial-tooltip = Варп
 
-## borg control
-station-ai-borg-window-title = Управление боргами
-station-ai-borg-refresh = Обновить
-station-ai-borg-count = Боргов: { $count }
-station-ai-borg-loading = Загрузка боргов...
-station-ai-borg-empty = Борги не найдены.
-station-ai-borg-controlled = ПОД КОНТРОЛЕМ ИИ
-station-ai-borg-charge = Заряд: { $charge }%
-station-ai-borg-no-battery = Нет батареи
-station-ai-borg-warp = Варп
-station-ai-borg-shunt = Шунт
-station-ai-borg-unshunt = Вернуться
-station-ai-borg-rename = Переименовать
-station-ai-borg-rename-placeholder = Новое имя...
-station-ai-borg-shunt-unavailable-controlled = Шунт недоступен: борг уже под контролем ИИ.
-station-ai-borg-shunt-unavailable-borg = Шунт недоступен: этот борг не может принять ИИ станции.
-station-ai-borg-shunt-unavailable-borg-occupied = Шунт недоступен: борг уже занят.
-station-ai-borg-shunt-unavailable-no-brain = Шунт недоступен: в борге нет мозга.
-station-ai-borg-shunt-unavailable-brain = Шунт недоступен: вставьте интерфейс ИИ в борг.
-station-ai-borg-shunt-unavailable-brain-occupied = Шунт недоступен: установленный мозг уже занят.
-
 station-ai-deathrattle-sender = СИСТЕМНОЕ ОПОВЕЩЕНИЕ ИИ
 station-ai-deathrattle-connection-lost = Связь с ИИ станции { $ai } потеряна { $position }.
 station-ai-deathrattle-shutdown = ИИ станции { $ai } отключился { $position }.

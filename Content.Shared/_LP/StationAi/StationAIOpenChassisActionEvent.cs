@@ -1,6 +1,6 @@
 using Content.Shared.Actions;
 
-namespace Content.Shared._Starlight.Silicons.Borgs;
+namespace Content.Shared._LP.StationAi;
 
 /// <summary>
 /// Raised when the station AI opens the interface of the cyborg chassis it is currently inhabiting.

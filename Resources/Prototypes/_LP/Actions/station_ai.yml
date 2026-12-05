@@ -20,6 +20,7 @@
   description: Open the interface of the cyborg chassis you are inhabiting.
   components:
   - type: Action
+    temporary: true
     itemIconStyle: NoItem
     icon:
       sprite: Interface/Actions/actions_borg.rsi

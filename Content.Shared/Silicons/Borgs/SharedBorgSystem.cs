@@ -227,6 +227,9 @@ public abstract partial class SharedBorgSystem : EntitySystem
                     Dirty(shunt.Return.Value, shuntable); // Starlight
                     borgShunt.Return = shunt.Return;
                     borgShunt.ReturnAction = _actions.AddAction(chassis, shuntable.UnshuntAction);
+                    // LP edit start
+                    borgShunt.OpenChassisAction = _actions.AddAction(chassis, shuntable.OpenChassisAction);
+                    // LP edit end
                 }
 
                 //Get borging consent
@@ -267,6 +270,11 @@ public abstract partial class SharedBorgSystem : EntitySystem
                     Dirty(shunt.Return.Value, shuntable); // Starlight
                     if (TryComp<ActionComponent>(borgShunt.ReturnAction, out var action))
                         _actions.RemoveAction((borgShunt.ReturnAction.Value, action)); //delete the action as we leave the body
+                    // LP edit start
+                    if (TryComp<ActionComponent>(borgShunt.OpenChassisAction, out var openChassisAction))
+                        _actions.RemoveAction((borgShunt.OpenChassisAction.Value, openChassisAction));
+                    borgShunt.OpenChassisAction = null;
+                    // LP edit end
                     borgShunt.Return = null;
                     borgShunt.ReturnAction = null;
                 }
