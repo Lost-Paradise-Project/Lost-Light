@@ -68,18 +68,20 @@ public sealed class OwOAccentSystem : EntitySystem
         }
         // LP edit start
         message.Text = ReplaceRussianWords(message.Text);
-        message.Tts = ReplaceRussianWords(message.Tts ?? message.Text);
+        message.Text = ReplaceLetters(message.Text);
         // LP edit end
-        message.Text = message.Text
-            .Replace("r", "w").Replace("R", "W")
-            .Replace("l", "w").Replace("L", "W") // LP edit
-            // LP edit start
-            .Replace("р", "в").Replace("Р", "В")
-            .Replace("л", "в").Replace("Л", "В");
-            // LP edit end
 
         return message;
     }
+
+    // LP edit start
+    private static string ReplaceLetters(string text)
+        => text
+            .Replace("r", "w").Replace("R", "W")
+            .Replace("l", "w").Replace("L", "W")
+            .Replace("р", "в").Replace("Р", "В")
+            .Replace("л", "в").Replace("Л", "В");
+    // LP edit end
 
     private void OnAccent(Entity<OwOAccentComponent> entity, ref AccentGetEvent args)
         => args.Message = Accentuate(args.Message);

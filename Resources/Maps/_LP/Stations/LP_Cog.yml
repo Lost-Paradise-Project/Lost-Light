@@ -4,8 +4,8 @@ meta:
   engineVersion: 295.0.3
   forkId: ""
   forkVersion: ""
-  time: 11/26/2026 16:17:33
-  entityCount: 33470
+  time: 12/01/2026 16:45:12
+  entityCount: 33475
 maps:
 - 1
 grids:
@@ -5479,6 +5479,11 @@ entities:
             8039: 21,7
             8040: 22,7
             8251: 30,6
+        - node:
+            id: HalfTileOverlayGreyscale
+            color: '#43990996'
+          decals:
+            11764: -57,24
         - node:
             id: HalfTileOverlayGreyscale
             color: '#52B4E996'
@@ -15886,7 +15891,7 @@ entities:
       pos: 20.5,-15.5
     - type: Door
       state: Opening
-      secondsUntilStateChange: -147553.19
+      secondsUntilStateChange: -148367.36
     - type: DeviceLinkSink
       invokeCounter: 1
     - type: DeviceLinkSource
@@ -16037,7 +16042,7 @@ entities:
       pos: -48.5,57.5
     - type: Door
       state: Opening
-      secondsUntilStateChange: -69903.9
+      secondsUntilStateChange: -70718.07
     - type: DeviceLinkSource
       lastSignals:
         DoorStatus: True
@@ -16049,7 +16054,7 @@ entities:
       pos: -51.5,52.5
     - type: Door
       state: Opening
-      secondsUntilStateChange: -71268.08
+      secondsUntilStateChange: -72082.25
     - type: DeviceLinkSource
       lastSignals:
         DoorStatus: True
@@ -17381,7 +17386,7 @@ entities:
       pos: 26.5,17.5
     - type: Door
       state: Opening
-      secondsUntilStateChange: -154720.31
+      secondsUntilStateChange: -155534.48
     - type: DeviceLinkSink
       invokeCounter: 1
     - type: DeviceLinkSource
@@ -17732,7 +17737,7 @@ entities:
       pos: 5.5,-3.5
     - type: Door
       state: Opening
-      secondsUntilStateChange: -71052.31
+      secondsUntilStateChange: -71866.484
     - type: DeviceLinkSink
       invokeCounter: 1
     - type: DeviceLinkSource
@@ -19138,7 +19143,7 @@ entities:
       pos: -48.5,48.5
     - type: Door
       state: Opening
-      secondsUntilStateChange: -69958.94
+      secondsUntilStateChange: -70773.11
     - type: DeviceLinkSource
       lastSignals:
         DoorStatus: True
@@ -42619,12 +42624,6 @@ entities:
       parent: 2
       pos: -50.5,46.5
     - type: SonarDamageThreshold
-  - uid: 4370
-    components:
-    - type: Transform
-      parent: 2
-      pos: -51.5,46.5
-    - type: SonarDamageThreshold
   - uid: 4371
     components:
     - type: Transform
@@ -53875,6 +53874,24 @@ entities:
       parent: 2
       pos: -21.5,49.5
     - type: SonarDamageThreshold
+  - uid: 7253
+    components:
+    - type: Transform
+      parent: 2
+      pos: -52.5,47.5
+    - type: SonarDamageThreshold
+  - uid: 7254
+    components:
+    - type: Transform
+      parent: 2
+      pos: -51.5,47.5
+    - type: SonarDamageThreshold
+  - uid: 32886
+    components:
+    - type: Transform
+      parent: 2
+      pos: -51.5,46.5
+    - type: SonarDamageThreshold
   - uid: 33323
     components:
     - type: Transform
@@ -59927,18 +59944,6 @@ entities:
     - type: Transform
       parent: 2
       pos: -51.5,45.5
-    - type: SonarDamageThreshold
-  - uid: 7253
-    components:
-    - type: Transform
-      parent: 2
-      pos: -52.5,47.5
-    - type: SonarDamageThreshold
-  - uid: 7254
-    components:
-    - type: Transform
-      parent: 2
-      pos: -51.5,47.5
     - type: SonarDamageThreshold
   - uid: 7255
     components:
@@ -67896,6 +67901,12 @@ entities:
       parent: 2
       pos: -29.5,-6.5
     - type: SonarDamageThreshold
+  - uid: 15516
+    components:
+    - type: Transform
+      parent: 2
+      pos: -51.5,46.5
+    - type: SonarDamageThreshold
   - uid: 33332
     components:
     - type: Transform
@@ -68447,6 +68458,12 @@ entities:
     - type: SonarDamageThreshold
 - proto: CableMV
   entities:
+  - uid: 4370
+    components:
+    - type: Transform
+      parent: 2
+      pos: -51.5,46.5
+    - type: SonarDamageThreshold
   - uid: 8585
     components:
     - type: Transform
@@ -81905,6 +81922,13 @@ entities:
       rot: 3.141592653589793 rad
       pos: -53.5,-47.5
     - type: SonarDamageThreshold
+  - uid: 33471
+    components:
+    - type: Transform
+      parent: 2
+      rot: 1.5707963267948966 rad
+      pos: -52.5,46.5
+    - type: SonarDamageThreshold
 - proto: Candle
   entities:
   - uid: 10820
@@ -91071,6 +91095,20 @@ entities:
       parent: 2
       pos: -20.5,-33.5
     - type: SonarDamageThreshold
+  - uid: 33472
+    components:
+    - type: Transform
+      parent: 2
+      rot: 1.5707963267948966 rad
+      pos: -51.5,46.5
+    - type: SonarDamageThreshold
+  - uid: 33473
+    components:
+    - type: Transform
+      parent: 2
+      rot: 1.5707963267948966 rad
+      pos: -52.5,46.5
+    - type: SonarDamageThreshold
 - proto: Cautery
   entities:
   - uid: 12230
@@ -97893,6 +97931,15 @@ entities:
       rot: 1.5707963267948966 rad
       pos: 8.5,-15.5
     - type: SonarDamageThreshold
+- proto: ComputerStationGoals
+  entities:
+  - uid: 33474
+    components:
+    - type: Transform
+      parent: 2
+      rot: 3.141592653589793 rad
+      pos: -56.5,24.5
+    - type: SonarDamageThreshold
 - proto: ComputerStationRecords
   entities:
   - uid: 13202
@@ -99370,11 +99417,11 @@ entities:
     - type: SonarDamageThreshold
 - proto: CrateNPCHamlet
   entities:
-  - uid: 13404
+  - uid: 27645
     components:
     - type: Transform
       parent: 2
-      pos: -56.5,24.5
+      pos: -54.5,27.5
     - type: SonarDamageThreshold
 - proto: CrateRadioHostVinyls
   entities:
@@ -102703,6 +102750,13 @@ entities:
     - type: Transform
       parent: 2
       pos: 51.5,62.5
+    - type: SonarDamageThreshold
+  - uid: 15376
+    components:
+    - type: Transform
+      parent: 2
+      rot: -1.5707963267948966 rad
+      pos: 8.5,-32.5
     - type: SonarDamageThreshold
 - proto: DisposalJunction
   entities:
@@ -113112,33 +113166,12 @@ entities:
       rot: -1.5707963267948966 rad
       pos: 44.5,-11.5
     - type: SonarDamageThreshold
-  - uid: 15375
-    components:
-    - type: Transform
-      parent: 2
-      rot: -1.5707963267948966 rad
-      pos: 9.5,-32.5
-    - type: SonarDamageThreshold
-  - uid: 15376
-    components:
-    - type: Transform
-      parent: 2
-      rot: -1.5707963267948966 rad
-      pos: 9.5,-31.5
-    - type: SonarDamageThreshold
   - uid: 15377
     components:
     - type: Transform
       parent: 2
       rot: 1.5707963267948966 rad
       pos: 7.5,-32.5
-    - type: SonarDamageThreshold
-  - uid: 15378
-    components:
-    - type: Transform
-      parent: 2
-      rot: 1.5707963267948966 rad
-      pos: 7.5,-31.5
     - type: SonarDamageThreshold
   - uid: 15379
     components:
@@ -114014,20 +114047,6 @@ entities:
       parent: 2
       rot: 1.5707963267948966 rad
       pos: 29.5,54.5
-    - type: SonarDamageThreshold
-  - uid: 15516
-    components:
-    - type: Transform
-      parent: 2
-      rot: 3.141592653589793 rad
-      pos: 8.5,-32.5
-    - type: SonarDamageThreshold
-  - uid: 15517
-    components:
-    - type: Transform
-      parent: 2
-      rot: 3.141592653589793 rad
-      pos: 8.5,-31.5
     - type: SonarDamageThreshold
   - uid: 15518
     components:
@@ -116585,15 +116604,6 @@ entities:
     - type: Fixtures
       fixtures: {}
     - type: SonarDamageThreshold
-  - uid: 15874
-    components:
-    - type: Transform
-      parent: 2
-      rot: 3.141592653589793 rad
-      pos: 54.5,-45.5
-    - type: Fixtures
-      fixtures: {}
-    - type: SonarDamageThreshold
   - uid: 15875
     components:
     - type: Transform
@@ -116615,14 +116625,6 @@ entities:
     - type: Transform
       parent: 2
       pos: -52.5,35.5
-    - type: Fixtures
-      fixtures: {}
-    - type: SonarDamageThreshold
-  - uid: 15880
-    components:
-    - type: Transform
-      parent: 2
-      pos: 12.5,66.5
     - type: Fixtures
       fixtures: {}
     - type: SonarDamageThreshold
@@ -116920,12 +116922,30 @@ entities:
     - type: Fixtures
       fixtures: {}
     - type: SonarDamageThreshold
+  - uid: 32885
+    components:
+    - type: Transform
+      parent: 2
+      rot: 1.5707963267948966 rad
+      pos: 54.5,-45.5
+    - type: Fixtures
+      fixtures: {}
+    - type: SonarDamageThreshold
   - uid: 33324
     components:
     - type: Transform
       parent: 2
       rot: 3.141592653589793 rad
       pos: -35.5,0.5
+    - type: Fixtures
+      fixtures: {}
+    - type: SonarDamageThreshold
+  - uid: 33475
+    components:
+    - type: Transform
+      parent: 2
+      rot: 3.141592653589793 rad
+      pos: 12.5,66.5
     - type: Fixtures
       fixtures: {}
     - type: SonarDamageThreshold
@@ -123520,6 +123540,13 @@ entities:
     - type: Transform
       parent: 2
       pos: -29.443712,-54.018364
+- proto: FoodPoppy
+  entities:
+  - uid: 13404
+    components:
+    - type: Transform
+      parent: 2
+      pos: -56.24305,24.472755
 - proto: FoodPotato
   entities:
   - uid: 16621
@@ -173086,6 +173113,14 @@ entities:
     - type: Transform
       parent: 2
       pos: -22.398224,-34.61616
+- proto: HandheldStationMap
+  entities:
+  - uid: 15378
+    components:
+    - type: Transform
+      parent: 2
+      pos: -8.495486,47.55113
+    - type: SonarDamageThreshold
 - proto: HandheldStationMapUnpowered
   entities:
   - uid: 22688
@@ -187568,6 +187603,13 @@ entities:
       pos: -25.5,-29.5
 - proto: Rack
   entities:
+  - uid: 15375
+    components:
+    - type: Transform
+      parent: 2
+      rot: -1.5707963267948966 rad
+      pos: -8.5,47.5
+    - type: SonarDamageThreshold
   - uid: 24651
     components:
     - type: Transform
@@ -208264,6 +208306,15 @@ entities:
     - type: SonarDamageThreshold
 - proto: StationMap
   entities:
+  - uid: 15880
+    components:
+    - type: Transform
+      parent: 2
+      rot: -1.5707963267948966 rad
+      pos: -13.5,-8.5
+    - type: Fixtures
+      fixtures: {}
+    - type: SonarDamageThreshold
   - uid: 15905
     components:
     - type: Transform
@@ -208305,14 +208356,6 @@ entities:
     - type: Transform
       parent: 2
       pos: 29.5,-24.5
-    - type: Fixtures
-      fixtures: {}
-    - type: SonarDamageThreshold
-  - uid: 27645
-    components:
-    - type: Transform
-      parent: 2
-      pos: -13.5,-8.5
     - type: Fixtures
       fixtures: {}
     - type: SonarDamageThreshold
@@ -244653,6 +244696,22 @@ entities:
       rot: 3.141592653589793 rad
       pos: 0.5,-44.5
     - type: SonarDamageThreshold
+- proto: WindoorSecureMiningLocked
+  entities:
+  - uid: 15517
+    components:
+    - type: Transform
+      parent: 2
+      rot: -1.5707963267948966 rad
+      pos: 59.5,-30.5
+    - type: SonarDamageThreshold
+  - uid: 15874
+    components:
+    - type: Transform
+      parent: 2
+      rot: 3.141592653589793 rad
+      pos: 56.5,-26.5
+    - type: SonarDamageThreshold
 - proto: WindoorSecureRoboticsLocked
   entities:
   - uid: 32884
@@ -244661,24 +244720,6 @@ entities:
       parent: 2
       rot: -1.5707963267948966 rad
       pos: -18.5,-28.5
-    - type: SonarDamageThreshold
-- proto: WindoorSecureSalvageLocked
-  entities:
-  - uid: 32885
-    components:
-    - type: Transform
-      parent: 2
-      rot: -1.5707963267948966 rad
-      pos: 59.5,-30.5
-    - type: SonarDamageThreshold
-- proto: WindoorSecureSalvageMiningLocked
-  entities:
-  - uid: 32886
-    components:
-    - type: Transform
-      parent: 2
-      rot: 3.141592653589793 rad
-      pos: 56.5,-26.5
     - type: SonarDamageThreshold
 - proto: WindoorSecureScienceLocked
   entities:

@@ -517,4 +517,32 @@ Entries:
   id: 74
   time: '2026-11-27T21:17:37.000000+00:00'
   url: https://github.com/Lost-Paradise-Project/Lost-Light/pull/129
+- author: SanitarDurkovic
+  changes:
+  - message: Добавлены переводы недопереведённым декалям.
+    type: Add
+  id: 75
+  time: '2026-12-02T23:22:30.000000+00:00'
+  url: https://github.com/Lost-Paradise-Project/Lost-Light/pull/141
+- author: SanitarDurkovic
+  changes:
+  - message: Исправлены переводы.
+    type: Fix
+  id: 76
+  time: '2026-12-02T23:22:30.000000+00:00'
+  url: https://github.com/Lost-Paradise-Project/Lost-Light/pull/141
+- author: SanitarDurkovic
+  changes:
+  - message: Добавлена консоль выбора станционных целей на станции.
+    type: Add
+  id: 77
+  time: '2026-12-02T23:22:33.000000+00:00'
+  url: https://github.com/Lost-Paradise-Project/Lost-Light/pull/140
+- author: SanitarDurkovic
+  changes:
+  - message: Изменены карты.
+    type: Tweak
+  id: 78
+  time: '2026-12-02T23:22:33.000000+00:00'
+  url: https://github.com/Lost-Paradise-Project/Lost-Light/pull/140
 Order: -3
