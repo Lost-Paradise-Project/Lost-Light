@@ -4,8 +4,8 @@ meta:
   engineVersion: 295.0.3
   forkId: ""
   forkVersion: ""
-  time: 11/26/2026 17:22:52
-  entityCount: 17476
+  time: 12/01/2026 17:48:21
+  entityCount: 17478
 maps:
 - 1
 grids:
@@ -53024,18 +53024,19 @@ entities:
       rot: 1.5707963267948966 rad
       pos: 10.5,-33.5
     - type: SonarDamageThreshold
-  - uid: 6894
-    components:
-    - type: Transform
-      parent: 2
-      pos: 28.5,48.5
-    - type: SonarDamageThreshold
   - uid: 6895
     components:
     - type: Transform
       parent: 2
       rot: 1.5707963267948966 rad
       pos: 29.5,-26.5
+    - type: SonarDamageThreshold
+  - uid: 11616
+    components:
+    - type: Transform
+      parent: 2
+      rot: -1.5707963267948966 rad
+      pos: 21.5,45.5
     - type: SonarDamageThreshold
 - proto: ComputerAnalysisConsole
   entities:
@@ -53574,6 +53575,14 @@ entities:
     - type: Transform
       parent: 2
       pos: 21.5,-23.5
+    - type: SonarDamageThreshold
+- proto: ComputerStationGoals
+  entities:
+  - uid: 11617
+    components:
+    - type: Transform
+      parent: 2
+      pos: 28.5,48.5
     - type: SonarDamageThreshold
 - proto: ComputerStationRecords
   entities:
@@ -62967,6 +62976,11 @@ entities:
     - type: Conveyed
 - proto: FoodPoppy
   entities:
+  - uid: 6894
+    components:
+    - type: Transform
+      parent: 2
+      pos: 28.438591,48.818546
   - uid: 8164
     components:
     - type: Transform
@@ -90408,19 +90422,19 @@ entities:
     - type: SonarDamageThreshold
 - proto: HolopadCommandBridge
   entities:
-  - uid: 11616
+  - uid: 17477
     components:
     - type: Transform
       parent: 2
-      pos: 27.5,45.5
+      pos: 28.5,45.5
     - type: SonarDamageThreshold
 - proto: HolopadCommandBridgeLongRange
   entities:
-  - uid: 11617
+  - uid: 17478
     components:
     - type: Transform
       parent: 2
-      pos: 21.5,45.5
+      pos: 26.5,45.5
     - type: SonarDamageThreshold
 - proto: HolopadCommandCaptain
   entities:
