@@ -56,6 +56,7 @@ public sealed partial class StationAiSystem
             && chassisShunt.Return == shuntReturn)
             return;
 
+        // LP edit start
         var removedMindEntity = entity.Owner;
         if (TryComp<StationAIShuntComponent>(entity.Owner, out var borgShunt)
             && borgShunt.Return is { } returnTarget)
@@ -77,6 +78,7 @@ public sealed partial class StationAiSystem
                 removedMindEntity = returnTarget;
             }
         }
+        // LP edit end
 
         var wasInAiHolder = TryGetStationAiHolder(removedMindEntity, out var holder);
         var wasInAiCore = wasInAiHolder && HasComp<StationAiCoreComponent>(holder);
@@ -114,16 +116,23 @@ public sealed partial class StationAiSystem
             AnnounceStationAiStatus(removedMindEntity, holder, "station-ai-deathrattle-connection-lost");
     }
 
+    // LP edit start
     private void ClearStationAiShunt(EntityUid entity, StationAIShuntComponent shunt)
     {
         if (shunt.ReturnAction is { } actionUid
             && TryComp<ActionComponent>(actionUid, out var action))
             _shuntActions.RemoveAction(new Entity<ActionComponent?>(actionUid, action));
 
+        if (shunt.OpenChassisAction is { } openChassisUid
+            && TryComp<ActionComponent>(openChassisUid, out var openChassisAction))
+            _shuntActions.RemoveAction(new Entity<ActionComponent?>(openChassisUid, openChassisAction));
+
         shunt.Return = null;
         shunt.ReturnAction = null;
+        shunt.OpenChassisAction = null;
         Dirty(entity, shunt);
     }
+    // LP edit end
 
     [SubscribeLocalEvent]
     private void OnMindUserIdChanged(Entity<MindContainerComponent> entity, ref MindUserIdChangedEvent args)

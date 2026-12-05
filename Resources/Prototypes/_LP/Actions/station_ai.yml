@@ -1,0 +1,29 @@
+- type: entity
+  parent: BaseAction
+  id: LPActionAIBorgControl
+  name: Borg control
+  description: View and manage station cyborgs.
+  components:
+  - type: Action
+    priority: 2
+    itemIconStyle: BigAction
+    icon:
+      sprite: Interface/Actions/actions_ai.rsi
+      state: manifest
+  - type: InstantAction
+    event: !type:StationAiOpenBorgControlActionEvent
+
+- type: entity
+  parent: BaseAction
+  id: LPActionAIOpenChassis
+  name: Open chassis menu
+  description: Open the interface of the cyborg chassis you are inhabiting.
+  components:
+  - type: Action
+    temporary: true
+    itemIconStyle: NoItem
+    icon:
+      sprite: Interface/Actions/actions_borg.rsi
+      state: select-type
+  - type: InstantAction
+    event: !type:StationAIOpenChassisActionEvent
