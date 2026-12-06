@@ -4,10 +4,6 @@ alert-level-omega = Омега
 alert-level-omega-announcement = Колебания в Нулевом шраме показывают, что эта станция вышла из фазы со своей обычной реальностью. Надеюсь, то, что вы сделали, того стоит.
 alert-level-omega-instructions = Переосмыслите свои решения.
 
-alert-level-theta = Тета
-alert-level-theta-announcement = Вчера ты жил, сегодня помни о смерти.
-alert-level-theta-instructions = Помните о смертности.
-
 alert-level-psi = Пси
 alert-level-psi-announcement = Избегайте любых киборгов, не соответствующих спецификациям НаноТрейзен. Не ходите в одиночку. Не уходите молча. Обращайтесь к главам за дальнейшими указаниями.
 alert-level-psi-instructions = Избегайте враждебных киборгов.

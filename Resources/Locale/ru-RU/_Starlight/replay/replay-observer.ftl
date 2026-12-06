@@ -26,5 +26,6 @@ replay-observer-jump-tooltip = Перейти ко времени раунда, 
 replay-observer-jump-invalid = Недопустимое время раунда: { $time }. Используйте формат ч:мм:сс, м:сс или секунды.
 replay-observer-jump-not-replay = Повтор сейчас не воспроизводится.
 replay-observer-jump-done = Выполнен переход ко времени раунда { $time }.
+replay-observer-jump-failed = Не удалось перейти ко времени раунда { $time }. Подробности - в логе клиента.
 cmd-replay_goto-desc = Переходит в повторе ко времени раунда, отсчитываемому от начала раунда.
 cmd-replay_goto-help = Использование: { $command } <ч:мм:сс | м:сс | секунды>

@@ -31,9 +31,9 @@
             "name": "koni_wings",
             "directions": 4
         },
-		{
-			"name": "koni_hair",
-			"directions": 4
-		}
+        {
+            "name": "koni_hair",
+            "directions": 4
+        }
     ]
 }

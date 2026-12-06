@@ -1,4 +1,4 @@
-﻿namespace Content.Shared._Moffstation.Extensions;
+namespace Content.Shared._Moffstation.Extensions;
 
 public static class AppearanceSystemExt // Starlight edit - reviewdog
 {

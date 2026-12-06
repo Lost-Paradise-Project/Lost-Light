@@ -71,4 +71,3 @@ public sealed partial class FlammableSystem : EntitySystem
         _audio.PlayPvs(_patSound, patter);
     }
 }
-

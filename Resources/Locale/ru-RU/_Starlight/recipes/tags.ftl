@@ -19,4 +19,6 @@ construction-graph-tag-remote-signaller-adv = продвинутый диста�
 
 drone-construction-guide-string = Вставьте левую и правую руки киборга в корпус дрона.
 
+construction-recipe-inline-heat-exchanger = встроенный радиатор
+construction-recipe-inline-heat-exchanger-bend = изгиб встроенного радиатора
 construction-graph-tag-mining-hardsuit = шахтёрский скафандр

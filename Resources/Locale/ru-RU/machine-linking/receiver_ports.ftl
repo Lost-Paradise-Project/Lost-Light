@@ -92,3 +92,9 @@ signal-port-description-logic-enable = Загружает входной сиг�
 
 signal-port-name-logic-random-input = Входящий сигнал
 signal-port-description-logic-random-input = Принимает любой сигнал для активации случайного выхода.
+
+signal-port-name-target-receiver = Приёмник цели
+signal-port-description-target-receiver = Получает данные о цели от искателя целей.
+
+signal-port-name-target-source = Искатель целей
+signal-port-description-target-source = Отправляет данные о цели приёмнику цели.

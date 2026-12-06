@@ -1,4 +1,4 @@
-﻿// ReSharper disable CheckNamespace
+// ReSharper disable CheckNamespace
 using Robust.Shared.GameObjects;
 using Robust.Shared.Map;
 

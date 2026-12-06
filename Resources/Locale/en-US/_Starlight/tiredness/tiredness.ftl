@@ -1,1 +1,1 @@
-﻿tiredness-feel-rested = You feel rested.
+tiredness-feel-rested = You feel rested.
