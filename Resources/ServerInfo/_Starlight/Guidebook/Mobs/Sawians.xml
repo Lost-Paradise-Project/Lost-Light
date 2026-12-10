@@ -1,35 +1,22 @@
 <Document>
-    # Савианы
+    # Sawians
 
     <Box>
 	    <GuideEntityEmbed Entity="GuideExpie" Caption=""/>
     </Box>
 
-    Савианы - группа искусственно созданных рас на основе различных земных геномов, часто укомплектовывающих станции НаноТрейзен.
-    Савианы биологически бесполы, хотя некоторые всё же имеют внешне мужские/женские черты.
-    Они не привыкли носить одежду. [color=yellow]Чем меньше на них надето, тем быстрее они двигаются[/color],
-    постепенно переходя от [color=yellow]125% базовой скорости[/color] без одежды [color=lightgreen](голова, верхняя одежда, маска, обувь, нижняя одежда, перчатки)[/color] к [color=yellow]95% скорости при заполненных слотах[/color].
+    Sawians are a group of artificially created species based off of various earth genomes.
+    While Experiments can sometimes be seen manning Nanotrasen stations, the other species are still being acclimated to this Corporate lifestyle.
 
-    #Здоровье
-    Савианы на редкость выносливы, созданы жить в условиях, смертельных для большинства рас
-    - Большинству ставят мозговые импланты, дающие подробные сведения о состоянии их тела.
-    - Выносливость позволяет им некоторое время переносить [color=red]критическое состояние[/color].
-    При [color=red]100 урона[/color] они входят в «мягкий крит», когда могут [color=yellow]ползти, говорить и пользоваться предметами. [/color]
-    Однако при этом они получают урон от [color=red]удушья[/color],
-    в итоге теряя сознание при [color=red]150 урона[/color] и окончательно умирая при [color=red]200 урона[/color].
-    - Ускоренный метаболизм позволяет им быстрее перерабатывать лекарства и яды.
-    - Они голодают и испытывают жажду [color=red]в 3 раза быстрее[/color] людей, но [color=green]получают дополнительное лечение[/color], пока [color=red]не голодают[/color],
-    фактически [color=green]пассивно лечась вдвое быстрее[/color], пока [color=red]не в крите.[/color]
-    - Пока они голодают, они постепенно получают [color=orange]0,5 едкого[/color] урона каждую секунду до смерти.
+    Sawians are biologically genderless, though some still sport masculine/feminine features visually.
 
+    #Conformity
+    - Any deviation in personality or genetic composition within a species is a rarity - differences are likely from personal trinkets, scars, or accessories.
+    - Prior to their transfer to CC, All Sawians were given a four-digit ID number and one nickname. (e.g., [color=yellow]#4466 John[/color], [color=yellow]#7201 Jimmy[/color], [color=yellow]#1793 Jane[/color])
+    CC-NT has modified its systems allowing continued use of this system, as to facilitate a simpler transition into CC-NT employment.
 
-    #Единообразие
-    - Любые отклонения в личности или генетическом составе внутри расы редки - различия, вероятно, от личных безделушек, шрамов или аксессуаров.
-    - До перевода в ЦК всем савианам давали четырёхзначный ID-номер и одно прозвище. (например, [color=yellow]#4466 Джон[/color], [color=yellow]#7201 Джимми[/color], [color=yellow]#1793 Джейн[/color])
-    ЦК-NT изменил свои системы, позволяя продолжать использовать эту систему, чтобы облегчить переход на работу в ЦК-NT.
-
-    [color=gray]NT ожидает, что савианы будут очищать выданные им ID-номера. Крайне низкие номера или номера с двусмысленностью (такие как #6969, #6767, #0420, #8008) подлежат замене и [/color][color=red]никогда не используются на станции.[/color]
-
-
+    [color=gray]NT expects Sawians to sanitize their provided ID numbers. extremely low numbers or innuendos (such as #6969, #6767, #0420, #8008) are to be replaced and [/color][color=red]Never used on station.[/color]
 
 </Document>
+
+
