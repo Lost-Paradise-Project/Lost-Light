@@ -162,6 +162,11 @@ stack-artifact-fragment = { $amount ->
     [few] фрагмента
     *[other] фрагментов
 } артефакта
+stack-xenoborg-crystal = { $amount ->
+    [1] кристалл
+    [few] кристалла
+    *[other] кристаллов
+} ксеноборга
 
 # best materials
 stack-ground-tobacco = { $amount ->

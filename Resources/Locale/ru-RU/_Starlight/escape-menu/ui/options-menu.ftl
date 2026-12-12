@@ -9,6 +9,8 @@ server-info-connect-steam-button = Привязать Steam
 
 ## Graphics
 
+ui-options-perf-warning = Может сильно снизить частоту кадров.
+
 ui-options-trace = Показывать трассу пули
 ui-options-trace-tooltip = Если при стрельбе лагает, снимите этот флажок,
                            и хитскан перестанет рисовать дымный след за летящей пулей.
@@ -89,7 +91,7 @@ style-theme-cosmic = Космос
 style-theme-flesh = Плоть
 style-theme-syndicate = Синдикат
 style-theme-clockwork = Часовой механизм
-style-theme-nanotrasen = Nanotrasen
+style-theme-nanotrasen = НаноТрейзен
 ui-options-ui-sight-hash = Строка настроек прицела
 ui-options-wield-before-rack = Взводить перед передёргиванием
 ui-options-wield-before-rack-tooltip = Использование оружия в руке сначала берёт его в обе руки; передёргивание затвора происходит при следующем нажатии.
@@ -122,6 +124,11 @@ ui-options-chat-stacking = Объединять повторяющиеся со�
 ui-options-chat-stacking-tooltip = Сворачивать одинаковые недавние сообщения чата в одну строку со счётчиком повторов.
 ui-options-chat-stacking-history = Глубина объединения сообщений
 ui-options-chat-stacking-disabled = Выключено
+ui-options-general-surgery = Хирургия
+ui-options-surgery-alternative-access = Альтернативный доступ к меню хирургии
+ui-options-surgery-alternative-access-tooltip =
+    Меню хирургии больше не открывается по клику левой кнопкой подходящим предметом — вместо этого нажмите правую кнопку
+    и выберите «{ surgery-verb-perform }» в контекстном меню. Помогает не открывать меню хирургии случайно.
 
 ## Admin
 
@@ -201,6 +208,7 @@ ui-options-effects-volume = Звуковые эффекты:
 ui-options-footsteps-volume = Шаги:
 ui-options-handling-volume = Подбор и экипировка:
 ui-options-combat-volume = Оружие и бой:
+ui-options-ear-ring-volume = Звон в ушах после взрывов:
 ui-options-voice-volume = Голоса и эмоции:
 ui-options-announcement-volume = Объявления и тревоги:
 ui-options-admin-sounds-volume = Админские звуки:
@@ -252,6 +260,17 @@ ui-options-heat-haze = Тепловое марево
 ui-options-heat-haze-tooltip = Воздух дрожит над огнём и горящими предметами.
 ui-options-heat-haze-strength = Сила теплового марева
 ui-options-dust-motes-strength = Сила пылинок
+
+## Graphics presets
+ui-options-graphics-preset = Пресет графики
+ui-options-graphics-preset-desc = Задаёт сразу качество освещения, окружающее затенение, качество параллакса и частиц, видимость следов, отражённый свет и экранные эффекты. «Авто» начинает с высокого пресета и понижает его, если в игре держится низкая частота кадров. Ручное изменение любой из этих настроек переключает на «Свой».
+ui-options-graphics-preset-auto = Авто
+ui-options-graphics-preset-auto-current = Авто ({ $level })
+ui-options-graphics-preset-low = Низкий
+ui-options-graphics-preset-medium = Средний
+ui-options-graphics-preset-high = Высокий
+ui-options-graphics-preset-ultra = Ультра
+ui-options-graphics-preset-custom = Свой
 
 ## Controls sections
 ui-options-function-sl-interact-with-other-hand = Взаимодействовать другой рукой

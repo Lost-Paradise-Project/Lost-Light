@@ -114,3 +114,5 @@ ent-ClothingOuterCoatLeatherJacketHellfire = кожаная куртка «Ад�
     .desc = САМАЯ КРУТАЯ кожаная куртка — для самых ярких личностей.
 ent-ClothingOuterCoatLeatherEldritch = жуткая кожаная куртка
     .desc = Кажется, она за вами наблюдает.
+ent-ClothingOuterCoatSuspiciousTiderTrenchcoat = { ent-ClothingOuterCoatGreytiderTrenchcoat }
+    .desc = { ent-ClothingOuterCoatGreytiderTrenchcoat.desc }

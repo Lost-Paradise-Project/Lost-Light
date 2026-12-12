@@ -1,5 +1,7 @@
 ent-SuperSynthesizerInstrument = суперсинтезатор
     .desc = Разрываем гетто с помощью Touhou MIDIs с 2020 года.
+ent-EvilSuperSynthesizerInstrument = синтезатор Синдиката
+    .desc = Чтобы включать музыку босса, когда вы достаёте энергомеч.
 ent-SuperSynthesizerInstrumentAdmeme = суперсинтезатор
     .desc = { ent-SuperSynthesizerInstrument.desc }
     .suffix = АДМЕМЕ

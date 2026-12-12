@@ -1,13 +1,16 @@
-roles-req-any-role-required-pass = Вам нужна любая из следующих ролей на { $discord }: { $roles }.
-roles-req-any-role-required-fail = Вам нужна любая из следующих ролей на { $discord }: { $roles }.
+roles-req-any-role-required-pass = Вам нужна любая из следующих ролей на { $discord }: [color=limegreen]{ $roles }[/color].
+roles-req-any-role-required-fail = Вам нужна любая из следующих ролей на { $discord }: [color=yellow]{ $roles }[/color].
 
+
+# formatted to be inline with job playtime requirements
 requirements-playtime =
     { $tracker ->
-        [overall] Вам ещё нужно { $time } общего игрового времени на сервере { $server }.
-        *[other] Вам ещё нужно { $time } игрового времени за { $tracker } на сервере { $server }.
+        [Overall] У вас [color=yellow]{ TOSTRING($current, "0") }[/color] из [color=lightblue]{ TOSTRING($required, "0") }[/color] необходимого общего игрового времени на сервере [color=yellow]{ $server }[/color].
+        *[other] У вас [color=yellow]{ TOSTRING($current, "0") }[/color] из [color=lightblue]{ TOSTRING($required, "0") }[/color] необходимого игрового времени за { $tracker } на сервере [color=yellow]{ $server }[/color].
     }
 
 roles-req-discord-starlight = 🌟 STARLIGHT 🌟
+
 roles-req-discord-wizden = Wizden
 
 roles-req-mentor-roles = ментор

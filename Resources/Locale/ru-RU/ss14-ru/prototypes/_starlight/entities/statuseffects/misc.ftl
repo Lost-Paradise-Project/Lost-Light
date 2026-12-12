@@ -10,3 +10,5 @@ ent-StatusEffectHeldBreath = задержка дыхания
     .desc = { ent-MobStatusEffectDebuff.desc }
 ent-StatusEffectAnxietySuppression = подавление тревожности
     .desc = { ent-MobStatusEffectDebuff.desc }
+ent-StatusEffectFlashed = ослеплён
+    .desc = { ent-MobStatusEffectDebuff.desc }

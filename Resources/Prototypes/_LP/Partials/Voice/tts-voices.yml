@@ -71,3 +71,18 @@
   components:
   - type: TextToSpeech
     voice: ntts_gman
+
+- type: !PartialOnly entity
+  id: Magic9Ball
+  components:
+  - type: TextToSpeech
+    voice: ntts_eldar_farseer_dow
+
+# Без фиксированного голоса: силиконовый голос из персонажа игрока, иначе случайный силиконовый
+- type: !PartialOnly entity
+  id: !type:CreateVariants
+    values:
+    - MMI
+    - PositronicBrain
+  components:
+  - type: TextToSpeech

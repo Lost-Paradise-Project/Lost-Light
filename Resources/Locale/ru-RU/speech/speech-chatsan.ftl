@@ -103,7 +103,7 @@ chatsan-word-37 = вдум
 chatsan-replacement-37 = что ты имеешь в виду
 
 chatsan-word-38 = мф
-chatsan-replacement-38 = ублюдок
+chatsan-replacement-38 = мазафака
 
 chatsan-word-39 = итд
 chatsan-word-40 = и т.д.
