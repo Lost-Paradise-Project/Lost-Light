@@ -6,7 +6,7 @@ roles-req-any-role-required-fail = Вам нужна любая из следу�
 requirements-playtime =
     { $tracker ->
         [Overall] У вас [color=yellow]{ TOSTRING($current, "0") }[/color] из [color=lightblue]{ TOSTRING($required, "0") }[/color] необходимого общего игрового времени на сервере [color=yellow]{ $server }[/color].
-       *[other] У вас [color=yellow]{ TOSTRING($current, "0") }[/color] из [color=lightblue]{ TOSTRING($required, "0") }[/color] необходимого игрового времени за { $tracker } на сервере [color=yellow]{ $server }[/color].
+        *[other] У вас [color=yellow]{ TOSTRING($current, "0") }[/color] из [color=lightblue]{ TOSTRING($required, "0") }[/color] необходимого игрового времени за { $tracker } на сервере [color=yellow]{ $server }[/color].
     }
 
 roles-req-discord-starlight = 🌟 STARLIGHT 🌟

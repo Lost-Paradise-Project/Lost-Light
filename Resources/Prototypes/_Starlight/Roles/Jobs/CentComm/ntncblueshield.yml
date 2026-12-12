@@ -142,4 +142,3 @@
   special:
     - !type:AddImplantSpecial
       implants: [ MindShieldImplant, DeathRattleImplantNanoTrasen, RadioImplantNanoTrasen ]
-

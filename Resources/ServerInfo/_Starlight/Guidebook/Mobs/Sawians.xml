@@ -1,21 +1,21 @@
 <Document>
-    # Sawians
+    # Савианы
 
     <Box>
 	    <GuideEntityEmbed Entity="GuideExpie" Caption=""/>
     </Box>
 
-    Sawians are a group of artificially created species based off of various earth genomes.
-    While Experiments can sometimes be seen manning Nanotrasen stations, the other species are still being acclimated to this Corporate lifestyle.
+    Савианы - группа искусственно выведенных видов, созданных на основе различных земных геномов.
+    Эксперименты уже иногда встречаются в экипажах станций НаноТрейзен, а остальные виды пока только привыкают к корпоративной жизни.
 
-    Sawians are biologically genderless, though some still sport masculine/feminine features visually.
+    Биологически савианы бесполы, хотя у некоторых внешне сохраняются мужские или женские черты.
 
-    #Conformity
-    - Any deviation in personality or genetic composition within a species is a rarity - differences are likely from personal trinkets, scars, or accessories.
-    - Prior to their transfer to CC, All Sawians were given a four-digit ID number and one nickname. (e.g., [color=yellow]#4466 John[/color], [color=yellow]#7201 Jimmy[/color], [color=yellow]#1793 Jane[/color])
-    CC-NT has modified its systems allowing continued use of this system, as to facilitate a simpler transition into CC-NT employment.
+    #Единообразие
+    - Отличия в характере или генетике внутри одного вида - редкость. Обычно савианов различают по личным безделушкам, шрамам или аксессуарам.
+    - Перед переводом на ЦК каждый савиан получил четырёхзначный идентификационный номер и одно прозвище (например, [color=yellow]#4466 Джон[/color], [color=yellow]#7201 Джимми[/color], [color=yellow]#1793 Джейн[/color]).
+    ЦК-НТ доработало свои системы, чтобы эта схема продолжала работать и савианам было проще перейти на службу ЦК-НТ.
 
-    [color=gray]NT expects Sawians to sanitize their provided ID numbers. extremely low numbers or innuendos (such as #6969, #6767, #0420, #8008) are to be replaced and [/color][color=red]Never used on station.[/color]
+    [color=gray]НТ ожидает, что савианы будут следить за приличием своих номеров. Слишком маленькие номера и номера с намёками (например, #6969, #6767, #0420, #8008) нужно заменить и [/color][color=red]никогда не использовать на станции.[/color]
 
 </Document>
 

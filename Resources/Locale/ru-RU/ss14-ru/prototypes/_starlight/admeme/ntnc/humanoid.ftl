@@ -1,0 +1,12 @@
+ent-RandomHumanoidSpawnerNTNCMarineMedic = медик-морпех ФНТ
+    .desc = { ent-RandomHumanoidSpawnerERTSecurity.desc }
+    .suffix = ФНТ, Морпех, Медик
+ent-RandomHumanoidSpawnerNTNCMarineFTL = командир огневой группы морпехов ФНТ
+    .desc = { ent-RandomHumanoidSpawnerERTSecurity.desc }
+    .suffix = ФНТ, Морпех, Командир огневой группы
+ent-RandomHumanoidSpawnerNTNCMarineSL = командир отделения морпехов ФНТ
+    .desc = { ent-RandomHumanoidSpawnerERTSecurity.desc }
+    .suffix = ФНТ, Морпех, Командир отделения
+ent-RandomHumanoidSpawnerNTNCMarineOfficer = офицер морпехов ФНТ
+    .desc = { ent-RandomHumanoidSpawnerERTSecurity.desc }
+    .suffix = ФНТ, Морпех, Офицер

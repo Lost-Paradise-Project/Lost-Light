@@ -1,0 +1,12 @@
+ent-LighthouseCircuitBoard = плата законов (Маяк)
+    .desc = { ent-BaseSiliconLawboard.desc }
+    .suffix = { ent-BaseSiliconLawboard.suffix }
+ent-PuppetmasterCircuitBoard = плата законов (Кукловод)
+    .desc = { ent-BaseSiliconLawboard.desc }
+    .suffix = { ent-BaseSiliconLawboard.suffix }
+ent-AuthorCircuitBoard = плата законов (Автор)
+    .desc = { ent-BaseSiliconLawboard.desc }
+    .suffix = { ent-BaseSiliconLawboard.suffix }
+ent-GaslitCircuitBoard = плата законов (Газлайтинг)
+    .desc = { ent-BaseSiliconLawboard.desc }
+    .suffix = { ent-BaseSiliconLawboard.suffix }

@@ -1,4 +1,4 @@
-ent-ClothingBeltNTNCRig = разгрузка NTNC
+ent-ClothingBeltNTNCRig = разгрузка ФНТ
     .desc = Военная разгрузка, которую носят морпехи флота НаноТрейзен.
-ent-ClothingBeltNTNC = пояс NTNC
+ent-ClothingBeltNTNC = пояс ФНТ
     .desc = Военный пояс, который носят морпехи флота НаноТрейзен.

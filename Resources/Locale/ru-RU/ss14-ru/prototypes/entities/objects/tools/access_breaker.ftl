@@ -4,3 +4,6 @@ ent-AccessBreakerUnlimited = разрушитель аутентификации
 ent-AccessBreaker = { ent-AccessBreakerUnlimited }
     .desc = { ent-AccessBreakerUnlimited.desc }
     .suffix = Ограниченный
+ent-XenoborgAccessBreaker = разрушитель аутентификации ксеноборгов
+    .desc = Устройство для стирания доступа, созданное ксеноборгами для взлома цифровых замков.
+    .suffix = Ограниченный

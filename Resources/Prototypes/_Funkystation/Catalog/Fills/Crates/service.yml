@@ -23,7 +23,10 @@
   name: box of laundry bags
   description: A cardboard box containing a handful of laundry bags.
   components:
-  - type: StorageFill
-    contents:
-    - id: LaundryBag
-      amount: 7
+  # LP edit start - StorageFill в Starlight отключён
+  - type: EntityTableContainerFill
+    containers:
+      storagebase:
+        id: LaundryBag
+        amount: 7
+  # LP edit end

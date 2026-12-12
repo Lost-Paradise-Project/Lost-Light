@@ -218,3 +218,6 @@ uplink-photo-camera-desc = Запечатлейте драгоценный мо�
 
 uplink-suspicious-trenchcoat-name = Подозрительный серый тренч
 uplink-suspicious-trenchcoat-desc = Бронированный тренч, украденный у детектива, перекрашенный в серый и без нашивок СБ.
+
+uplink-evil-synthesizer-name = Синтезатор Синдиката
+uplink-evil-synthesizer-desc = Идеальный инструмент, чтобы озвучивать ваши коварные планы.
