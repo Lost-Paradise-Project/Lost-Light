@@ -460,7 +460,7 @@ namespace Content.IntegrationTests.Tests
                 // Spawn ATS.
                 // This is done inside gamemap test so that ATS spawns can be recognized.
                 {
-                    var tradePath = new ResPath("/Maps/_Starlight/trading_outpost.yml");
+                    var tradePath = new ResPath("/Maps/_LP/trading_outpost.yml"); // LP edit
                     Assert.That(mapLoader.TryLoadGrid(mapId, tradePath, out var trade),
                         $"Failed to load {tradePath}");
                 }
