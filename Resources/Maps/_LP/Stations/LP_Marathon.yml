@@ -4,7 +4,7 @@ meta:
   engineVersion: 295.0.3
   forkId: ""
   forkVersion: ""
-  time: 12/01/2026 16:33:32
+  time: 12/13/2026 17:28:24
   entityCount: 25090
 maps:
 - 5350
@@ -5525,11 +5525,11 @@ entities:
         - temperature: 293.15
           volume: 2500
           moles:
-            Oxygen: 6666.982
+            Nitrogen: 6666.982
         - temperature: 293.15
           volume: 2500
           moles:
-            Nitrogen: 6666.982
+            Oxygen: 6666.982
         tiles:
           -4,0:
             0: 65520
@@ -6854,13 +6854,13 @@ entities:
             2: 34952
           6,-6:
             2: 61440
-            6: 224
+            5: 224
           6,-8:
             4: 224
             3: 57344
           6,-7:
             3: 224
-            5: 57344
+            6: 57344
           6,-9:
             3: 57568
           7,-8:
@@ -67660,7 +67660,7 @@ entities:
       rot: -1.5707963267948966 rad
       pos: -39.5,-4.5
     - type: SonarDamageThreshold
-- proto: ComputerCommsCargo
+- proto: ComputerCommsCargoFilled
   entities:
   - uid: 5811
     components:
@@ -67668,7 +67668,7 @@ entities:
       parent: 30
       pos: 24.5,2.5
     - type: SonarDamageThreshold
-- proto: ComputerCommsEngineering
+- proto: ComputerCommsEngineeringFilled
   entities:
   - uid: 23832
     components:
@@ -67693,7 +67693,7 @@ entities:
       rot: 1.5707963267948966 rad
       pos: -10.5,45.5
     - type: SonarDamageThreshold
-- proto: ComputerCommsMedical
+- proto: ComputerCommsMedicalFilled
   entities:
   - uid: 5894
     components:
@@ -67701,7 +67701,7 @@ entities:
       parent: 30
       pos: -34.5,-15.5
     - type: SonarDamageThreshold
-- proto: ComputerCommsScience
+- proto: ComputerCommsScienceFilled
   entities:
   - uid: 12242
     components:
@@ -67709,7 +67709,7 @@ entities:
       parent: 30
       pos: 26.5,16.5
     - type: SonarDamageThreshold
-- proto: ComputerCommsSecurity
+- proto: ComputerCommsSecurityFilled
   entities:
   - uid: 23288
     components:
@@ -67717,7 +67717,7 @@ entities:
       parent: 30
       pos: -22.5,53.5
     - type: SonarDamageThreshold
-- proto: ComputerCommsService
+- proto: ComputerCommsServiceFilled
   entities:
   - uid: 23291
     components:
@@ -140730,11 +140730,6 @@ entities:
     - type: Transform
       parent: 30
       pos: -74.5,-52.5
-  - uid: 22104
-    components:
-    - type: Transform
-      parent: 30
-      pos: -19.5,33.5
   - uid: 22195
     components:
     - type: Transform
@@ -173456,6 +173451,13 @@ entities:
     - type: Transform
       parent: 30
       pos: -19.5,33.5
+    - type: SonarDamageThreshold
+  - uid: 22104
+    components:
+    - type: Transform
+      parent: 30
+      rot: 3.141592653589793 rad
+      pos: -23.5,47.5
     - type: SonarDamageThreshold
 - proto: WallSolid
   entities:
