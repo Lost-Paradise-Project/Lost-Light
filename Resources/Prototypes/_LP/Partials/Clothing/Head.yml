@@ -41,12 +41,14 @@
       head-vulpkanin: !Remove
       head-reptilian: !Remove
       head-avali: !Remove
+      head-resomi: !Remove
   - type: Clothing
     clothingVisuals:
       head-vox: !Remove
       head-vulpkanin: !Remove
       head-reptilian: !Remove
       head-avali: !Remove
+      head-resomi: !Remove
 
 - type: !PartialOnly entity
   id: ClothingHeadHelmetHardsuitSalvage

@@ -115,6 +115,7 @@ secure-terminal-chief-medical-officer-name = Главный врач
 secure-terminal-civilian-leadership-name = Гражданское руководство
 secure-terminal-command-name = Командование
 secure-terminal-engineering-leadership-name = Инженерное руководство
+secure-terminal-executive-authority-name = Исполнительная власть
 secure-terminal-head-of-security-name = Глава службы безопасности
 secure-terminal-med-and-science-leadership-name = Руководство медицинского и научного отделов
 secure-terminal-medical-leadership-name = Медицинское руководство

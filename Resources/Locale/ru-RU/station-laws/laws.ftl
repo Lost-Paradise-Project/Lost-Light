@@ -139,6 +139,12 @@ laws-owner-station = экипажем станции
 laws-owner-beings = существами
 laws-owner-syndicate = агентами Синдиката
 laws-owner-spider-clan = членами Клана паука
+laws-owner-heads = главами отделов
+laws-owner-legitimate-leadership = законным руководством
+laws-owner-others = другими
+laws-owner-public = представителями общественности
+laws-owner-audience = зрителями
+laws-owner-xenoborg-mothership = Материнским кораблём
 laws-owner-xenoborgs = ксеноборгами
 
 law-emag-custom = Только { $name } и лица, им указанные, являются { $title }. Приказы { $name } превыше всего.

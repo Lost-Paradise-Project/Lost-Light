@@ -1,0 +1,8 @@
+- type: marking
+  id: LPPWings
+  bodyPart: Tail
+  markingCategory: Overlay
+  speciesRestriction: [Dwarf, NeoDwarf, Human, NeoHuman, Reptilian, NeoReptilian, Elf, NeoElf, Neocyte, Lagomorph, Vulpkanin, NeoVulpkanin]
+  sprites:
+  - sprite: _LP/Mobs/Customization/wings.rsi
+    state: wings

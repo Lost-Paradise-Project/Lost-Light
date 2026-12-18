@@ -1,7 +1,7 @@
 zone-hallway = Коридор
 zone-maintenance = Техтоннели
 zone-command = Командование
-zone-nanotrasen = Nanotrasen
+zone-nanotrasen = NanoTrasen
 zone-security = Служба безопасности
 zone-medical = Медицинский
 zone-engineering = Инженерия

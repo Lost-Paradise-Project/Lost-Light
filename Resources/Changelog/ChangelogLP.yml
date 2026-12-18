@@ -545,4 +545,32 @@ Entries:
   id: 78
   time: '2026-12-02T23:22:33.000000+00:00'
   url: https://github.com/Lost-Paradise-Project/Lost-Light/pull/140
+- author: MegaDaimond
+  changes:
+  - message: Добавлен новый кастом- крылья.
+    type: Add
+  id: 79
+  time: '2026-12-07T18:29:13.000000+00:00'
+  url: https://github.com/Lost-Paradise-Project/Lost-Light/pull/143
+- author: MegaDaimond
+  changes:
+  - message: Изменён спрайт причёски "Современная".
+    type: Tweak
+  id: 80
+  time: '2026-12-07T18:29:13.000000+00:00'
+  url: https://github.com/Lost-Paradise-Project/Lost-Light/pull/143
+- author: MegaDaimond
+  changes:
+  - message: Исправлено наложение нижнего белья на спрайт лагоморфов.
+    type: Fix
+  id: 81
+  time: '2026-12-07T18:29:13.000000+00:00'
+  url: https://github.com/Lost-Paradise-Project/Lost-Light/pull/143
+- author: MegaDaimond
+  changes:
+  - message: Исправлен спрайт шлема скафандра от опасной среды шахтёров.
+    type: Fix
+  id: 82
+  time: '2026-12-07T18:29:13.000000+00:00'
+  url: https://github.com/Lost-Paradise-Project/Lost-Light/pull/143
 Order: -3

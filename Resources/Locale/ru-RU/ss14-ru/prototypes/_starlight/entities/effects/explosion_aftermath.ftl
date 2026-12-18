@@ -1,0 +1,2 @@
+ent-ExplosionSmoke = дым
+    .desc = { "" }

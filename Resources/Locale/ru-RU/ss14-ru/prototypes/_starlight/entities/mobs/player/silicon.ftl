@@ -64,3 +64,5 @@ ent-TSFtationAi = ИИ-ядро АНС
 ent-PlayerBorgHAWBattery = { ent-NTNCBorgChassisHAW }
     .desc = { ent-NTNCBorgChassisHAW.desc }
     .suffix = Батарея, модуль
+ent-StationAiBrainConstructed = { ent-StationAiBrain }
+    .desc = { ent-StationAiBrain.desc }
