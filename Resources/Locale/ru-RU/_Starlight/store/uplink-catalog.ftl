@@ -215,3 +215,9 @@ uplink-boxcutter-syndi-desc = Канцелярский нож со специа�
 
 uplink-photo-camera-name = Фотокамера
 uplink-photo-camera-desc = Запечатлейте драгоценный момент, тут же испортив его встроенной вспышкой.
+
+uplink-suspicious-trenchcoat-name = Подозрительный серый тренч
+uplink-suspicious-trenchcoat-desc = Бронированный тренч, украденный у детектива, перекрашенный в серый и без нашивок СБ.
+
+uplink-evil-synthesizer-name = Синтезатор Синдиката
+uplink-evil-synthesizer-desc = Идеальный инструмент, чтобы озвучивать ваши коварные планы.

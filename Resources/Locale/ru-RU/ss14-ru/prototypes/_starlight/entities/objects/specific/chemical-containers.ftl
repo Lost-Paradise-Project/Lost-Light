@@ -91,3 +91,6 @@ ent-PitcherNapalm = { ent-Pitcher }
 ent-LeadChemistryVial = { ent-ChemistryEmptyVial }
     .desc = { ent-ChemistryEmptyVial.desc }
     .suffix = Свинец
+ent-JugCTFBomb = { ent-Jug }
+    .desc = { ent-Jug.desc }
+    .suffix = бомба из трифторида хлора

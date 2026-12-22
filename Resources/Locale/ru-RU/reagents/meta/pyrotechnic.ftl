@@ -16,5 +16,8 @@ reagent-desc-foaming-agent = Делает пену, подобную той, ч�
 reagent-name-welding-fuel = сварочное топливо
 reagent-desc-welding-fuel = Используется сварщиками для сварки.
 
+reagent-name-xenoborg-oil = масло ксеноборгов
+reagent-desc-xenoborg-oil = Лёгкое масло, на котором органики поскальзываются и горят.
+
 reagent-name-fluorosurfactant = фторсурфактант
 reagent-desc-fluorosurfactant = Перфторированная сульфоновая кислота, образующая пену при смешивании с водой.

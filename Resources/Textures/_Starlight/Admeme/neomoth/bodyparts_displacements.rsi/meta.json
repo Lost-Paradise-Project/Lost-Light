@@ -13,6 +13,10 @@
         {
             "name": "catmoth_shoes",
             "directions": 4
+        },
+        {
+            "name": "koni_head",
+            "directions": 4
         }
     ]
 }

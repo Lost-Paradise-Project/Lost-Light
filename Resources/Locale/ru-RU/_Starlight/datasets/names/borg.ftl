@@ -1,0 +1,21 @@
+# Starlight-only names appended to the upstream borg dataset.
+names-borg-dataset-52 = Вжух
+names-borg-dataset-53 = Вжух II
+names-borg-dataset-54 = Гигабайт
+names-borg-dataset-55 = Разрушитель
+names-borg-dataset-56 = Килобит
+names-borg-dataset-57 = Гигабит
+names-borg-dataset-58 = Мегабит
+names-borg-dataset-59 = Рисоварка
+names-borg-dataset-60 = Серво
+names-borg-dataset-61 = ФуБар
+names-borg-dataset-62 = Исполнитель приказов
+names-borg-dataset-63 = Рука помощи
+names-borg-dataset-64 = Борг-сан
+names-borg-dataset-65 = Килобайт
+names-borg-dataset-66 = Минус 32
+names-borg-dataset-67 = Эль Борго
+names-borg-dataset-68 = Трещотка
+names-borg-dataset-69 = Цельная сталь
+names-borg-dataset-70 = Клац
+names-borg-dataset-71 = Сеньор Борго
