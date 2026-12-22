@@ -1,0 +1,151 @@
+- type: listing
+  id: LPPVendorMiningHardsuitMiningJuggernaut
+  productEntity: LPPClothingOuterHardsuitMiningJuggernaut
+  cost:
+    MiningTicket: 1750
+  categories:
+    - MiningEquipment
+  conditions:
+    - !type:ListingLimitedStockCondition
+      stock: 1
+    - !type:BuyerAccessCondition
+
+- type: listing
+  id: LPPVendorMiningHardsuitUpgradedMining
+  productEntity: LPPClothingOuterHardsuitUpgradedMining
+  cost:
+    MiningTicket: 1500
+  categories:
+    - MiningEquipment
+  conditions:
+    - !type:ListingLimitedStockCondition
+      stock: 2
+    - !type:BuyerAccessCondition
+
+- type: listing
+  id: LPPVendorMiningOuterHardsuitMiksuit
+  productEntity: LPPClothingOuterHardsuitMiksuit
+  cost:
+    MiningTicket: 2000
+  categories:
+    - MiningEquipment
+  conditions:
+    - !type:ListingLimitedStockCondition
+      stock: 1
+    - !type:BuyerAccessCondition
+
+- type: listing
+  id: LPPVendorMiningOuterHardsuitHunter
+  productEntity: LPPClothingOuterHardsuitHunter
+  cost:
+    MiningTicket: 1750
+  categories:
+    - MiningEquipment
+  conditions:
+    - !type:ListingLimitedStockCondition
+      stock: 1
+    - !type:BuyerAccessCondition
+
+- type: listing
+  id: LPPVendorMiningweaponSchwarzlose
+  productEntity: LPPweaponSchwarzlose
+  cost:
+    MiningTicket: 350
+  categories:
+    - MiningEquipment
+  conditions:
+    - !type:ListingLimitedStockCondition
+      stock: 5
+    - !type:BuyerAccessCondition
+
+- type: listing
+  id: LPPVendorMiningweaponPibodi
+  productEntity: LPPweaponPibodi
+  cost:
+    MiningTicket: 750
+  categories:
+    - MiningEquipment
+  conditions:
+    - !type:BuyerAccessCondition
+
+- type: listing
+  id: LPPVendorMiningweaponShasspo
+  productEntity: LPPweaponShasspo
+  cost:
+    MiningTicket: 850
+  categories:
+    - MiningEquipment
+  conditions:
+    - !type:ListingLimitedStockCondition
+      stock: 3
+    - !type:BuyerAccessCondition
+
+- type: listing
+  id: LPPVendorMininweaponManlicher
+  productEntity: LPPweaponManlicher
+  cost:
+    MiningTicket: 850
+  categories:
+    - MiningEquipment
+  conditions:
+    - !type:ListingLimitedStockCondition
+      stock: 3
+    - !type:BuyerAccessCondition
+
+- type: listing
+  id: LPPVendorMininweaponLebel
+  productEntity: LPPweaponLebel
+  cost:
+    SalvageTicket: 1050
+  MiningTicket:
+    - MiningEquipment
+  conditions:
+    - !type:ListingLimitedStockCondition
+      stock: 3
+    - !type:BuyerAccessCondition
+
+- type: listing
+  id: LPPVendorBootsMagHunter
+  productEntity: LPPClothingShoesBootsMagHunter
+  cost:
+    MiningTicket: 300
+  categories:
+    - MiningEquipment
+  conditions:
+    - !type:ListingLimitedStockCondition
+      stock: 3
+    - !type:BuyerAccessCondition
+
+- type: listing
+  id: LPPVendorWeaponCrusherDagger
+  productEntity: WeaponCrusherDagger
+  cost:
+    MiningTicket: 200
+  categories:
+    - MiningEquipment
+  conditions:
+    - !type:BuyerAccessCondition
+
+- type: listing
+  id: LPPVendorWeaponCrusherGlaive
+  productEntity: WeaponCrusherGlaive
+  cost:
+    MiningTicket: 600
+  categories:
+    - MiningEquipment
+  conditions:
+    - !type:ListingLimitedStockCondition
+      stock: 3
+    - !type:BuyerAccessCondition
+
+- type: listing
+  id: LPPVendorWeaponCrusher
+  productEntity: WeaponCrusher
+  cost:
+    MiningTicket: 550
+  categories:
+    - MiningEquipment
+  conditions:
+    - !type:ListingLimitedStockCondition
+      stock: 3
+    - !type:BuyerAccessCondition

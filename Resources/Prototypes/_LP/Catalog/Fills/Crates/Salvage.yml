@@ -1,0 +1,262 @@
+- type: entity
+  parent: CrateSalvageContrabandStorageSecure
+  id: LPPCrateITGMercenarySurplus
+  name: mercenary kit
+  description: Crate fulll of mercenary equipment for those who enjoy color green
+  components:
+  - type: EntityTableContainerFill
+    containers:
+      entity_storage: !type:AllSelector
+        children:
+        - id: ClothingBeltMercWebbing
+        - id: ClothingHeadBandMerc
+        - id: ClothingShoesBootsMercFilled
+        - id: ClothingHandsMercGlovesCombat
+        - id: ClothingHeadHatBeretMerc
+        - id: ClothingMaskGasMerc
+        - id: ClothingBackpackMerc
+        - id: ClothingHeadHelmetMerc
+        - id: ClothingOuterVestWebMerc
+        - id: ClothingOuterHardsuitMercenary
+        - id: ClothingEyesGlassesMercenary
+        - !type:NestedSelector
+          tableId: LPPMercenarySurplusClothingEntityTable
+
+- type: entityTable
+  id: LPPMercenarySurplusClothingEntityTable
+  table: !type:GroupSelector
+    children:
+        - id: ClothingUniformJumpsuitMercenary
+          prob: 1.0
+        - id: ClothingUniformJumpsuitMilitaryTurtleneckMercenary
+          prob: 0.66
+        - id: ClothingUniformJumpsuitMilitaryTurtleneckBlueMercenary
+          prob: 0.66
+        - id: ClothingUniformJumpsuitMilitaryTurtleneckMercenaryCaptain
+          prob: 0.66
+        - id: ClothingUniformJumpsuitMilitaryTurtleneckBlueMercenaryCaptain
+          prob: 0.66
+        - id: ClothingUniformJumpsuitMilitaryTurtleneckMercenaryMedic
+          prob: 0.66
+        - id: ClothingUniformJumpsuitMilitaryTurtleneckBlueMercenaryMedic
+          prob: 0.66
+
+- type: entity
+  parent: CrateSalvageContrabandStorageSecure
+  id: LPPCrateITGHardsuitSurplus
+  name: ITG Hardsuit Surplus Crate
+  description: A box containing hardsuits from the back of an ITG warehouse
+  components:
+  - type: EntityTableContainerFill
+    containers:
+      entity_storage: !type:AllSelector
+        children:
+        - !type:NestedSelector
+          tableId: LPPHardsuitSurplusEntityTable
+        - !type:NestedSelector
+          tableId: LPPHardsuitSurplusEntityTable
+        - !type:NestedSelector
+          tableId: LPPHardsuitSurplusEntityTable
+
+- type: entityTable
+  id: LPPHardsuitSurplusEntityTable
+  table: !type:GroupSelector
+    children:
+    - id: ClothingOuterHardsuitBrigmedic
+      weight: 0.5
+    - id: ClothingOuterHardsuitCBURN
+      weight: 0.05
+    - id: ClothingOuterHardsuitSovietMarine
+      weight: 0.05
+    - id: LPPClothingOuterHardsuitSpecopsUEG
+      weight: 0.05
+    - id: ClothingOuterHardsuitITGLossPrevention
+      weight: 0.05
+    - id: ClothingOuterHardsuitJuggernautReverseEngineered
+      weight: 0.15
+    - id: LPPClothingOuterHardsuitUEG
+      weight: 0.1
+    - id: ClothingOuterHardsuitMining
+      weight: 0.75
+    - id: ClothingOuterHardsuitSpatioLead
+      weight: 0.75
+    - id: ClothingOuterHardsuitAIS
+      weight: 0.45
+    - id: ClothingOuterHardsuitClown
+      weight: 0.5
+    - id: LPPClothingOuterHardsuitRd
+      weight: 0.45
+    - id: ClothingOuterHardsuitSyndieReverseEngineered
+      weight: 0.35
+    - id: ClothingOuterHardsuitSpaceHazard
+      weight: 0.8
+    - id: ClothingOuterHardsuitEngineeringGolden
+      weight: 0.3
+    - id: ClothingOuterHardsuitSanta
+      weight: 0.3
+    - id: ClothingOuterHardsuitPirateEVA
+      weight: 0.3
+    - id: LPPClothingOuterHardsuitScienceUEG
+      weight: 0.3
+    - id: LPPClothingOuterHardsuitCombatAlternative
+      weight: 0.65
+    - id: LPPClothingOuterHardsuitHunter
+      weight: 0.35
+    - id: LPPClothingOuterDetectiveHardsuit
+      weight: 0.35
+    - id: LPPClothingOuterHardsuitSWAT
+      weight: 0.65
+    - id: LPPClothingOuterHardsuitSecurityEng
+      weight: 0.65
+
+- type: entity
+  parent: CrateSalvageContrabandStorageSecure
+  id: LPPCrateITGVEquipmentSurplus
+  name: ITG Equipment Surplus Crate
+  description: A box containing equipment from the back of an ITG warehouse
+  components:
+  - type: EntityTableContainerFill
+    containers:
+      entity_storage: !type:AllSelector
+        children:
+        - !type:NestedSelector
+          tableId: LPPEquipmentSurplusEntityTable
+        - !type:NestedSelector
+          tableId: LPPEquipmentSurplusEntityTable
+        - !type:NestedSelector
+          tableId: LPPEquipmentSurplusEntityTable
+        - !type:NestedSelector
+          tableId: LPPEquipmentSurplusEntityTable
+        - !type:NestedSelector
+          tableId: LPPEquipmentSurplusEntityTable
+        - !type:NestedSelector
+          tableId: LPPEquipmentSurplusEntityTable
+
+- type: entityTable
+  id: LPPEquipmentSurplusEntityTable
+  table: !type:GroupSelector
+    children:
+    - id: ClothingOuterArmorAISLight
+      weight: 0.5
+    - id: ClothingOuterArmorMetalHydrogen
+      weight: 0.85
+    - id: ClothingOuterWinterSyndieCapArmored
+      weight: 0.7
+    - id: ClothingOuterArmorPlateCarrier
+      weight: 0.85
+    - id: ClothingOuterVestWebUEG
+      weight: 0.25
+    - id: ClothingOuterArmorDuraVest
+      weight: 0.85
+    - id: ClothingOuterArmorCult
+      weight: 0.45
+    - id: ClothingOuterArmorPaladin
+      weight: 0.65
+    - id: ClothingOuterArmorPodWars
+      weight: 0.6
+    - id: ClothingBackpackDuffelSSF
+      weight: 0.3
+    - id: ClothingHeadHatUEGArmyCap
+      weight: 0.85
+    - id: ClothingOuterDogi
+      weight: 0.85
+    - id: LPPClothingOuterCoatLabSec
+      weight: 0.85
+    - id: LPPClothingOuterCoatUEG
+      weight: 0.9
+    - id: LPPClothingOuterArmorSwatAlternative
+      weight: 0.7
+    - id: LPPClothingHeadHelmetSwatAlternative
+      weight: 0.7
+    - id: LPPClothingHandsGlovesSalvage
+      weight: 0.85
+    - id: LPPClothingUniformSnowJumpsuitPG
+      weight: 0.3
+    - id: LPPClothingOuterVestDareDevil
+      weight: 0.7
+    - id: LPPClothingEyesGlassesAviatorUEG
+      weight: 0.5
+    - id: LPPClothingHeadHatBeretUEG
+      weight: 0.35
+    - id: LPPClothingUniformJumpskirtMadienPNZ
+      weight: 0.1
+    - id: LPPClothingUniformJumpsuitOperativeUEG
+      weight: 0.65
+    - id: ClothingHandsGlovesCombatAIS
+      weight: 0.75
+    - id: ClothingBeltMilitaryWebbing
+      weight: 0.65
+    - id: LPPClothingMaskPGWrittenOff
+      weight: 0.8
+    - id: LPPClothingHeadHatTacticalHelmetWrittenOff
+      weight: 0.8
+    - id: LPPClothingOuterVestSneakingVest
+      weight: 0.4
+    - id: LPPClothingHeadHelmetSwat
+      weight: 0.7
+    - id: LPPClothingHeadHelmetHeavy
+      weight: 0.7
+    - id: LPPClothingBalaclavawide
+      weight: 0.7
+    - id: LPPClothingHeadHelmetUEGAssault
+      weight: 0.1
+    - id: LPPClothingOuterArmorSwatEpistemic
+      weight: 0.8
+    - id: LPPClothingHeadHelmetSwatEpistemic
+      weight: 0.8
+    - id: LPPClothingBackpackBackPackUEG
+      weight: 0.2
+    - id: ClothingShoesSyndicateGaloshes
+      weight: 0.6
+    - id: ClothingShoesBootsMagSyndie
+      weight: 0.3
+    - id: ClothingBackpackDuffelSyndicateMedical
+      weight: 0.4
+    - id: ClothingBackpackSatchelSyndicate
+      weight: 0.4
+    - id: LPPClothingOuterHardsuitScienceUEG
+      weight: 0.3
+    - id: ClothingBackpackTrunkSyndicate
+      weight: 0.3
+    - id: ClothingEyesModularHudSyndicate
+      weight: 0.35
+    - id: LPPClothingBackpackHunter
+      weight: 0.5
+    - id: LPPClothingNeckMantlePG
+      weight: 0.65
+    - id: LPPClothingShoesBootsMagUEG
+      weight: 0.2
+    - id: LPPClothingShoesBootsMagHunter
+      weight: 0.5
+    - id: LPPClothingOuterUEGExpeditor
+      weight: 0.2
+    - id: LPPClothingUniformJumpsuitOverallsUEG
+      weight: 0.2
+    - id: LPPClothingEyesGlassesSunglassesPG
+      weight: 0.85
+    - id: LPPClothingOuterArmorSwat
+      weight: 0.7
+    - id: LPPClothingOuterVestUrbanPG
+      weight: 0.05
+    - id: LPPClothingHandsGlovesUEGCombat
+      weight: 0.1
+    - id: LPPClothingOuterArmorUEG
+      weight: 0.85
+    - id: LPPClothingBackpackDuffelContractor
+      weight: 0.1
+    - id: LPPClothingHandsGlovesCombatNitrile
+      weight: 0.8
+    - id: LPPClothingOuterArmorErengySyndie
+      weight: 0.85
+    - id: LPPClothingBeltMaximumWebbing
+      weight: 0.2
+    - id: LPPClothingBeltPGWebbing
+      weight: 0.85
+    - id: LPPClothingMaskNeckGaiterLoneOps
+      weight: 0.9
+    - id: LPPClothingOuterArmoradvancedUEG
+      weight: 0.2
+    - id: LPPClothingMaskUEG
+      weight: 0.6
+    - id: LPPClothingMaskUEGExpeditor
+      weight: 0.6

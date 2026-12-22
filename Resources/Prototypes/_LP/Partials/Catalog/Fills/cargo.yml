@@ -1,0 +1,5 @@
+- type: !PartialOnly entityTable
+  id: LockerFillSalvageSpecialist
+  table: !type:AllSelector
+    children:
+    - id: LPPExpeditorCoat

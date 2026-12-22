@@ -253,9 +253,9 @@
   - type: Armor
     modifiers:
       coefficients:
-        Blunt: 0.75
-        Slash: 0.75
-        Piercing: 0.9
+        Blunt: 0.85
+        Slash: 0.95
+        Piercing: 0.95
 
 - type: entity
   parent: ClothingHeadHatHardhatBase
