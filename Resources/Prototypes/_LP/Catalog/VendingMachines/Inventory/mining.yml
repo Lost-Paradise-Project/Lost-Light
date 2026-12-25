@@ -97,7 +97,7 @@
   productEntity: LPPweaponLebel
   cost:
     SalvageTicket: 1050
-  MiningTicket:
+  categories:
     - MiningEquipment
   conditions:
     - !type:ListingLimitedStockCondition
