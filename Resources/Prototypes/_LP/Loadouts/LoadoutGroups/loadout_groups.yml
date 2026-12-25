@@ -405,6 +405,6 @@
   id: LPPSalavgespecialistneck
   name: loadout-group-salvage-neck
   minLimit: 0
-  maxLimit: 1
+  maxLimit: 0
   loadouts:
   - LPPSalvageMantleveteran
