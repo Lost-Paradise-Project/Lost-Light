@@ -96,7 +96,7 @@
   id: LPPVendorMininweaponLebel
   productEntity: LPPweaponLebel
   cost:
-    SalvageTicket: 1050
+    MiningTicket: 1050
   categories:
     - MiningEquipment
   conditions:
