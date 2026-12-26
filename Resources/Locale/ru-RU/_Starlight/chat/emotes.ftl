@@ -13,6 +13,7 @@ chat-emote-name-squawk = Каркать
 chat-emote-name-lizardpurr = Лурр
 chat-emote-name-lizardhiss = Лисс
 chat-emote-name-lizardrattle = Трещать
+chat-emote-name-dragon-roar = Драконий рёв
 chat-emote-name-flap-wings = Махать крыльями
 chat-emote-name-bubble = Булькать
 chat-emote-name-pop = Чпокать
@@ -40,6 +41,7 @@ chat-emote-msg-squawk = каркает
 chat-emote-msg-lurr = урчит
 chat-emote-msg-liss = шипит
 chat-emote-msg-rattle = трещит
+chat-emote-msg-dragon-roar = издаёт громоподобный рёв!
 chat-emote-msg-bubble = булькает
 chat-emote-msg-pop = чпокает
 chat-emote-msg-squee = попискивает
@@ -49,6 +51,7 @@ chat-emote-msg-hum = напевает
 chat-emote-msg-glub = глюбает
 chat-emote-msg-arf = гавкает
 chat-emote-msg-blink = моргает
+chat-emote-msg-deathgaspipc = падает с металлическим стуком: { POSS-ADJ($entity) } светодиодные глаза гаснут, а вентиляторы затихают...
 chat-emote-msg-drool = пускает слюни.
 
 # Emote binding

@@ -81,3 +81,26 @@ ProtoArachnidVisor: NeoArachnidVisor
 ProtoArachnidLEDFace: NeoArachnidLEDFace
 ProtoLagomorphVisor: NeoLagomorphVisor
 ProtoLagomorphLEDFace: NeoLagomorphLEDFace
+
+# Renames Thaven and Lagomorph undergarment markings to standard convention
+# LP edit start - бельё вырезано цензурой, без null падает запуск
+UnderwearBriefsT: null
+UnderwearDefaultT: null
+UnderwearLowridersT: null
+UnderwearSatinT: null
+UnderwearTangaT: null
+UndergarmentTopBinderT: null
+UndershirtBraClassicT: null
+UndershirtBraSportsT: null
+UndershirtBraStraplessT: null
+UndershirtDefaultT: null
+UndershirtGrossSleevelessT: null
+UndershirtNanotrasenT: null
+UndershirtRolledT: null
+
+LagomorphBinderTop: null
+LagomorphBraTop: null
+LagomorphTankTop: null
+LagomorphBoxers: null
+LagomorphPanties: null
+# LP edit end
