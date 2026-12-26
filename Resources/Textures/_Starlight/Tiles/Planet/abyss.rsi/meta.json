@@ -1,7 +1,7 @@
 {
     "version": 1,
     "license": "CC-BY-SA-3.0",
-    "copyright": "State based copyright",
+    "copyright": "baltdev, based on originals by Darkrell",
     "size": {
         "x": 32,
         "y": 32
@@ -11,30 +11,15 @@
             "name": "abyss1",
             "delays": [
                 [
-                    0.2,
-                    0.2,
-                    0.2,
-                    0.2,
-                    0.2,
-                    0.2,
-                    0.2,
-                    0.2,
-                    0.2
+                    1.6,
+                    0.6,
+                    1.6,
+                    0.6
                 ]
-            ],
-            "copyright": "Darkrell"
+            ]
         },
         {
-            "name": "abyss2",
-            "delays": [
-                [
-                    2,
-                    2,
-                    2,
-                    2
-                ]
-            ],
-            "copyright": "Darkrell"
+            "name": "abyss2"
         },
         {
             "name": "abyss3",
@@ -45,32 +30,13 @@
                     2,
                     2
                 ]
-            ],
-            "copyright": "Darkrell"
+            ]
         },
         {
-            "name": "abyss4",
-            "delays": [
-                [
-                    2,
-                    2,
-                    2,
-                    2
-                ]
-            ],
-            "copyright": "Darkrell"
+            "name": "abyss4"
         },
         {
-            "name": "abyss5",
-            "delays": [
-                [
-                    2,
-                    2,
-                    2,
-                    2
-                ]
-            ],
-            "copyright": "Darkrell"
+            "name": "abyss5"
         }
     ]
 }
