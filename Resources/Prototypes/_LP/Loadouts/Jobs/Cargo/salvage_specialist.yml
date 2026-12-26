@@ -42,3 +42,11 @@
   id: LPPMinerJumpsuitOveralls
   equipment:
     jumpsuit: ClothingUniformOverallsShaftMiner
+
+- type: loadout
+  id: LPPSalvageMantleveteran
+  effects:
+    - !type:GroupLoadoutEffect
+      proto: VeteranSalvageSpecialist
+  equipment:
+    neck: LPPClothingNeckMantleSalvageveteran

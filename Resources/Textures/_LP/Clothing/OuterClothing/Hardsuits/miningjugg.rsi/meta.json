@@ -1,7 +1,7 @@
 {
     "version": 1,
     "license": "CC-BY-SA-3.0",
-    "copyright": "Original from uknown author, repsrited by MegaDaimond",
+    "copyright": "Original from unknown author, repsrited by MegaDaimond",
     "size": {
         "x": 32,
         "y": 32
@@ -12,10 +12,6 @@
         },
         {
             "name": "equipped-OUTERCLOTHING",
-            "directions": 4
-        },
-        {
-            "name": "equipped-OUTERCLOTHING-reptilian",
             "directions": 4
         },
         {

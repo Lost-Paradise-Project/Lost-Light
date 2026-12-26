@@ -1,0 +1,40 @@
+- type: !PartialOnly entityTable
+  id: ArmamentSurplusGunEntityTable
+  table: !type:GroupSelector
+    children:
+    - id: LPPWeaponRevolverJudgeLethal
+      weight: 0.2
+    - id: LPPWeaponPistolHippocraticoath
+      weight: 1.2
+    - id: LPPWeaponPistolN1912Experimental
+      weight: 1.2
+    - id: LPPWeaponPistolN1912
+      weight: 1.2
+    - id: WeaponSubMachineGunTypewriter
+      weight: 0.5
+    - id: LPPWeaponRifleAek
+      weight: 0.65
+    - id: LPPWeaponShotgunTBS2S
+      weight: 0.2
+    - id: LPPWeaponSniperOlymp
+      weight: 0.2
+    - id: WeaponRifleEstoc
+      weight: 0.5
+    - id: WeaponRiflePrometheus
+      weight: 0.2
+    - id: LPPWeaponRiflepadefame
+      weight: 0.9
+    - id: LPPWeaponRifleLemas
+      weight: 0.7
+
+- type: !PartialOnly listing
+  id: VendorSalvageSurplusArmaments
+  productEntity: CrateITGArmamentSurplus
+  cost:
+    SalvageTicket: 1000
+  categories:
+    - SalvageSurplus
+  conditions:
+  - !type:BuyerAccessCondition
+  - !type:ListingLimitedStockCondition
+     stock: 5
