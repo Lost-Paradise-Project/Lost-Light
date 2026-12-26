@@ -4,8 +4,8 @@ meta:
   engineVersion: 295.0.3
   forkId: ""
   forkVersion: ""
-  time: 12/01/2026 16:35:42
-  entityCount: 21962
+  time: 12/13/2026 17:26:00
+  entityCount: 21978
 maps:
 - 1
 grids:
@@ -118,7 +118,7 @@ entities:
           version: 7
         -2,0:
           ind: -2,0
-          tiles: BAAAAAACAAQAAAAAAgASAAAAAAAABAAAAAADAAQAAAAAAQAEAAAAAAMABAAAAAADAAQAAAAAAQAEAAAAAAMABAAAAAACABIAAAAAAAAEAAAAAAMABAAAAAABAAYAAAAAAwAGAAAAAAIABgAAAAABAAQAAAAAAAAEAAAAAAEABAAAAAADAAQAAAAAAAAEAAAAAAIABAAAAAACAAQAAAAAAgAEAAAAAAAABAAAAAABAAQAAAAAAwAEAAAAAAIABAAAAAADAAQAAAAAAAAEAAAAAAAABAAAAAABAAQAAAAAAgAEAAAAAAMABAAAAAABABIAAAAAAAAEAAAAAAAABAAAAAAAAAQAAAAAAgAEAAAAAAEABAAAAAADAAQAAAAAAQAEAAAAAAAAEgAAAAAAAAQAAAAAAAAEAAAAAAEABAAAAAACAAQAAAAAAAAEAAAAAAIAEgAAAAAAABIAAAAAAAASAAAAAAAAEgAAAAAAAAQAAAAAAAAEAAAAAAMABAAAAAABAAQAAAAAAgAEAAAAAAAAEgAAAAAAABIAAAAAAAASAAAAAAAAEgAAAAAAABIAAAAAAAASAAAAAAAAEgAAAAAAAAQAAAAAAAAEAAAAAAMABAAAAAAAAAQAAAAAAwAEAAAAAAMABAAAAAAAAAQAAAAAAwAEAAAAAAMABAAAAAADAAQAAAAAAwAEAAAAAAIABAAAAAAAAAQAAAAAAgAEAAAAAAEABAAAAAABAAQAAAAAAwAEAAAAAAMABAAAAAAAAAQAAAAAAQASAAAAAAAABAAAAAAAAAQAAAAAAAAEAAAAAAAABAAAAAABAAQAAAAAAgAEAAAAAAAABAAAAAABAAQAAAAAAQAEAAAAAAAABAAAAAAAAAQAAAAAAAAEAAAAAAIABAAAAAACAAQAAAAAAAAEAAAAAAMAEgAAAAAAABIAAAAAAAAEAAAAAAAAEgAAAAAAAAQAAAAAAQASAAAAAAAAEgAAAAAAAAQAAAAAAgAEAAAAAAMABAAAAAAAAAQAAAAAAQAEAAAAAAIABAAAAAAAAAQAAAAAAQAEAAAAAAMABAAAAAADAAQAAAAAAwASAAAAAAAACQAAAAADAAkAAAAAAQAJAAAAAAIAEgAAAAAAAAQAAAAAAwAEAAAAAAIABAAAAAADAAYAAAAAAAAEAAAAAAMABAAAAAADAAQAAAAAAgAEAAAAAAAABAAAAAAAAAQAAAAAAQAEAAAAAAIAEgAAAAAAAAkAAAAAAwAJAAAAAAIACQAAAAAAABIAAAAAAAAEAAAAAAIABAAAAAABAAQAAAAAAQAGAAAAAAAABAAAAAAAAAQAAAAAAgAEAAAAAAEABAAAAAABAAQAAAAAAQAEAAAAAAIABAAAAAADABIAAAAAAAAJAAAAAAEACQAAAAADAAkAAAAAAQASAAAAAAAABAAAAAABAAQAAAAAAwAEAAAAAAEAEgAAAAAAABIAAAAAAAASAAAAAAAAEgAAAAAAABIAAAAAAAASAAAAAAAAEgAAAAAAABIAAAAAAAASAAAAAAAABAAAAAAAABIAAAAAAAAEAAAAAAAAEgAAAAAAABIAAAAAAAASAAAAAAAAEgAAAAAAABIAAAAAAAADAAAAAAAAAwAAAAACAAMAAAAAAQADAAAAAAIAAwAAAAADAAMAAAAAAwAOAAAAAAEAAwAAAAAAAAMAAAAAAgADAAAAAAAAAwAAAAADAAMAAAAAAAADAAAAAAMAAwAAAAACAAMAAAAAAwADAAAAAAAAAwAAAAABAAMAAAAAAQADAAAAAAEADwAAAAAAAC0AAAAAAQADAAAAAAIADgAAAAABAAMAAAAAAAADAAAAAAAAAwAAAAADAC0AAAAAAQAPAAAAAAEALQAAAAAAAAMAAAAAAQADAAAAAAEAAwAAAAADAC0AAAAAAwAPAAAAAAAALQAAAAACAAMAAAAAAQADAAAAAAIAAwAAAAAAAA4AAAAAAQADAAAAAAEAAwAAAAACAAMAAAAAAgADAAAAAAAAAwAAAAACAAMAAAAAAwADAAAAAAEAAwAAAAADAAMAAAAAAwADAAAAAAEAAwAAAAACAAMAAAAAAwASAAAAAAAAEgAAAAAAAAsAAAAAAgASAAAAAAAAEgAAAAAAABIAAAAAAAASAAAAAAAAEgAAAAAAABIAAAAAAAASAAAAAAAAEgAAAAAAABIAAAAAAAASAAAAAAAAEgAAAAAAABIAAAAAAAASAAAAAAAACwAAAAABAAsAAAAAAQALAAAAAAMAEgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAABAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAEAAAAAAAACAAAAAAAAAgAAAAAAAA==
+          tiles: BAAAAAACAAQAAAAAAgASAAAAAAAABAAAAAADAAQAAAAAAQAEAAAAAAMABAAAAAADAAQAAAAAAQAEAAAAAAMABAAAAAACABIAAAAAAAAEAAAAAAMABAAAAAABAAYAAAAAAwAGAAAAAAIABgAAAAABAAQAAAAAAAAEAAAAAAEABAAAAAADAAQAAAAAAAAEAAAAAAIABAAAAAACAAQAAAAAAgAEAAAAAAAABAAAAAABAAQAAAAAAwAEAAAAAAIABAAAAAADAAQAAAAAAAAEAAAAAAAABAAAAAABAAQAAAAAAgAEAAAAAAMABAAAAAABABIAAAAAAAAEAAAAAAAABAAAAAAAAAQAAAAAAgAEAAAAAAEABAAAAAADAAQAAAAAAQAEAAAAAAAAEgAAAAAAAAQAAAAAAAAEAAAAAAEABAAAAAACAAQAAAAAAAAEAAAAAAIAEgAAAAAAABIAAAAAAAASAAAAAAAAEgAAAAAAAAQAAAAAAAAEAAAAAAMABAAAAAABAAQAAAAAAgAEAAAAAAAAEgAAAAAAABIAAAAAAAASAAAAAAAAEgAAAAAAABIAAAAAAAASAAAAAAAAEgAAAAAAABIAAAAAAAASAAAAAAAABAAAAAAAAAQAAAAAAwAEAAAAAAMABAAAAAAAAAQAAAAAAwAEAAAAAAMABAAAAAADAAQAAAAAAwAEAAAAAAIABAAAAAAAAAQAAAAAAgAEAAAAAAEABAAAAAABAAQAAAAAAwAEAAAAAAMABAAAAAAAAAQAAAAAAQASAAAAAAAABAAAAAAAAAQAAAAAAAAEAAAAAAAABAAAAAABAAQAAAAAAgAEAAAAAAAABAAAAAABAAQAAAAAAQAEAAAAAAAABAAAAAAAAAQAAAAAAAAEAAAAAAIABAAAAAACAAQAAAAAAAAEAAAAAAMAEgAAAAAAABIAAAAAAAAEAAAAAAAAEgAAAAAAAAQAAAAAAQASAAAAAAAAEgAAAAAAAAQAAAAAAgAEAAAAAAMABAAAAAAAAAQAAAAAAQAEAAAAAAIABAAAAAAAAAQAAAAAAQAEAAAAAAMABAAAAAADAAQAAAAAAwASAAAAAAAACQAAAAADAAkAAAAAAQAJAAAAAAIAEgAAAAAAAAQAAAAAAwAEAAAAAAIABAAAAAADAAYAAAAAAAAEAAAAAAMABAAAAAADAAQAAAAAAgAEAAAAAAAABAAAAAAAAAQAAAAAAQAEAAAAAAIAEgAAAAAAAAkAAAAAAwAJAAAAAAIACQAAAAAAABIAAAAAAAAEAAAAAAIABAAAAAABAAQAAAAAAQAGAAAAAAAABAAAAAAAAAQAAAAAAgAEAAAAAAEABAAAAAABAAQAAAAAAQAEAAAAAAIABAAAAAADABIAAAAAAAAJAAAAAAEACQAAAAADAAkAAAAAAQASAAAAAAAABAAAAAABAAQAAAAAAwAEAAAAAAEAEgAAAAAAABIAAAAAAAASAAAAAAAAEgAAAAAAABIAAAAAAAASAAAAAAAAEgAAAAAAABIAAAAAAAASAAAAAAAABAAAAAAAABIAAAAAAAAEAAAAAAAAEgAAAAAAABIAAAAAAAASAAAAAAAAEgAAAAAAABIAAAAAAAADAAAAAAAAAwAAAAACAAMAAAAAAQADAAAAAAIAAwAAAAADAAMAAAAAAwAOAAAAAAEAAwAAAAAAAAMAAAAAAgADAAAAAAAAAwAAAAADAAMAAAAAAAADAAAAAAMAAwAAAAACAAMAAAAAAwADAAAAAAAAAwAAAAABAAMAAAAAAQADAAAAAAEADwAAAAAAAC0AAAAAAQADAAAAAAIADgAAAAABAAMAAAAAAAADAAAAAAAAAwAAAAADAC0AAAAAAQAPAAAAAAEALQAAAAAAAAMAAAAAAQADAAAAAAEAAwAAAAADAC0AAAAAAwAPAAAAAAAALQAAAAACAAMAAAAAAQADAAAAAAIAAwAAAAAAAA4AAAAAAQADAAAAAAEAAwAAAAACAAMAAAAAAgADAAAAAAAAAwAAAAACAAMAAAAAAwADAAAAAAEAAwAAAAADAAMAAAAAAwADAAAAAAEAAwAAAAACAAMAAAAAAwASAAAAAAAAEgAAAAAAAAsAAAAAAgASAAAAAAAAEgAAAAAAABIAAAAAAAASAAAAAAAAEgAAAAAAABIAAAAAAAASAAAAAAAAEgAAAAAAABIAAAAAAAASAAAAAAAAEgAAAAAAABIAAAAAAAASAAAAAAAACwAAAAABAAsAAAAAAQALAAAAAAMAEgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAABAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAEAAAAAAAACAAAAAAAAAgAAAAAAAA==
           version: 7
         -2,-2:
           ind: -2,-2
@@ -1135,6 +1135,12 @@ entities:
             9968: 8,-14
             9969: 8,4
         - node:
+            id: BrickCornerOverlaySW
+            color: '#52B4E996'
+          decals:
+            14031: -30,4
+            14032: -32,5
+        - node:
             zIndex: 2
             id: BrickCornerOverlaySW
             color: '#52B4E996'
@@ -1148,7 +1154,6 @@ entities:
             691: -37,0
             696: -32,-8
             747: -44,-1
-            795: -32,4
             2053: -19,10
         - node:
             zIndex: 2
@@ -2361,6 +2366,7 @@ entities:
             color: '#52B4E996'
           decals:
             9502: -26,11
+            14030: -31,5
         - node:
             zIndex: 2
             id: BrickLineOverlayS
@@ -2393,8 +2399,6 @@ entities:
             757: -41,-1
             758: -40,-1
             759: -38,1
-            804: -31,4
-            805: -30,4
             806: -29,4
             969: -28,11
             970: -24,11
@@ -2894,7 +2898,6 @@ entities:
             800: -32,8
             801: -32,7
             802: -32,6
-            803: -32,5
             2843: -11,2
             2844: -11,0
             2845: -11,1
@@ -7068,11 +7071,12 @@ entities:
             619: -37,0
             632: -32,-8
             723: -44,-1
-            782: -32,4
             831: -22,-14
             852: -22,-17
             853: -18,-17
             9233: -43,0
+            14026: -32,5
+            14027: -30,4
         - node:
             id: BrickTileWhiteEndE
             color: '#FFFFFFFF'
@@ -7111,7 +7115,6 @@ entities:
             608: -34,2
             644: -31,1
             726: -39,1
-            786: -30,4
             792: -29,8
             823: -19,-13
             847: -18,-16
@@ -7119,6 +7122,7 @@ entities:
             9469: -25,5
             9470: -27,9
             12695: 50,18
+            14035: -30,4
         - node:
             id: BrickTileWhiteInnerNw
             color: '#A4610696'
@@ -7214,6 +7218,7 @@ entities:
             2609: -21,1
             9464: -25,7
             9472: -27,8
+            14028: -30,5
         - node:
             id: BrickTileWhiteLineE
             color: '#FFFFFFFF'
@@ -7346,8 +7351,6 @@ entities:
             738: -43,-1
             739: -41,-1
             740: -38,1
-            783: -31,4
-            784: -30,4
             785: -29,4
             828: -17,-14
             829: -19,-14
@@ -7355,6 +7358,7 @@ entities:
             840: -21,-17
             841: -17,-17
             9238: -42,0
+            14029: -31,5
         - node:
             id: BrickTileWhiteLineW
             color: '#FFFFFFFF'
@@ -7396,7 +7400,6 @@ entities:
             778: -32,8
             779: -32,7
             780: -32,6
-            781: -32,5
             836: -18,-15
             837: -20,-15
             844: -18,-16
@@ -9091,6 +9094,7 @@ entities:
             9482: -27,9
             9483: -27,5
             9484: -25,5
+            14036: -30,4
         - node:
             zIndex: 2
             id: MiniTileInnerOverlayNE
@@ -9106,7 +9110,6 @@ entities:
             710: -34,2
             761: -39,1
             764: -34,2
-            810: -30,4
             813: -29,8
             6328: -34,10
         - node:
@@ -10347,6 +10350,11 @@ entities:
           decals:
             12224: -9,-16
         - node:
+            id: MiniTileWhiteInnerSw
+            color: '#52B4E996'
+          decals:
+            14033: -30,5
+        - node:
             id: MiniTileWhiteLineS
             color: '#FFFFFFFF'
           decals:
@@ -10967,7 +10975,7 @@ entities:
             718: -31,1
             763: -39,1
             814: -29,8
-            815: -30,4
+            14034: -30,4
         - node:
             zIndex: -1
             id: WarnLineGreyscaleE
@@ -12941,6 +12949,11 @@ entities:
             Nitrogen: 102.419266
         - temperature: 293.15
           volume: 2500
+          moles:
+            Oxygen: 23.57087
+            Nitrogen: 88.67137
+        - temperature: 293.15
+          volume: 2500
           moles: {}
         - temperature: 293.15
           volume: 2500
@@ -13209,7 +13222,8 @@ entities:
           -9,0:
             0: 32767
           -8,1:
-            0: 63359
+            1: 1
+            0: 63358
           -8,2:
             0: 61695
           -8,3:
@@ -13633,7 +13647,8 @@ entities:
           -11,-1:
             0: 61695
           -10,0:
-            0: 48123
+            0: 44027
+            4: 4096
           -10,1:
             0: 41912
           -10,2:
@@ -13961,8 +13976,8 @@ entities:
           12,-9:
             2: 65524
           12,-8:
-            4: 8736
-            5: 34944
+            5: 8736
+            6: 34944
           12,-6:
             0: 61166
           13,-7:
@@ -13973,8 +13988,8 @@ entities:
           13,-9:
             2: 65522
           13,-8:
-            6: 8736
-            4: 34944
+            7: 8736
+            5: 34944
           14,-7:
             2: 240
             0: 61440
@@ -13983,8 +13998,8 @@ entities:
           14,-9:
             2: 65529
           14,-8:
-            4: 8736
-            7: 34944
+            5: 8736
+            8: 34944
           15,-7:
             2: 184
             0: 61504
@@ -13993,7 +14008,7 @@ entities:
           15,-9:
             2: 32756
           15,-8:
-            4: 8736
+            5: 8736
             2: 34952
           16,-8:
             2: 61167
@@ -16817,6 +16832,9 @@ entities:
     - type: Transform
       parent: 2
       pos: -40.5,-31.5
+    - type: AccessReader
+      accessListsOriginal:
+      - - Atmospherics
     - type: DeviceList
       devices:
       - 6190
@@ -21964,18 +21982,6 @@ entities:
     - type: SonarDamageThreshold
 - proto: Beaker
   entities:
-  - uid: 1038
-    components:
-    - type: Transform
-      parent: 2
-      pos: 18.00463,-1.2339199
-    - type: SonarDamageThreshold
-  - uid: 1039
-    components:
-    - type: Transform
-      parent: 2
-      pos: 17.957754,-1.4995449
-    - type: SonarDamageThreshold
   - uid: 12384
     components:
     - type: Transform
@@ -21993,6 +21999,18 @@ entities:
     - type: Transform
       parent: 2
       pos: -20.309916,-30.342064
+    - type: SonarDamageThreshold
+  - uid: 21436
+    components:
+    - type: Transform
+      parent: 2
+      pos: 16.21717,-3.3001742
+    - type: SonarDamageThreshold
+  - uid: 21442
+    components:
+    - type: Transform
+      parent: 2
+      pos: 15.920296,-3.4251742
     - type: SonarDamageThreshold
 - proto: Bed
   entities:
@@ -22735,23 +22753,18 @@ entities:
     - type: Transform
       parent: 2
       pos: -31.708435,-6.249233
-- proto: BodyBagFolded
-  entities:
-  - uid: 2050
+  - uid: 21013
     components:
     - type: Transform
       parent: 2
-      pos: -34.610435,-1.095902
+      pos: -41.629673,3.649722
+- proto: BodyBagFolded
+  entities:
   - uid: 2051
     components:
     - type: Transform
       parent: 2
-      pos: -34.46981,-1.361527
-  - uid: 2052
-    components:
-    - type: Transform
-      parent: 2
-      pos: -33.87606,-1.158402
+      pos: -33.30354,-1.0553527
   - uid: 11999
     components:
     - type: Transform
@@ -22762,6 +22775,16 @@ entities:
     - type: Transform
       parent: 2
       pos: -6.328973,-43.29565
+  - uid: 19314
+    components:
+    - type: Transform
+      parent: 2
+      pos: -33.74104,-1.100138
+  - uid: 21342
+    components:
+    - type: Transform
+      parent: 2
+      pos: -33.475414,-1.3366027
 - proto: BookAtmosAirAlarms
   entities:
   - uid: 7242
@@ -22799,11 +22822,12 @@ entities:
       pos: -19.60947,8.229768
 - proto: BookHowToCookForFortySpaceman
   entities:
-  - uid: 20993
+  - uid: 2274
     components:
     - type: Transform
       parent: 2
-      pos: 17.295326,-1.3623545
+      rot: 1.5707963267948966 rad
+      pos: 13.467171,-4.2150297
 - proto: BookRandom
   entities:
   - uid: 19490
@@ -22955,6 +22979,12 @@ entities:
       parent: 2
       pos: -0.5,3.5
     - type: SonarDamageThreshold
+  - uid: 2107
+    components:
+    - type: Transform
+      parent: 2
+      pos: -30.5,2.5
+    - type: SonarDamageThreshold
   - uid: 3745
     components:
     - type: Transform
@@ -22966,13 +22996,6 @@ entities:
     - type: Transform
       parent: 2
       pos: -35.5,33.5
-    - type: SonarDamageThreshold
-  - uid: 5161
-    components:
-    - type: Transform
-      parent: 2
-      rot: 3.141592653589793 rad
-      pos: -31.5,2.5
     - type: SonarDamageThreshold
   - uid: 6534
     components:
@@ -22998,17 +23021,17 @@ entities:
       parent: 2
       pos: 52.5,4.5
     - type: SonarDamageThreshold
+  - uid: 16446
+    components:
+    - type: Transform
+      parent: 2
+      pos: 36.5,-0.5
+    - type: SonarDamageThreshold
   - uid: 17969
     components:
     - type: Transform
       parent: 2
       pos: 7.5,-53.5
-    - type: SonarDamageThreshold
-  - uid: 18042
-    components:
-    - type: Transform
-      parent: 2
-      pos: 36.5,0.5
     - type: SonarDamageThreshold
   - uid: 18170
     components:
@@ -23044,16 +23067,16 @@ entities:
       pos: -22.43461,8.842793
 - proto: BoxBodyBag
   entities:
-  - uid: 2053
-    components:
-    - type: Transform
-      parent: 2
-      pos: -33.34481,-1.377152
   - uid: 3620
     components:
     - type: Transform
       parent: 2
       pos: -36.502197,-4.36982
+  - uid: 19278
+    components:
+    - type: Transform
+      parent: 2
+      pos: -34.49104,-7.3834777
 - proto: BoxCandle
   entities:
   - uid: 13466
@@ -23705,8 +23728,7 @@ entities:
     components:
     - type: Transform
       parent: 2
-      rot: -1.5707963267948966 rad
-      pos: 21.5,-0.5
+      pos: 20.3,0.5
   - uid: 1081
     components:
     - type: Transform
@@ -24892,18 +24914,6 @@ entities:
     - type: Transform
       parent: 2
       pos: -30.5,8.5
-    - type: SonarDamageThreshold
-  - uid: 2274
-    components:
-    - type: Transform
-      parent: 2
-      pos: -30.5,5.5
-    - type: SonarDamageThreshold
-  - uid: 2275
-    components:
-    - type: Transform
-      parent: 2
-      pos: -30.5,4.5
     - type: SonarDamageThreshold
   - uid: 2276
     components:
@@ -36910,6 +36920,12 @@ entities:
     - type: Transform
       parent: 2
       pos: -36.5,30.5
+    - type: SonarDamageThreshold
+  - uid: 20993
+    components:
+    - type: Transform
+      parent: 2
+      pos: -29.5,5.5
     - type: SonarDamageThreshold
   - uid: 21134
     components:
@@ -58870,6 +58886,13 @@ entities:
       parent: 2
       pos: 25.5,-28.5
     - type: SonarDamageThreshold
+  - uid: 19877
+    components:
+    - type: Transform
+      parent: 2
+      rot: -1.5707963267948966 rad
+      pos: -35.5,7.5
+    - type: SonarDamageThreshold
   - uid: 20395
     components:
     - type: Transform
@@ -60052,7 +60075,7 @@ entities:
     components:
     - type: Transform
       parent: 2
-      pos: 20.7,-1.5
+      pos: 20.7,-2.5
     - type: EntityStorage
       air:
         temperature: 293.14673
@@ -62826,32 +62849,43 @@ entities:
     - type: Transform
       parent: 2
       pos: -39.5,3.5
+    - type: Fixtures
+      fixtures:
+        fix1:
+          shape: !type:PolygonShape
+            vertices:
+            - -0.4,-0.4
+            - 0.4,-0.4
+            - 0.4,0.29
+            - -0.4,0.29
+            radius: 0.01
+          restitution: 0
+          hard: True
+          friction: 0.4
+          density: 50
+          mask:
+          - Impassable
+          - HighImpassable
+          - LowImpassable
+          layer:
+          - BulletImpassable
+          - Opaque
+    - type: PlaceableSurface
+      isPlaceable: True
     - type: EntityStorage
+      removedMasks: 20
+      open: True
       air:
         temperature: 293.14673
         volume: 200
-        moles:
-          Oxygen: 1.7459903
-          Nitrogen: 6.568249
+        moles: {}
         immutable: False
-    - type: ContainerContainer
-      containers:
-        entity_storage: !type:Container
-          ents:
-          - 840
-          - 2212
-          showEnts: False
-          occludes: True
-        paper_label: !type:ContainerSlot
-          ent: null
-          showEnts: False
-          occludes: True
     - type: SonarDamageThreshold
-  - uid: 9108
+  - uid: 21014
     components:
     - type: Transform
       parent: 2
-      pos: 15.5,-0.5
+      pos: 18.5,-3.5
     - type: SonarDamageThreshold
 - proto: CrateFunToyBox
   entities:
@@ -62923,17 +62957,17 @@ entities:
       parent: 2
       pos: -16.5,-10.5
     - type: SonarDamageThreshold
-  - uid: 3664
-    components:
-    - type: Transform
-      parent: 2
-      pos: -30.5,2.5
-    - type: SonarDamageThreshold
   - uid: 7099
     components:
     - type: Transform
       parent: 2
       pos: -34.5,7.5
+    - type: SonarDamageThreshold
+  - uid: 19328
+    components:
+    - type: Transform
+      parent: 2
+      pos: -36.5,-16.5
     - type: SonarDamageThreshold
 - proto: CrateLockBoxScience
   entities:
@@ -66203,6 +66237,22 @@ entities:
       pos: -2.5,-49.5
     - type: Fixtures
       fixtures: {}
+    - type: SonarDamageThreshold
+- proto: DeliStand
+  entities:
+  - uid: 21919
+    components:
+    - type: Transform
+      parent: 2
+      rot: 3.141592653589793 rad
+      pos: 17.5,-1.5
+    - type: SonarDamageThreshold
+  - uid: 21921
+    components:
+    - type: Transform
+      parent: 2
+      rot: 3.141592653589793 rad
+      pos: 18.5,-1.5
     - type: SonarDamageThreshold
 - proto: DeployableBarrier
   entities:
@@ -75663,6 +75713,14 @@ entities:
     - type: Transform
       parent: 2
       pos: 21.409986,-14.095315
+- proto: DryingRackGlassware
+  entities:
+  - uid: 3762
+    components:
+    - type: Transform
+      parent: 2
+      rot: -1.5707963267948966 rad
+      pos: 27.5,5.5
 - proto: ElectricGrillMachineCircuitboard
   entities:
   - uid: 13756
@@ -82631,21 +82689,21 @@ entities:
     - type: SonarDamageThreshold
 - proto: FoodApple
   entities:
-  - uid: 21013
+  - uid: 3664
     components:
     - type: Transform
       parent: 2
-      pos: 13.701575,-3.8623543
-  - uid: 21014
+      pos: 13.670296,-4.9181547
+  - uid: 3856
     components:
     - type: Transform
       parent: 2
-      pos: 13.2797,-4.1123543
-  - uid: 21015
+      pos: 13.248421,-4.9025297
+  - uid: 8917
     components:
     - type: Transform
       parent: 2
-      pos: 13.5922,-4.2061043
+      pos: 13.451546,-4.7306547
 - proto: FoodBadRecipe
   entities:
   - uid: 19882
@@ -82731,11 +82789,8 @@ entities:
   - uid: 840
     components:
     - type: Transform
-      parent: 2200
-    - type: Physics
-      canCollide: False
-    - type: InsideEntityStorage
-      storage: 2200
+      parent: 2
+      pos: -39.5,3.5
 - proto: FoodBurgerBacon
   entities:
   - uid: 3909
@@ -82757,6 +82812,13 @@ entities:
     - type: Transform
       parent: 2
       pos: -30.51874,-25.539894
+- proto: FoodCakeBerryDelightSlice
+  entities:
+  - uid: 21978
+    components:
+    - type: Transform
+      parent: 2
+      pos: 16.810488,0.627975
 - proto: FoodCartCold
   entities:
   - uid: 3551
@@ -82768,32 +82830,31 @@ entities:
     - type: SonarDamageThreshold
 - proto: FoodCartHot
   entities:
-  - uid: 3743
+  - uid: 10076
     components:
     - type: Transform
       parent: 2
-      rot: -1.5707963267948966 rad
-      pos: 20.5,-0.5
+      pos: 31.5,-1.5
     - type: SonarDamageThreshold
 - proto: FoodCheese
   entities:
-  - uid: 19875
+  - uid: 18042
     components:
     - type: Transform
       parent: 2
-      pos: 13.484985,-4.7600656
+      pos: 13.451546,-5.2931547
 - proto: FoodCondimentBottleEnzyme
   entities:
+  - uid: 2275
+    components:
+    - type: Transform
+      parent: 2
+      pos: 16.664633,-3.3074083
   - uid: 12385
     components:
     - type: Transform
       parent: 2
       pos: 31.746696,27.795332
-  - uid: 19876
-    components:
-    - type: Transform
-      parent: 2
-      pos: 18.48668,-1.3918777
 - proto: FoodCondimentPacketSalt
   entities:
   - uid: 12646
@@ -82811,11 +82872,11 @@ entities:
       canCollide: False
     - type: InsideEntityStorage
       storage: 1000
-  - uid: 16446
+  - uid: 3743
     components:
     - type: Transform
       parent: 2
-      pos: 18.475414,-1.1121875
+      pos: 15.539633,-2.0574083
 - proto: FoodMeat
   entities:
   - uid: 12044
@@ -82892,16 +82953,16 @@ entities:
       pos: -16.51354,-42.284283
 - proto: FoodOnion
   entities:
-  - uid: 19877
+  - uid: 990
     components:
     - type: Transform
       parent: 2
-      pos: 13.830675,-5.4647093
-  - uid: 19878
+      pos: 17.59217,-4.5119047
+  - uid: 1835
     components:
     - type: Transform
       parent: 2
-      pos: 13.330675,-5.2147093
+      pos: 17.52967,-4.7619047
 - proto: FoodPlatePlastic
   entities:
   - uid: 18123
@@ -117092,6 +117153,15 @@ entities:
     - type: Transform
       parent: 2
       pos: -31.490261,17.461992
+- proto: HandDryer
+  entities:
+  - uid: 1504
+    components:
+    - type: Transform
+      parent: 2
+      pos: -34.75,-0.5
+    - type: Fixtures
+      fixtures: {}
 - proto: HandheldGPSBasic
   entities:
   - uid: 17222
@@ -117243,6 +117313,31 @@ entities:
     - type: Transform
       parent: 2
       pos: -4.473054,7.4927506
+- proto: HandSanitiser
+  entities:
+  - uid: 1038
+    components:
+    - type: Transform
+      parent: 2
+      pos: -34.3,-0.5
+    - type: Fixtures
+      fixtures: {}
+  - uid: 1039
+    components:
+    - type: Transform
+      parent: 2
+      rot: 1.5707963267948966 rad
+      pos: -44.5,2.5
+    - type: Fixtures
+      fixtures: {}
+  - uid: 6721
+    components:
+    - type: Transform
+      parent: 2
+      rot: 1.5707963267948966 rad
+      pos: -35.5,-33.5
+    - type: Fixtures
+      fixtures: {}
 - proto: HeatExchanger
   entities:
   - uid: 7186
@@ -118129,6 +118224,14 @@ entities:
       parent: 2
       pos: 26.5,-13.5
     - type: SonarDamageThreshold
+- proto: IceCreamMaker
+  entities:
+  - uid: 2050
+    components:
+    - type: Transform
+      parent: 2
+      pos: 15.5,-0.5
+    - type: SonarDamageThreshold
 - proto: IDComputerCircuitboard
   entities:
   - uid: 16364
@@ -118579,11 +118682,11 @@ entities:
     - type: SonarDamageThreshold
 - proto: KitchenElectricGrill
   entities:
-  - uid: 3762
+  - uid: 21015
     components:
     - type: Transform
       parent: 2
-      pos: 15.5,-2.5
+      pos: 15.5,-5.5
     - type: SonarDamageThreshold
 - proto: KitchenKnife
   entities:
@@ -118619,12 +118722,6 @@ entities:
     - type: SonarDamageThreshold
 - proto: KitchenOven
   entities:
-  - uid: 1504
-    components:
-    - type: Transform
-      parent: 2
-      pos: 15.5,-5.5
-    - type: SonarDamageThreshold
   - uid: 20992
     components:
     - type: Transform
@@ -118679,12 +118776,6 @@ entities:
     - type: SonarDamageThreshold
 - proto: KitchenStove
   entities:
-  - uid: 9985
-    components:
-    - type: Transform
-      parent: 2
-      pos: 15.5,-5.5
-    - type: SonarDamageThreshold
   - uid: 21012
     components:
     - type: Transform
@@ -118746,12 +118837,6 @@ entities:
       parent: 2
       pos: 14.702183,-5.4212494
     - type: SonarDamageThreshold
-  - uid: 8230
-    components:
-    - type: Transform
-      parent: 2
-      pos: 17.747845,-1.368007
-    - type: SonarDamageThreshold
   - uid: 12383
     components:
     - type: Transform
@@ -118763,6 +118848,12 @@ entities:
     - type: Transform
       parent: 2
       pos: 22.471779,-15.147815
+    - type: SonarDamageThreshold
+  - uid: 21343
+    components:
+    - type: Transform
+      parent: 2
+      pos: 16.045296,-3.0657992
     - type: SonarDamageThreshold
 - proto: LaundryCartFilled
   entities:
@@ -119712,11 +119803,11 @@ entities:
     - type: SonarDamageThreshold
 - proto: LockerParamedicFilled
   entities:
-  - uid: 2107
+  - uid: 18813
     components:
     - type: Transform
       parent: 2
-      pos: -31.5,4.5
+      pos: -31.5,8.5
     - type: SonarDamageThreshold
 - proto: LockerQuarterMasterFilled
   entities:
@@ -119798,23 +119889,17 @@ entities:
       parent: 2
       pos: 53.5,25.5
     - type: SonarDamageThreshold
-  - uid: 10076
-    components:
-    - type: Transform
-      parent: 2
-      pos: 48.5,25.5
-    - type: SonarDamageThreshold
   - uid: 10080
     components:
     - type: Transform
       parent: 2
-      pos: 48.5,23.5
+      pos: 48.3,23.5
     - type: SonarDamageThreshold
   - uid: 10081
     components:
     - type: Transform
       parent: 2
-      pos: 48.5,24.5
+      pos: 48.3,24.5
     - type: SonarDamageThreshold
   - uid: 10175
     components:
@@ -119866,11 +119951,17 @@ entities:
           showEnts: False
           occludes: True
     - type: SonarDamageThreshold
-  - uid: 18813
+  - uid: 19276
     components:
     - type: Transform
       parent: 2
-      pos: 48.5,26.5
+      pos: 49.25,26.5
+    - type: SonarDamageThreshold
+  - uid: 19329
+    components:
+    - type: Transform
+      parent: 2
+      pos: 49.74,26.5
     - type: SonarDamageThreshold
   - uid: 20695
     components:
@@ -121357,11 +121448,6 @@ entities:
     - type: Transform
       parent: 2
       pos: 24.5,-4.5
-  - uid: 21436
-    components:
-    - type: Transform
-      parent: 2
-      pos: 19.5,-3.5
   - uid: 21437
     components:
     - type: Transform
@@ -123717,6 +123803,11 @@ entities:
     - type: Transform
       parent: 2
       pos: -43.5,-0.5
+    - type: AccessReader
+      accessListsOriginal:
+      - - Atmospherics
+      - - Engineering
+      - - Research
     - type: SonarDamageThreshold
 - proto: NitrousOxideTankFilled
   entities:
@@ -123830,11 +123921,15 @@ entities:
   - uid: 2212
     components:
     - type: Transform
-      parent: 2200
-    - type: Physics
-      canCollide: False
-    - type: InsideEntityStorage
-      storage: 2200
+      parent: 2
+      pos: -39.5,3.5
+- proto: OrganHumanKidneys
+  entities:
+  - uid: 2052
+    components:
+    - type: Transform
+      parent: 2
+      pos: -39.442173,3.415347
 - proto: OxygenCanister
   entities:
   - uid: 6172
@@ -125118,6 +125213,28 @@ entities:
     - type: Transform
       parent: 2
       pos: 16.575401,-13.468837
+- proto: PhotoCartridge
+  entities:
+  - uid: 9108
+    components:
+    - type: Transform
+      parent: 2
+      pos: 34.488224,24.02074
+  - uid: 19330
+    components:
+    - type: Transform
+      parent: 2
+      pos: 45.018036,27.774536
+  - uid: 19875
+    components:
+    - type: Transform
+      parent: 2
+      pos: 17.483349,4.663479
+  - uid: 19876
+    components:
+    - type: Transform
+      parent: 2
+      pos: -35.517338,7.491604
 - proto: PianoInstrument
   entities:
   - uid: 951
@@ -133860,11 +133977,6 @@ entities:
     - type: Transform
       parent: 2
       pos: -16.5,10.5
-  - uid: 8918
-    components:
-    - type: Transform
-      parent: 2
-      pos: 36.5,-0.5
   - uid: 10122
     components:
     - type: Transform
@@ -133907,11 +134019,6 @@ entities:
     - type: Transform
       parent: 2
       pos: -40.5,-7.5
-  - uid: 8917
-    components:
-    - type: Transform
-      parent: 2
-      pos: 36.5,1.5
   - uid: 10120
     components:
     - type: Transform
@@ -136510,11 +136617,11 @@ entities:
     - type: SonarDamageThreshold
 - proto: RollingPin
   entities:
-  - uid: 6721
+  - uid: 5161
     components:
     - type: Transform
       parent: 2
-      pos: 13.615509,-5.328257
+      pos: 13.842171,-5.4025297
   - uid: 12381
     components:
     - type: Transform
@@ -137475,6 +137582,15 @@ entities:
     - type: Fixtures
       fixtures: {}
     - type: SonarDamageThreshold
+  - uid: 19296
+    components:
+    - type: Transform
+      parent: 2
+      rot: -1.5707963267948966 rad
+      pos: 23.5,-6.5
+    - type: Fixtures
+      fixtures: {}
+    - type: SonarDamageThreshold
 - proto: ShotGunCabinetFilled
   entities:
   - uid: 17120
@@ -138026,8 +138142,7 @@ entities:
       desc: Эта кнопка открывает или закрывает ставни кухни.
     - type: Transform
       parent: 2
-      rot: -1.5707963267948966 rad
-      pos: 21.5,-0.5
+      pos: 20.3,0.5
     - type: Setup
       nameSet: True
     - type: DeviceLinkSource
@@ -141302,6 +141417,14 @@ entities:
     - type: Transform
       parent: 2
       pos: -40.5,-22.5
+- proto: SLVendingMachineEngi
+  entities:
+  - uid: 17131
+    components:
+    - type: Transform
+      parent: 2
+      pos: 36.5,1.5
+    - type: SonarDamageThreshold
 - proto: SLVendingMachineFashion
   entities:
   - uid: 4396
@@ -141318,6 +141441,14 @@ entities:
       parent: 2
       pos: 28.5,-32.5
     - type: SonarDamageThreshold
+- proto: SLVendingMachineMedical
+  entities:
+  - uid: 19316
+    components:
+    - type: Transform
+      parent: 2
+      pos: -31.5,3.5
+    - type: SonarDamageThreshold
 - proto: SLVendingMachineMining
   entities:
   - uid: 4360
@@ -141325,6 +141456,14 @@ entities:
     - type: Transform
       parent: 2
       pos: -41.5,33.5
+    - type: SonarDamageThreshold
+- proto: SLVendingMachineSecurity
+  entities:
+  - uid: 9985
+    components:
+    - type: Transform
+      parent: 2
+      pos: 48.5,26.5
     - type: SonarDamageThreshold
 - proto: SmartFridge
   entities:
@@ -144019,16 +144158,21 @@ entities:
     - type: Transform
       parent: 2
       pos: -28.5,8.5
-  - uid: 19296
-    components:
-    - type: Transform
-      parent: 2
-      pos: -30.5,4.5
   - uid: 19299
     components:
     - type: Transform
       parent: 2
       pos: -30.5,6.5
+  - uid: 19878
+    components:
+    - type: Transform
+      parent: 2
+      pos: -30.5,5.5
+  - uid: 20265
+    components:
+    - type: Transform
+      parent: 2
+      pos: -30.5,8.5
 - proto: SpawnPointPsychologist
   entities:
   - uid: 4231
@@ -144329,11 +144473,6 @@ entities:
     - type: Transform
       parent: 2
       pos: 33.5,37.5
-  - uid: 17131
-    components:
-    - type: Transform
-      parent: 2
-      pos: 49.5,26.5
   - uid: 17177
     components:
     - type: Transform
@@ -147269,7 +147408,7 @@ entities:
     components:
     - type: Transform
       parent: 2
-      rot: 3.141592653589793 rad
+      rot: -1.5707963267948966 rad
       pos: 48.5,26.5
     - type: SurveillanceCamera
       nameSet: True
@@ -147597,20 +147736,6 @@ entities:
       rot: 1.5707963267948966 rad
       pos: 13.5,-5.5
     - type: SonarDamageThreshold
-  - uid: 990
-    components:
-    - type: Transform
-      parent: 2
-      rot: 1.5707963267948966 rad
-      pos: 17.5,-1.5
-    - type: SonarDamageThreshold
-  - uid: 991
-    components:
-    - type: Transform
-      parent: 2
-      rot: 1.5707963267948966 rad
-      pos: 18.5,-1.5
-    - type: SonarDamageThreshold
   - uid: 1006
     components:
     - type: Transform
@@ -147708,6 +147833,12 @@ entities:
       parent: 2
       rot: 3.141592653589793 rad
       pos: 16.5,-25.5
+    - type: SonarDamageThreshold
+  - uid: 2053
+    components:
+    - type: Transform
+      parent: 2
+      pos: 15.5,-0.5
     - type: SonarDamageThreshold
   - uid: 2123
     components:
@@ -147898,6 +148029,13 @@ entities:
       rot: 1.5707963267948966 rad
       pos: 33.5,0.5
     - type: SonarDamageThreshold
+  - uid: 7106
+    components:
+    - type: Transform
+      parent: 2
+      rot: -1.5707963267948966 rad
+      pos: 15.5,-5.5
+    - type: SonarDamageThreshold
   - uid: 7224
     components:
     - type: Transform
@@ -147928,6 +148066,12 @@ entities:
       parent: 2
       rot: 1.5707963267948966 rad
       pos: 18.5,-30.5
+    - type: SonarDamageThreshold
+  - uid: 8230
+    components:
+    - type: Transform
+      parent: 2
+      pos: 16.5,-3.5
     - type: SonarDamageThreshold
   - uid: 8782
     components:
@@ -149317,13 +149461,6 @@ entities:
       parent: 2
       rot: 1.5707963267948966 rad
       pos: -33.5,-1.5
-    - type: SonarDamageThreshold
-  - uid: 2048
-    components:
-    - type: Transform
-      parent: 2
-      rot: 1.5707963267948966 rad
-      pos: -34.5,-1.5
     - type: SonarDamageThreshold
   - uid: 2049
     components:
@@ -150733,6 +150870,14 @@ entities:
     - type: Transform
       parent: 2
       pos: 1.5,-20.5
+- proto: TP14KitchenDeepFryer
+  entities:
+  - uid: 19315
+    components:
+    - type: Transform
+      parent: 2
+      pos: 17.5,-5.5
+    - type: SonarDamageThreshold
 - proto: TrashBananaPeel
   entities:
   - uid: 16461
@@ -151256,11 +151401,11 @@ entities:
     - type: SonarDamageThreshold
 - proto: VendingMachineChefvend
   entities:
-  - uid: 7106
+  - uid: 3293
     components:
     - type: Transform
       parent: 2
-      pos: 17.5,-5.5
+      pos: 20.5,-0.5
     - type: SonarDamageThreshold
 - proto: VendingMachineChemDrobe
   entities:
@@ -151341,6 +151486,12 @@ entities:
     - type: SonarDamageThreshold
 - proto: VendingMachineDinnerware
   entities:
+  - uid: 991
+    components:
+    - type: Transform
+      parent: 2
+      pos: 20.5,-1.5
+    - type: SonarDamageThreshold
   - uid: 2266
     components:
     - type: Transform
@@ -151666,15 +151817,12 @@ entities:
     - type: SonarDamageThreshold
 - proto: VendingMachineWallMedical
   entities:
-  - uid: 3293
+  - uid: 2048
     components:
     - type: Transform
       parent: 2
-      pos: -30.5,3.5
-    - type: Physics
-      canCollide: False
-    - type: Fixtures
-      fixtures: {}
+      rot: -1.5707963267948966 rad
+      pos: -29.5,-4.5
     - type: SonarDamageThreshold
 - proto: VendingMachineWallMedicalCivilian
   entities:
@@ -164088,12 +164236,6 @@ entities:
       parent: 2
       pos: -29.5,3.5
     - type: SonarDamageThreshold
-  - uid: 1835
-    components:
-    - type: Transform
-      parent: 2
-      pos: -31.5,3.5
-    - type: SonarDamageThreshold
   - uid: 1836
     components:
     - type: Transform
@@ -166072,6 +166214,12 @@ entities:
       parent: 2
       pos: 12.5,-14.5
     - type: SonarDamageThreshold
+  - uid: 8918
+    components:
+    - type: Transform
+      parent: 2
+      pos: -30.5,4.5
+    - type: SonarDamageThreshold
   - uid: 8926
     components:
     - type: Transform
@@ -167777,6 +167925,12 @@ entities:
       rot: 3.141592653589793 rad
       pos: 59.5,30.5
     - type: SonarDamageThreshold
+  - uid: 20664
+    components:
+    - type: Transform
+      parent: 2
+      pos: -31.5,4.5
+    - type: SonarDamageThreshold
   - uid: 20822
     components:
     - type: Transform
@@ -168390,12 +168544,6 @@ entities:
     - type: Transform
       parent: 2
       pos: -44.5,-7.5
-    - type: SonarDamageThreshold
-  - uid: 3856
-    components:
-    - type: Transform
-      parent: 2
-      pos: -32.5,2.5
     - type: SonarDamageThreshold
   - uid: 5130
     components:
