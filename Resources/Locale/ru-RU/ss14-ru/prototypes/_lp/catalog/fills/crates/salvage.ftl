@@ -1,0 +1,9 @@
+ent-LPPCrateITGMercenarySurplus = набор наёмника
+    .desc = Ящик, полный экипировки некой наёмнической организации.
+    .suffix = { ent-CrateSalvageContrabandStorageSecure.suffix }
+ent-LPPCrateITGHardsuitSurplus = набор скафандров со складов МТГ
+    .desc = Ящик, содержащий всеразличные скафандры с далёких складов МТГ.
+    .suffix = { ent-CrateSalvageContrabandStorageSecure.suffix }
+ent-LPPCrateITGVEquipmentSurplus = набор экипировки со складов МТГ
+    .desc = Ящик, содержащий различную жкипировку с далёких складов МТГ.
+    .suffix = { ent-CrateSalvageContrabandStorageSecure.suffix }

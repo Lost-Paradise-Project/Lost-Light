@@ -1,0 +1,8 @@
+- type: entity
+  parent: ClothingNeckBase
+  id: LPPClothingNeckMantleSalvageveteran
+  name: salvage veteran mantle
+  description: Colored as hardsuit this mantle shows professionalism of you and skills in killing and salvaging things and creatures.
+  components:
+    - type: Sprite
+      sprite: _LP/Clothing/Neck/Mantles/oldmantlesalvage.rsi

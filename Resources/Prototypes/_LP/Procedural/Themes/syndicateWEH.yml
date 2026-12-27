@@ -1,0 +1,274 @@
+# - 17x6
+- type: dungeonRoom
+  id: SyndicateDungeon17x6aWEH
+  size: 17,5
+  atlas: /Maps/_LP/Dungeon/syndicateWEH.yml
+  offset: 0,0
+  tags:
+    - SyndicateDungeonWeh
+
+# - 11x5
+- type: dungeonRoom
+  id: SyndicateDungeon11x5aWEH
+  size: 11,5
+  atlas: /Maps/_LP/Dungeon/syndicateWEH.yml
+  offset: 0,6
+  tags:
+    - SyndicateDungeonWeh
+
+- type: dungeonRoom
+  id: SyndicateDungeon11x5bWEH
+  size: 11,5
+  atlas: /Maps/_LP/Dungeon/syndicateWEH.yml
+  offset: 12,6
+  tags:
+    - SyndicateDungeonWeh
+# - 7x5
+- type: dungeonRoom
+  id: SyndicateDungeon7x5aWEH
+  size: 7,5
+  atlas: /Maps/_LP/Dungeon/syndicateWEH.yml
+  offset: 0,12
+  tags:
+    - SyndicateDungeonWeh
+
+- type: dungeonRoom
+  id: SyndicateDungeon7x5bWEH
+  size: 7,5
+  atlas: /Maps/_LP/Dungeon/syndicateWEH.yml
+  offset: 8,12
+  tags:
+    - SyndicateDungeonWeh
+
+- type: dungeonRoom
+  id: SyndicateDungeon7x5cWEH
+  size: 7,5
+  atlas: /Maps/_LP/Dungeon/syndicateWEH.yml
+  offset: 16,12
+  tags:
+    - SyndicateDungeonWeh
+
+# - 5x5
+- type: dungeonRoom
+  id: SyndicateDungeon5x5aWEH
+  size: 5,5
+  atlas: /Maps/_LP/Dungeon/syndicateWEH.yml
+  offset: 0,18
+  tags:
+    - SyndicateDungeonWeh
+
+- type: dungeonRoom
+  id: SyndicateDungeon5x5bWEH
+  size: 5,5
+  atlas: /Maps/_LP/Dungeon/syndicateWEH.yml
+  offset: 6,18
+  tags:
+    - SyndicateDungeonWeh
+
+- type: dungeonRoom
+  id: SyndicateDungeon5x5cWEH
+  size: 5,5
+  atlas: /Maps/_LP/Dungeon/syndicateWEH.yml
+  offset: 12,18
+  tags:
+    - SyndicateDungeonWeh
+
+- type: dungeonRoom
+  id: SyndicateDungeon5x5dWEH
+  size: 5,5
+  atlas: /Maps/_LP/Dungeon/syndicateWEH.yml
+  offset: 18,18
+  tags:
+    - SyndicateDungeonWeh
+
+- type: dungeonRoom
+  id: SyndicateDungeon5x5eWEH
+  size: 5,5
+  atlas: /Maps/_LP/Dungeon/syndicateWEH.yml
+  offset: 24,18
+  tags:
+    - SyndicateDungeonWeh
+
+# - 7x7
+- type: dungeonRoom
+  id: SyndicateDungeon7x7aWEH
+  size: 7,7
+  atlas: /Maps/_LP/Dungeon/syndicateWEH.yml
+  offset: 0,42
+  tags:
+    - SyndicateDungeonWeh
+
+- type: dungeonRoom
+  id: SyndicateDungeon7x7bWEH
+  size: 7,7
+  atlas: /Maps/_LP/Dungeon/syndicateWEH.yml
+  offset: 8,42
+  tags:
+    - SyndicateDungeonWeh
+
+- type: dungeonRoom
+  id: SyndicateDungeon7x7cWEH
+  size: 7,7
+  atlas: /Maps/_LP/Dungeon/syndicateWEH.yml
+  offset: 16,42
+  tags:
+    - SyndicateDungeonWeh
+
+
+
+# - 3x5
+- type: dungeonRoom
+  id: SyndicateDungeon3x5aWEH
+  size: 3,5
+  atlas: /Maps/_LP/Dungeon/syndicateWEH.yml
+  offset: 0,24
+  tags:
+    - SyndicateDungeonWeh
+
+- type: dungeonRoom
+  id: SyndicateDungeon3x5bWEH
+  size: 3,5
+  atlas: /Maps/_LP/Dungeon/syndicateWEH.yml
+  offset: 4,24
+  tags:
+    - SyndicateDungeonWeh
+
+- type: dungeonRoom
+  id: SyndicateDungeon3x5cWEH
+  size: 3,5
+  atlas: /Maps/_LP/Dungeon/syndicateWEH.yml
+  offset: 8,24
+  tags:
+    - SyndicateDungeonWeh
+
+- type: dungeonRoom
+  id: SyndicateDungeon3x5dWEH
+  size: 3,5
+  atlas: /Maps/_LP/Dungeon/syndicateWEH.yml
+  offset: 12,24
+  tags:
+    - SyndicateDungeonWeh
+
+- type: dungeonRoom
+  id: SyndicateDungeon3x5eWEH
+  size: 3,5
+  atlas: /Maps/_LP/Dungeon/syndicateWEH.yml
+  offset: 16,24
+  tags:
+    - SyndicateDungeonWeh
+
+- type: dungeonRoom
+  id: SyndicateDungeon3x5fWEH
+  size: 3,5
+  atlas: /Maps/_LP/Dungeon/syndicateWEH.yml
+  offset: 20,24
+  tags:
+    - SyndicateDungeonWeh
+
+- type: dungeonRoom
+  id: SyndicateDungeon3x5gWEH
+  size: 3,5
+  atlas: /Maps/_LP/Dungeon/syndicateWEH.yml
+  offset: 24,24
+  tags:
+    - SyndicateDungeonWeh
+
+- type: dungeonRoom
+  id: SyndicateDungeon3x5hWEH
+  size: 3,5
+  atlas: /Maps/_LP/Dungeon/syndicateWEH.yml
+  offset: 28,24
+  tags:
+    - SyndicateDungeonWeh
+
+# - 13x3
+- type: dungeonRoom
+  id: SyndicateDungeon13x3aWEH
+  size: 13,3
+  atlas: /Maps/_LP/Dungeon/syndicateWEH.yml
+  offset: 0,30
+  tags:
+    - SyndicateDungeonWeh
+
+- type: dungeonRoom
+  id: SyndicateDungeon13x3bWEH
+  size: 13,3
+  atlas: /Maps/_LP/Dungeon/syndicateWEH.yml
+  offset: 14,30
+  tags:
+    - SyndicateDungeonWeh
+
+# - 11x3
+- type: dungeonRoom
+  id: SyndicateDungeon11x3aWEH
+  size: 11,3
+  atlas: /Maps/_LP/Dungeon/syndicateWEH.yml
+  offset: 0,34
+  tags:
+    - SyndicateDungeonWeh
+
+- type: dungeonRoom
+  id: SyndicateDungeon11x3bWEH
+  size: 11,3
+  atlas: /Maps/_LP/Dungeon/syndicateWEH.yml
+  offset: 12,34
+  tags:
+    - SyndicateDungeonWeh
+
+# - 7x3
+- type: dungeonRoom
+  id: SyndicateDungeon7x3aWEH
+  size: 7,3
+  atlas: /Maps/_LP/Dungeon/syndicateWEH.yml
+  offset: 0,38
+  tags:
+    - SyndicateDungeonWeh
+
+- type: dungeonRoom
+  id: SyndicateDungeon7x3bWEH
+  size: 7,3
+  atlas: /Maps/_LP/Dungeon/syndicateWEH.yml
+  offset: 8,38
+  tags:
+    - SyndicateDungeonWeh
+
+- type: dungeonRoom
+  id: SyndicateDungeon7x3cWEH
+  size: 7,3
+  atlas: /Maps/_LP/Dungeon/syndicateWEH.yml
+  offset: 16,38
+  tags:
+    - SyndicateDungeonWeh
+
+- type: dungeonRoom
+  id: SyndicateDungeon7x3dWEH
+  size: 7,3
+  atlas: /Maps/_LP/Dungeon/syndicateWEH.yml
+  offset: 24,38
+  tags:
+    - SyndicateDungeonWeh
+# - 12x6
+- type: dungeonRoom
+  id: SyndicateDungeon12x6z
+  size: 11, 5
+  atlas: /Maps/_LP/Dungeon/syndicateWEH.yml
+  offset: 18,0
+  tags:
+    - SyndicateDungeonWeh
+# - LargeSovietNukeRoom17x15
+- type: dungeonRoom
+  id: NewSyndicateDungeon17x15
+  size: 17, 15
+  atlas: /Maps/_LP/Dungeon/syndicateWEH.yml
+  offset: 32,34
+  tags:
+    - SyndicateDungeonWeh
+
+# - LargeSovietSlopRoom17x9
+- type: dungeonRoom
+  id: NewSyndicateDungeonSlopKitchen17x9
+  size: 17, 9
+  atlas: /Maps/_LP/Dungeon/syndicateWEH.yml
+  offset: 32,24
+  tags:
+    - SyndicateDungeonWeh

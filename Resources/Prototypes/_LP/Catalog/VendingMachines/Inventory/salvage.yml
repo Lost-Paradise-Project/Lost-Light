@@ -1,0 +1,119 @@
+- type: listing
+  id: LPPVendorSalvageMaximumWebbingSalvager
+  productEntity: LPPClothingBeltMaximumWebbingSalvager
+  cost:
+    SalvageTicket: 425
+  categories:
+    - SalvageEquipment
+  conditions:
+    - !type:ListingLimitedStockCondition
+      stock: 2
+    - !type:BuyerAccessCondition
+
+- type: listing
+  id: LPPVendorSalvageBackpackHunter
+  productEntity: LPPClothingBackpackHunter
+  cost:
+    SalvageTicket: 375
+  categories:
+    - SalvageEquipment
+  conditions:
+    - !type:ListingLimitedStockCondition
+      stock: 2
+    - !type:BuyerAccessCondition
+
+- type: listing
+  id: LPPVendorSalvageHardsuitMiningPlus
+  productEntity: LPPClothingOuterHardsuitMiningPlus
+  cost:
+    SalvageTicket: 500
+  categories:
+    - SalvageEquipment
+  conditions:
+    - !type:BuyerAccessCondition
+
+- type: listing
+  id: LPPVendorSalvageHardsuitSpatioUpgraded
+  productEntity: LPPClothingOuterHardsuitSpatioUpgraded
+  cost:
+    SalvageTicket: 750
+  categories:
+    - SalvageEquipment
+  conditions:
+    - !type:BuyerAccessCondition
+
+- type: listing
+  id: LPPVendorSalvageHardsuitSpatioJugger
+  productEntity: LPPClothingOuterHardsuitSpatioJugger
+  cost:
+    SalvageTicket: 1000
+  categories:
+    - SalvageEquipment
+  conditions:
+    - !type:BuyerAccessCondition
+
+- type: listing
+  id: LPPVendorSalvageWeaponPistolMk93
+  productEntity: WeaponPistolMk93
+  cost:
+    SalvageTicket: 325
+  categories:
+    - SalvageWeapons
+  conditions:
+    - !type:BuyerAccessCondition
+
+- type: listing
+  id: LPPVendorSalvageWeaponRifleM1A
+  productEntity: LPPWeaponRifleM1A
+  cost:
+    SalvageTicket: 300
+  categories:
+    - SalvageWeapons
+  conditions:
+    - !type:BuyerAccessCondition
+
+- type: listing
+  id: LPPVendorSalvageWeaponRevolverColtspecial
+  productEntity: LPPWeaponRevolverColtspecial
+  cost:
+    SalvageTicket: 450
+  categories:
+    - SalvageWeapons
+  conditions:
+    - !type:BuyerAccessCondition
+
+- type: listing
+  id: LPPVendorSalvageCrateMercenary
+  productEntity: LPPCrateITGMercenarySurplus
+  cost:
+    SalvageTicket: 1000
+  categories:
+    - SalvageSurplus
+  conditions:
+    - !type:ListingLimitedStockCondition
+      stock: 1
+    - !type:BuyerAccessCondition
+
+- type: listing
+  id: LPPVendorSalvageCrateITGHardsuitSurplus
+  productEntity: LPPCrateITGHardsuitSurplus
+  cost:
+    SalvageTicket: 1500
+  categories:
+    - SalvageSurplus
+  conditions:
+    - !type:ListingLimitedStockCondition
+      stock: 3
+    - !type:BuyerAccessCondition
+
+- type: listing
+  id: LPPVendorSalvageCrateITGVEquipmentSurplus
+  productEntity: LPPCrateITGVEquipmentSurplus
+  cost:
+    SalvageTicket: 1250
+  categories:
+    - SalvageSurplus
+  conditions:
+    - !type:ListingLimitedStockCondition
+      stock: 5
+    - !type:BuyerAccessCondition
