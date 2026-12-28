@@ -615,4 +615,11 @@ Entries:
   id: 88
   time: '2026-12-28T15:23:20.000000+00:00'
   url: https://github.com/Lost-Paradise-Project/Lost-Light/pull/165
+- author: Hero_010
+  changes:
+  - message: Удалён ТТС у консоли исследований при исследовании.
+    type: Remove
+  id: 89
+  time: '2026-12-28T15:49:39.000000+00:00'
+  url: https://github.com/Lost-Paradise-Project/Lost-Light/pull/183
 Order: -3
