@@ -601,4 +601,18 @@ Entries:
   id: 86
   time: '2026-12-27T23:30:01.000000+00:00'
   url: https://github.com/Lost-Paradise-Project/Lost-Light/pull/168
+- author: SanitarDurkovic
+  changes:
+  - message: Изменены карты.
+    type: Tweak
+  id: 87
+  time: '2026-12-28T15:23:20.000000+00:00'
+  url: https://github.com/Lost-Paradise-Project/Lost-Light/pull/165
+- author: SanitarDurkovic
+  changes:
+  - message: Измененён шаттл карго Беты.
+    type: Tweak
+  id: 88
+  time: '2026-12-28T15:23:20.000000+00:00'
+  url: https://github.com/Lost-Paradise-Project/Lost-Light/pull/165
 Order: -3
