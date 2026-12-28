@@ -115,7 +115,7 @@
     price: 50
 
 - type: entity
-  parent: [ClothingOuterStorageBase, AllowSuitStorageClothing, BaseCargoContraband]
+  parent: [ClothingOuterStorageBase, AllowSuitStorageClothing, BaseSalvageContraband]
   id: LPPExpeditorCoat
   name: expeditor coat
   description: Old fashion expeditor coat.
@@ -123,7 +123,9 @@
   - type: Sprite
     sprite: _LP/Clothing/OuterClothing/Coats/expeditor.rsi
   - type: Clothing
-    sprite: _LP/Clothing/OuterClothing/Coats/expeditor.rsi
+    slots:
+    - outerClothing
+    - neck
   - type: Armor
     modifiers:
       coefficients:

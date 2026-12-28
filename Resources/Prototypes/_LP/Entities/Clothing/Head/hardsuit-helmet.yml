@@ -86,9 +86,9 @@
   components:
   - type: BreathMask
   - type: Sprite
-    sprite: _LP/Clothing/Head/Hardsuits/miningjugghelm.rsi
+    sprite: _LP/Clothing/Head/Hardsuits/miningjuggerhelm.rsi
   - type: Clothing
-    sprite: _LP/Clothing/Head/Hardsuits/miningjugghelm.rsi
+    sprite: _LP/Clothing/Head/Hardsuits/miningjuggerhelm.rsi
   - type: PointLight
     color: "#dff250"
     radius: 8
