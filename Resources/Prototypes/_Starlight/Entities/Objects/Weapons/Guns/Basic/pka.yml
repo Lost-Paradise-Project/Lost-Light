@@ -236,7 +236,7 @@
         variation: 0.08
   - type: Gun
     projectileSpeed: 20
-    fireRate: 0.5
+    fireRate: 0.4
     soundGunshot:
       path: /Audio/Weapons/Guns/Gunshots/kinetic_accel.ogg
       params:
