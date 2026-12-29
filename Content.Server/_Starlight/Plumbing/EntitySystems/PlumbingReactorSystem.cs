@@ -7,7 +7,7 @@ using Content.Shared._Starlight.Plumbing;
 using Content.Shared._Starlight.Plumbing.Components;
 using Content.Shared.Atmos;
 using Content.Shared.Chemistry.Components;
-using Content.Shared.Chemistry.Components.SolutionManager; // LP edit
+using Content.Shared.Chemistry.Components.SolutionManager;
 using Content.Shared.Chemistry.EntitySystems;
 using Content.Shared.Chemistry.Reaction;
 using Content.Shared.Chemistry.Reagent;
@@ -16,7 +16,7 @@ using JetBrains.Annotations;
 using Robust.Server.GameObjects;
 using Robust.Shared.Audio;
 using Robust.Shared.Audio.Systems;
-using Robust.Shared.Containers; // LP edit
+using Robust.Shared.Containers;
 using Robust.Shared.Prototypes;
 using SharedAppearanceSystem = Robust.Shared.GameObjects.SharedAppearanceSystem;
 
@@ -66,7 +66,6 @@ public sealed partial class PlumbingReactorSystem : EntitySystem
         SubscribeLocalEvent<PlumbingReactorComponent, PlumbingReactorClearTargetsMessage>(OnClearTargets);
         SubscribeLocalEvent<PlumbingReactorComponent, PlumbingReactorSetTemperatureMessage>(OnSetTemperature);
         SubscribeLocalEvent<PlumbingReactorComponent, BoundUIOpenedEvent>(OnUIOpened);
-        SubscribeLocalEvent<PlumbingReactorComponent, ContainerIsInsertingAttemptEvent>(OnContainerIsInsertingAttempt); // LP edit
     }
 
     private void OnReactorUpdate(Entity<PlumbingReactorComponent> ent, ref PlumbingDeviceUpdateEvent args)
@@ -273,6 +272,7 @@ public sealed partial class PlumbingReactorSystem : EntitySystem
     }
 
     // LP edit start
+    [SubscribeLocalEvent]
     private void OnContainerIsInsertingAttempt(Entity<PlumbingReactorComponent> ent, ref ContainerIsInsertingAttemptEvent args)
     {
         if (TryComp<SolutionManagerComponent>(ent, out var manager) && args.Container.ID == manager.Container)
