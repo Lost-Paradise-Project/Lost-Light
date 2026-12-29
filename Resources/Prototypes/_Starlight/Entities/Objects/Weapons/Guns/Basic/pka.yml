@@ -228,7 +228,7 @@
         Structural: 15
     animation: WeaponArcThrust
   - type: RechargeBasicEntityAmmo
-    rechargeCooldown: 3.75
+    rechargeCooldown: 1
     rechargeSound:
       path: /Audio/Weapons/Guns/Bolt/lmg_bolt_closed.ogg
       params:
@@ -236,7 +236,7 @@
         variation: 0.08
   - type: Gun
     projectileSpeed: 20
-    fireRate: 1
+    fireRate: 0.5
     soundGunshot:
       path: /Audio/Weapons/Guns/Gunshots/kinetic_accel.ogg
       params:
