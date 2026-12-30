@@ -1773,8 +1773,6 @@ entities:
       - 8
       - 480
       - 479
-      configurators:
-      - invalid
   - uid: 118
     components:
     - type: Transform
