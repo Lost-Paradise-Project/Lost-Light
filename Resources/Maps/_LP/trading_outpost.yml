@@ -3,9 +3,9 @@ meta:
   category: Grid
   engineVersion: 299.3.2
   forkId: LostLightPublic
-  forkVersion: 7e0f07d2d753759a706b0349d699863074763a3d
-  time: 12/28/2026 16:58:34
-  entityCount: 5645
+  forkVersion: bfa37e0f9c7f4c3b39b9c8455f1b6b0a74856419
+  time: 12/29/2026 22:37:05
+  entityCount: 5654
 maps: []
 grids:
 - 1
@@ -33177,6 +33177,53 @@ entities:
     - type: Transform
       parent: 1
       pos: 9.5,-3.5
+- proto: SpawnPointSalvageSpecialistITG
+  entities:
+  - uid: 5646
+    components:
+    - type: Transform
+      parent: 1
+      pos: 1.5,-5.5
+  - uid: 5647
+    components:
+    - type: Transform
+      parent: 1
+      pos: -0.5,-5.5
+  - uid: 5648
+    components:
+    - type: Transform
+      parent: 1
+      pos: -4.5,-5.5
+  - uid: 5649
+    components:
+    - type: Transform
+      parent: 1
+      pos: -6.5,-5.5
+  - uid: 5650
+    components:
+    - type: Transform
+      parent: 1
+      pos: -12.5,-4.5
+  - uid: 5651
+    components:
+    - type: Transform
+      parent: 1
+      pos: -12.5,-5.5
+  - uid: 5652
+    components:
+    - type: Transform
+      parent: 1
+      pos: -25.5,3.5
+  - uid: 5653
+    components:
+    - type: Transform
+      parent: 1
+      pos: 9.5,-0.5
+  - uid: 5654
+    components:
+    - type: Transform
+      parent: 1
+      pos: 9.5,-2.5
 - proto: SpawnSpaceKoi
   entities:
   - uid: 5473
