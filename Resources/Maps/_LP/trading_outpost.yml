@@ -26356,9 +26356,6 @@ entities:
         2685:
         - - Pressed
           - Toggle
-    - type: DeviceNetwork
-      configurators:
-      - invalid
     - type: Fixtures
       fixtures: {}
     - type: Setup
@@ -27141,9 +27138,6 @@ entities:
     - type: Transform
       parent: 1
       pos: -5.5,-3.5
-    - type: DeviceNetwork
-      configurators:
-      - invalid
   - uid: 2682
     components:
     - type: Transform
@@ -36911,8 +36905,6 @@ entities:
     - type: DeviceNetwork
       deviceLists:
       - 2239
-      configurators:
-      - invalid
 - proto: WeaponEnergyTurretITGControlPanel
   entities:
   - uid: 2239
