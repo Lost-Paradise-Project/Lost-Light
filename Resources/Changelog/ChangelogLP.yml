@@ -622,4 +622,11 @@ Entries:
   id: 89
   time: '2026-12-28T15:49:39.000000+00:00'
   url: https://github.com/Lost-Paradise-Project/Lost-Light/pull/183
+- author: SanitariDurkovic
+  changes:
+  - message: Добавлены наш тоговый пост и шаттл утилей.
+    type: Add
+  id: 90
+  time: '2027-01-01T19:23:14.000000+00:00'
+  url: https://github.com/Lost-Paradise-Project/Lost-Light/pull/188
 Order: -3
