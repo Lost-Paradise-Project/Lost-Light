@@ -15,6 +15,11 @@
   - LPPHOPMilitary
 
 - type: !PartialOnly loadoutGroup
+  id: NanoTrasenRepresentativeNeck
+  loadouts:
+  - NanoTrasenRepresentativeArbiterCloak
+
+- type: !PartialOnly loadoutGroup
   id: AssistantJumpsuit
   loadouts:
   - LPPPassangerBlackTracksuit
